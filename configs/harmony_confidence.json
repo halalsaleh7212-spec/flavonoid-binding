@@ -1,0 +1,13 @@
+{
+  "release": "harmony/checkpoints/checkpoint-release",
+  "inputs": "results/harmony-esmfold-known/baseline/harmony.csv",
+  "embeddings": "results/harmony-esmfold-known/baseline/esm",
+  "pose_run": "results/harmony-lora/pilot",
+  "splits": "data/splits/harmony_flavonoid_pilot.csv",
+  "samples": 25,
+  "seed": 42,
+  "epochs": 30,
+  "targets_per_batch": 8,
+  "learning_rate": 0.0001,
+  "rmsd_temperature_angstrom": 1.0
+}
