@@ -1,0 +1,97 @@
+acc,gene,protein,organism,n_complexes,in_11,human
+A0A0A6ZFY4,UGT29 UGT94B1 UGT94Q2,UDP-glucosyltransferase 29 (UGTPg29) (EC 2.4.1.365) (UDP-glucosyltransferase 94B1) (PgUGT94B1) (UDP-glucosyltransferase 94Q2) (PgUGT94Q2),Panax ginseng (Korean ginseng),2,False,False
+A0A0S2GKZ1,LPMO9A,"AA9 family lytic polysaccharide monooxygenase A (LPMO9A) (EC 1.14.99.56) (Cellulase LPMO9A) (Endo-beta-1,4-glucanase LPMO9A) (Endoglucanase LPMO9A) (Glycosyl hydrolase 61 family protein LPMO9A)",Panus similis (Lentinoid fungus) (Lentinus similis),2,False,False
+A0A1B6PND3,SORBI_3006G226700,NAD-dependent epimerase/dehydratase domain-containing protein,Sorghum bicolor (Sorghum) (Sorghum vulgare),1,False,False
+A0A1S2XDD2,LOC101505166,Cyanidin 3-O-galactoside 2''-O-xylosyltransferase FGGT1-like,Cicer arietinum (Chickpea) (Garbanzo),6,False,False
+A0A1S4FIB3,5569853,glutathione transferase (EC 2.5.1.18) (GST class-theta),Aedes aegypti (Yellowfever mosquito) (Culex aegypti),3,False,False
+A0A292GEP7,NmF4'G7GT,Glycosyltransferase (EC 2.4.1.-),Nemophila menziesii (Baby blue eyes),1,False,False
+A0A384E145,,Glutathione transferase (EC 2.5.1.18),Trametes versicolor (White-rot fungus) (Coriolus versicolor),1,False,False
+A0A384E158,,Glutathione transferase (EC 2.5.1.18),Trametes versicolor (White-rot fungus) (Coriolus versicolor),1,False,False
+A0A8T9DN77,CHS1,Chalcone synthase (Chalcone synthases),Thelypteris parasitica,2,False,False
+A0AA96QCN7,,Glycosyltransferase (EC 2.4.1.-),Iris domestica (Leopard lily) (Belamcanda chinensis),1,False,False
+A2VA43,queD,Quercetinase QueD,Streptomyces sp. FLA,2,False,False
+A4F1R4,Ct3GT-A,Glycosyltransferase (EC 2.4.1.-),Clitoria ternatea (Butterfly pea),1,False,False
+A6XNC6,UGT78G1 GT83F,Flavonoid 3-O-glucosyltransferase (EC 2.4.1.-) (UDP glucose:flavonoid 3-O-glucosyltransferase) (UDP-glycosyltransferase 78G1),Medicago truncatula (Barrel medic) (Medicago tribuloides),1,False,False
+B5MGN9,PaGT3,Glycosyltransferase (EC 2.4.1.-),Phytolacca americana (American pokeweed) (Phytolacca decandra),1,False,False
+B7FJK3,,Chalcone-flavonone isomerase family protein,Medicago truncatula (Barrel medic) (Medicago tribuloides),1,False,False
+B9MWW0,POPTR_017G138800,glutathione transferase (EC 2.5.1.18),Populus trichocarpa (Western balsam poplar) (Populus balsamifera subsp. trichocarpa),2,False,False
+C3W5X6,PA,Polymerase acidic protein (EC 3.1.-.-) (RNA-directed RNA polymerase subunit P2),Influenza A virus (A/California/07/2009(H1N1)),3,False,False
+C5YGL7,SORBI_3006G226800,NAD-dependent epimerase/dehydratase domain-containing protein,Sorghum bicolor (Sorghum) (Sorghum vulgare),3,False,False
+D2X9R3,,glutathione transferase (EC 2.5.1.18),Populus trichocarpa (Western balsam poplar) (Populus balsamifera subsp. trichocarpa),2,False,False
+E1JIM6,ss AHR AhR dAHR Dmel\CG6993 SS Ss ssa CG6993 Dmel_CG6993,"Spineless, isoform C (Spineless, isoform D)",Drosophila melanogaster (Fruit fly),1,False,False
+G4U3G8,CHI1,Chalcone-flavonone isomerase family protein,Deschampsia antarctica (Antarctic hair grass),1,False,False
+J7HDY4,INV,Beta-fructofuranosidase,Phaffia rhodozyma (Yeast) (Xanthophyllomyces dendrorhous),1,False,False
+O00764,PDXK C21orf124 C21orf97 PKH PNK PRED79,Pyridoxal kinase (EC 2.7.1.35) (Pyridoxine kinase),Homo sapiens (Human),1,False,True
+O02697,PIK3CG,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit gamma isoform (PI3-kinase subunit gamma) (PI3K-gamma) (PI3Kgamma) (PtdIns-3-kinase subunit gamma) (EC 2.7.1.137) (EC 2.7.1.153) (EC 2.7.1.154) (Phosphatidylinositol 4,5-bisphosphate 3-kinase 110 kDa catalytic subunit gamma) (PtdIns-3-kinase subunit p110-gamma) (p110gamma) (Phosphoinositide-3-kinase catalytic gamma polypeptide) (Serine/threonine protein kinase PIK3CG) (EC 2.7.11.1) (p120-PI3K)",Sus scrofa (Pig),1,False,False
+O24529,IOMT8,Isoflavone-7-O-methyltransferase 8 (EC 2.1.1.150) (7-IOMT-8) (Isoflavone-O-methyltransferase 8),Medicago sativa (Alfalfa),1,False,False
+O60885,BRD4 HUNK1,Bromodomain-containing protein 4 (Protein HUNK1),Homo sapiens (Human),7,False,True
+O61543,ss CG6993,Ahr homolog spineless,Drosophila melanogaster (Fruit fly),1,False,False
+O76074,PDE5A PDE5,"cGMP-specific 3',5'-cyclic phosphodiesterase (EC 3.1.4.35) (cGMP-binding cGMP-specific phosphodiesterase) (CGB-PDE)",Homo sapiens (Human),1,False,True
+O76290,PTR1,Pteridine reductase,Trypanosoma brucei brucei,1,False,False
+O86049,bft-3,BFT-3 (Metalloprotease),Bacteroides fragilis,1,False,False
+O93874,17HSDcl,17beta-hydroxysteroid dehydrogenase,Cochliobolus lunatus (Filamentous fungus) (Curvularia lunata),3,False,False
+O94768,STK17B DRAK2,Serine/threonine-protein kinase 17B (EC 2.7.11.1) (DAP kinase-related apoptosis-inducing protein kinase 2),Homo sapiens (Human),1,False,True
+P00489,PYGM,"Glycogen phosphorylase, muscle form (EC 2.4.1.1) (Myophosphorylase)",Oryctolagus cuniculus (Rabbit),8,False,False
+P00711,LALBA ALACTA,Alpha-lactalbumin (Lactose synthase B protein) (allergen Bos d 4),Bos taurus (Bovine),1,False,False
+P02766,TTR PALB,Transthyretin (ATTR) (Prealbumin) (TBPA),Homo sapiens (Human),2,False,True
+P02879,,Ricin [Cleaved into: Ricin A chain (EC 3.2.2.22) (rRNA N-glycosidase); Ricin B chain],Ricinus communis (Castor bean),1,False,False
+P04746,AMY2A,"Pancreatic alpha-amylase (PA) (EC 3.2.1.1) (1,4-alpha-D-glucan glucanohydrolase)",Homo sapiens (Human),3,False,True
+P05091,ALDH2 ALDM,"Aldehyde dehydrogenase, mitochondrial (EC 1.2.1.19) (EC 1.2.1.24) (EC 1.2.1.3) (EC 1.2.1.36) (EC 1.2.1.46) (ALDH I) (ALDH class 2) (ALDH-2) (ALDH-E2) (Nitroglycerin reductase ALDH2) (EC 1.7.1.-)",Homo sapiens (Human),1,False,True
+P05177,CYP1A2,Cytochrome P450 1A2 (EC 1.14.14.1) (CYPIA2) (Cholesterol 25-hydroxylase) (Cytochrome P(3)450) (Cytochrome P450 4) (Cytochrome P450-P3) (Hydroperoxy icosatetraenoate dehydratase) (EC 4.2.1.152),Homo sapiens (Human),1,False,True
+P08987,gtfB SMU_1004,Glucosyltransferase-I (GTF-I) (EC 2.4.1.5) (Dextransucrase) (Sucrose 6-glucosyltransferase),Streptococcus mutans serotype c (strain ATCC 700610 / UA159),1,False,False
+P09874,PARP1 ADPRT PPOL,"Poly [ADP-ribose] polymerase 1 (PARP-1) (EC 2.4.2.30) (ADP-ribosyltransferase diphtheria toxin-like 1) (ARTD1) (DNA ADP-ribosyltransferase PARP1) (EC 2.4.2.-) (NAD(+) ADP-ribosyltransferase 1) (ADPRT 1) (Poly[ADP-ribose] synthase 1) (Protein poly-ADP-ribosyltransferase PARP1) (EC 2.4.2.-) [Cleaved into: Poly [ADP-ribose] polymerase 1, processed C-terminus (Poly [ADP-ribose] polymerase 1, 89-kDa form); Poly [ADP-ribose] polymerase 1, processed N-terminus (NT-PARP-1) (Poly [ADP-ribose] polymerase 1, 24-kDa form) (Poly [ADP-ribose] polymerase 1, 28-kDa form)]",Homo sapiens (Human),2,False,True
+P0AES6,gyrB acrB cou himB hisU nalC parA pcbA b3699 JW5625,DNA gyrase subunit B (EC 5.6.2.2) (Type IIA topoisomerase subunit GyrB),Escherichia coli (strain K12),1,False,False
+P0DTD1,rep 1a-1b,Replicase polyprotein 1ab (pp1ab) (ORF1ab polyprotein) [Cleaved into: Host translation inhibitor nsp1 (Leader protein) (Non-structural protein 1) (nsp1); Non-structural protein 2 (nsp2) (p65 homolog); Papain-like protease nsp3 (EC 3.2.2.-) (EC 3.4.19.12) (EC 3.4.22.-) (Non-structural protein 3) (nsp3) (PL2-PRO) (Papain-like proteinase) (PL-PRO); Non-structural protein 4 (nsp4); 3C-like proteinase nsp5 (3CL-PRO) (3CLp) (EC 3.4.22.69) (Main protease) (Mpro) (Non-structural protein 5) (nsp5) (SARS coronavirus main proteinase); Non-structural protein 6 (nsp6); Non-structural protein 7 (nsp7); Non-structural protein 8 (nsp8); Viral protein genome-linked nsp9 (Non-structural protein 9) (nsp9) (RNA-capping enzyme subunit nsp9); Non-structural protein 10 (nsp10) (Growth factor-like peptide) (GFL); RNA-directed RNA polymerase nsp12 (Pol) (RdRp) (EC 2.7.7.48) (EC 2.7.7.50) (Non-structural protein 12) (nsp12); Helicase nsp13 (Hel) (EC 3.6.4.12) (EC 3.6.4.13) (Non-structural protein 13) (nsp13); Guanine-N7 methyltransferase nsp14 (EC 2.1.1.56) (EC 3.1.13.-) (Non-structural protein 14) (nsp14) (Proofreading exoribonuclease nsp14) (ExoN); Uridylate-specific endoribonuclease nsp15 (EC 4.6.1.-) (NendoU) (Non-structural protein 15) (nsp15); 2'-O-methyltransferase nsp16 (EC 2.1.1.57) (Non-structural protein 16) (nsp16)],Severe acute respiratory syndrome coronavirus 2 (2019-nCoV) (SARS-CoV-2),6,False,False
+P11309,PIM1,Serine/threonine-protein kinase pim-1 (EC 2.7.11.1),Homo sapiens (Human),1,True,True
+P13631,RARG NR1B3,Retinoic acid receptor gamma (RAR-gamma) (Nuclear receptor subfamily 1 group B member 3),Homo sapiens (Human),1,False,True
+P14174,MIF GLIF MMIF,Macrophage migration inhibitory factor (MIF) (EC 5.3.2.1) (Glycosylation-inhibiting factor) (GIF) (L-dopachrome isomerase) (L-dopachrome tautomerase) (EC 5.3.3.12) (Phenylpyruvate tautomerase),Homo sapiens (Human),4,True,True
+P15374,UCHL3,Ubiquitin carboxyl-terminal hydrolase isozyme L3 (UCH-L3) (EC 3.4.19.12) (Ubiquitin thioesterase L3),Homo sapiens (Human),1,False,True
+P16559,tcmN,Tetracenomycin biosynthesis bifunctional cyclase/O-methyl transferase TcmN (EC 2.1.1.-) (EC 2.3.1.235) (Multifunctional cyclase-dehydratase-3-O-methyl transferase TcmN) [Includes: Tetracenomycin polyketide synthase cyclase TcmN (TCM PKS) (TcmN polyketide cyclase) (Tetracenomycin aromatase/cyclase) (Tcm ARO/CYC) (Tetracenomycin ARO/CYC); Tcm D3 O-methyltransferase],Streptomyces glaucescens,1,False,False
+P18654,Rps6ka3 Mapkapk1b Rps6ka-rs1 Rsk2,Ribosomal protein S6 kinase alpha-3 (S6K-alpha-3) (EC 2.7.11.1) (90 kDa ribosomal protein S6 kinase 3) (p90-RSK 3) (p90RSK3) (MAP kinase-activated protein kinase 1b) (MAPK-activated protein kinase 1b) (MAPKAP kinase 1b) (MAPKAPK-1b) (Ribosomal S6 kinase 2) (RSK-2) (pp90RSK2),Mus musculus (Mouse),3,False,False
+P19784,CSNK2A2 CK2A2,Casein kinase II subunit alpha' (CK II alpha') (EC 2.7.11.1),Homo sapiens (Human),2,False,True
+P24826,CHS1,Chalcone synthase 1 (EC 2.3.1.74) (Naringenin-chalcone synthase 1),Glycine max (Soybean) (Glycine hispida),1,False,False
+P24941,CDK2 CDKN2,Cyclin-dependent kinase 2 (EC 2.7.11.22) (Cell division protein kinase 2) (p33 protein kinase),Homo sapiens (Human),1,False,True
+P27338,MAOB,Amine oxidase [flavin-containing] B (EC 1.4.3.21) (EC 1.4.3.4) (Monoamine oxidase type B) (MAO-B),Homo sapiens (Human),5,False,True
+P28012,CHI1 CHI-1,Chalcone--flavanone isomerase 1 (Chalcone isomerase 1) (EC 5.5.1.6),Medicago sativa (Alfalfa),5,False,False
+P28523,ACK2,Casein kinase II subunit alpha (EC 2.7.11.1) (CK II) (CK2-alpha),Zea mays (Maize),2,False,False
+P34913,EPHX2,Bifunctional epoxide hydrolase 2 [Includes: Cytosolic epoxide hydrolase 2 (CEH) (EC 3.3.2.10) (Epoxide hydratase) (Soluble epoxide hydrolase) (SEH); Lipid-phosphate phosphatase (EC 3.1.3.76)],Homo sapiens (Human),1,False,True
+P37231,PPARG NR1C3,Peroxisome proliferator-activated receptor gamma (PPAR-gamma) (Nuclear receptor subfamily 1 group C member 3),Homo sapiens (Human),1,True,True
+P40947,ssb PA4232,Single-stranded DNA-binding protein (SSB),Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1),1,False,False
+P42330,AKR1C3 DDH1 HSD17B5 KIAA0119 PGFS,"Aldo-keto reductase family 1 member C3 (EC 1.1.1.-) (EC 1.1.1.210) (EC 1.1.1.53) (EC 1.1.1.62) (17-beta-hydroxysteroid dehydrogenase type 5) (17-beta-HSD 5) (3-alpha-HSD type II, brain) (3-alpha-hydroxysteroid dehydrogenase type 2) (3-alpha-HSD type 2) (EC 1.1.1.357) (Chlordecone reductase homolog HAKRb) (Dihydrodiol dehydrogenase 3) (DD-3) (DD3) (Dihydrodiol dehydrogenase type I) (HA1753) (Prostaglandin F synthase) (PGFS) (EC 1.1.1.188) (Testosterone 17-beta-dehydrogenase 5) (EC 1.1.1.239, EC 1.1.1.64)",Homo sapiens (Human),2,True,True
+P43490,NAMPT PBEF PBEF1,Nicotinamide phosphoribosyltransferase (NAmPRTase) (Nampt) (EC 2.4.2.12) (Pre-B-cell colony-enhancing factor 1) (Pre-B cell-enhancing factor) (Visfatin),Homo sapiens (Human),1,False,True
+P46422,GSTF2 PM24.1 At4g02520 T10P11.18,Glutathione S-transferase F2 (AtGSTF2) (EC 2.5.1.18) (24 kDa auxin-binding protein) (AtPM24) (GST class-phi member 2),Arabidopsis thaliana (Mouse-ear cress),2,False,False
+P51094,UFGT AlUFGT1 AlUFGT2 FlUFGT1 FlUFGT2 ITUFGT1 ITUFGT2 RUUFGT1 RUUFGT2 VVGT1 GSVIVT00014047001 LOC100233099 VITISV_008354,Anthocyanidin 3-O-glucosyltransferase UFGT (EC 2.4.1.115) (Flavonol 3-O-glucosyltransferase) (EC 2.4.1.91) (UDP-glucose flavonoid 3-O-glucosyltransferase),Vitis vinifera (Grape),2,False,False
+P51110,DFR,Dihydroflavonol 4-reductase (DFR) (EC 1.1.1.219) (Dihydrokaempferol 4-reductase) (Flavanone 4-reductase) (FNR) (EC 1.1.1.234),Vitis vinifera (Grape),3,False,False
+P53355,DAPK1 DAPK,Death-associated protein kinase 1 (DAP kinase 1) (EC 2.7.11.1),Homo sapiens (Human),12,True,True
+P60487,Pdxp Cin Plp Plpp,Chronophin (EC 3.1.3.16) (EC 3.1.3.74) (Pyridoxal 5'-phosphate phosphatase) (Pyridoxal phosphate phosphatase) (PLP phosphatase),Mus musculus (Mouse),1,False,False
+P68400,CSNK2A1 CK2A1,Casein kinase II subunit alpha (CK II alpha) (EC 2.7.11.1),Homo sapiens (Human),3,False,True
+P93799,,deleted,,1,False,False
+Q01782,PTR1 HMTXR L1063.01 LmjF23.0270 LmjF_23_0270,Pteridine reductase 1 (EC 1.5.1.33) (H region methotrexate resistance protein),Leishmania major,2,False,False
+Q04760,GLO1,Lactoylglutathione lyase (EC 4.4.1.5) (Aldoketomutase) (Glyoxalase I) (Glx I) (Ketone-aldehyde mutase) (Methylglyoxalase) (S-D-lactoylglutathione methylglyoxal lyase),Homo sapiens (Human),4,False,True
+Q04828,AKR1C1 DDH DDH1,Aldo-keto reductase family 1 member C1 (EC 1.1.1.-) (EC 1.1.1.112) (EC 1.1.1.209) (EC 1.1.1.210) (EC 1.1.1.357) (EC 1.1.1.51) (EC 1.1.1.53) (EC 1.1.1.62) (EC 1.3.1.20) (20alpha-hydroxysteroid dehydrogenase) (20-alpha-HSD) (EC 1.1.1.149) (3beta-hydroxysteroid 3-dehydrogenase) (EC 1.1.1.270) (Chlordecone reductase homolog HAKRC) (Dihydrodiol dehydrogenase 1) (DD1) (High-affinity hepatic bile acid-binding protein) (HBAB),Homo sapiens (Human),1,False,True
+Q07785,CRK2 PK5,Cyclin-dependent kinase 2 homolog (EC 2.7.11.22) (EC 2.7.11.23) (Cell division control protein 2 homolog) (Protein kinase 5) (PfPK5) (cdc2-related kinase 2),Plasmodium falciparum (isolate K1 / Thailand),1,False,False
+Q08499,PDE4D DPDE3,"3',5'-cyclic-AMP phosphodiesterase 4D (EC 3.1.4.53) (DPDE3) (PDE43) (cAMP-specific phosphodiesterase 4D)",Homo sapiens (Human),3,False,True
+Q10471,GALNT2,Polypeptide N-acetylgalactosaminyltransferase 2 (EC 2.4.1.41) (Polypeptide GalNAc transferase 2) (GalNAc-T2) (pp-GaNTase 2) (Protein-UDP acetylgalactosaminyltransferase 2) (UDP-GalNAc:polypeptide N-acetylgalactosaminyltransferase 2) [Cleaved into: Polypeptide N-acetylgalactosaminyltransferase 2 soluble form],Homo sapiens (Human),1,True,True
+Q13627,DYRK1A DYRK MNB MNBH,Dual specificity tyrosine-phosphorylation-regulated kinase 1A (EC 2.7.11.23) (EC 2.7.12.1) (Dual specificity YAK1-related kinase) (HP86) (Protein kinase minibrain homolog) (MNBH) (hMNB),Homo sapiens (Human),2,True,True
+Q16539,MAPK14 CSBP CSBP1 CSBP2 CSPB1 MXI2 SAPK2A,Mitogen-activated protein kinase 14 (MAP kinase 14) (MAPK 14) (EC 2.7.11.24) (Cytokine suppressive anti-inflammatory drug-binding protein) (CSAID-binding protein) (CSBP) (MAP kinase MXI2) (MAX-interacting protein 2) (Mitogen-activated protein kinase p38 alpha) (MAP kinase p38 alpha) (Stress-activated protein kinase 2a) (SAPK2a),Homo sapiens (Human),1,False,True
+Q4W2K4,lar1 LAR1,Leucoanthocyanidin reductase 1 (EC 1.17.1.3),Vitis vinifera (Grape),1,False,False
+Q6NVY1,HIBCH,"3-hydroxyisobutyryl-CoA hydrolase, mitochondrial (EC 3.1.2.4) (3-hydroxyisobutyryl-coenzyme A hydrolase) (HIB-CoA hydrolase) (HIBYL-CoA-H)",Homo sapiens (Human),1,False,True
+Q6VT83,,Ara h 8 allergen,Arachis hypogaea (Peanut),2,False,False
+Q7SIC2,,"Quercetin 2,3-dioxygenase (EC 1.13.11.24) (2,3QD) (Flavonol 2,4-dioxygenase) (Quercetinase)",Aspergillus japonicus,2,False,False
+Q86U86,PBRM1 BAF180 PB1,Protein polybromo-1 (hPB1) (BRG1-associated factor 180) (BAF180) (Polybromo-1D),Homo sapiens (Human),2,False,True
+Q8N6T7,SIRT6 SIR2L6,NAD-dependent protein deacylase sirtuin-6 (EC 2.3.1.-) (NAD-dependent protein deacetylase sirtuin-6) (EC 2.3.1.286) (Protein mono-ADP-ribosyltransferase sirtuin-6) (EC 2.4.2.-) (Regulatory protein SIR2 homolog 6) (hSIRT6) (SIR2-like protein 6),Homo sapiens (Human),2,True,True
+Q8N884,CGAS C6orf150 MB21D1,Cyclic GMP-AMP synthase (cGAMP synthase) (cGAS) (h-cGAS) (EC 2.7.7.86) (2'3'-cGAMP synthase) (Mab-21 domain-containing protein 1),Homo sapiens (Human),1,True,True
+Q8NFU5,IPMK IMPK,"Inositol polyphosphate multikinase (EC 2.7.1.140) (EC 2.7.1.151) (EC 2.7.1.153) (Inositol 1,3,4,6-tetrakisphosphate 5-kinase)",Homo sapiens (Human),6,True,True
+Q92731,ESR2 ESTRB NR3A2,Estrogen receptor beta (ER-beta) (Nuclear receptor subfamily 3 group A member 2),Homo sapiens (Human),1,True,True
+Q96323,LDOX At4g22880 F7H19.60,Leucoanthocyanidin dioxygenase (LDOX) (Leucocyanidin oxygenase) (EC 1.14.20.4) (Anthocyanidin synthase) (ANS) (Leucoanthocyanidin hydroxylase) (Protein TANNIN DEFICIENT SEED 4) (TDS4) (Protein TRANSPARENT TESTA 11) (TT11) (Protein TRANSPARENT TESTA 17) (TT17) (Protein TRANSPARENT TESTA 18) (TT18),Arabidopsis thaliana (Mouse-ear cress),1,False,False
+Q96562,CHS2,Chalcone synthase 2 (EC 2.3.1.74) (Naringenin-chalcone synthase 2),Hordeum vulgare (Barley),2,False,False
+Q96GD0,PDXP CIN PLP PLPP,Chronophin (EC 3.1.3.16) (EC 3.1.3.74) (Pyridoxal phosphate phosphatase) (PLP phosphatase),Homo sapiens (Human),1,False,True
+Q9AIU0,ttgR T1E_0244,HTH-type transcriptional regulator TtgR (Toluene efflux pump ttgABC operon repressor),Pseudomonas putida (strain DOT-T1E),1,False,False
+Q9CPU0,Glo1,Lactoylglutathione lyase (EC 4.4.1.5) (Aldoketomutase) (Glyoxalase I) (Glx I) (Ketone-aldehyde mutase) (Methylglyoxalase) (S-D-lactoylglutathione methylglyoxal lyase),Mus musculus (Mouse),1,False,False
+Q9H2K2,TNKS2 PARP5B TANK2 TNKL,Poly [ADP-ribose] polymerase tankyrase-2 (EC 2.4.2.30) (ADP-ribosyltransferase diphtheria toxin-like 6) (ARTD6) (Poly [ADP-ribose] polymerase 5B) (Protein poly-ADP-ribosyltransferase tankyrase-2) (EC 2.4.2.-) (TNKS-2) (TRF1-interacting ankyrin-related ADP-ribose polymerase 2) (Tankyrase II) (Tankyrase-2) (TANK2) (Tankyrase-like protein) (Tankyrase-related protein),Homo sapiens (Human),1,False,True
+Q9NWT6,HIF1AN FIH1,Hypoxia-inducible factor 1-alpha inhibitor (EC 1.14.11.30) (EC 1.14.11.n4) (Factor inhibiting HIF-1) (FIH-1) (Hypoxia-inducible factor asparagine hydroxylase),Homo sapiens (Human),1,False,True
+Q9QZL0,Ripk3 Rip3,Receptor-interacting serine/threonine-protein kinase 3 (EC 2.7.11.1) (RIP-like protein kinase 3) (Receptor-interacting protein 3) (RIP-3) (mRIP3),Mus musculus (Mouse),1,False,False
+Q9WV60,Gsk3b,Glycogen synthase kinase-3 beta (GSK-3 beta) (EC 2.7.11.26) (Serine/threonine-protein kinase GSK3B) (EC 2.7.11.1),Mus musculus (Mouse),1,False,False
+R7S7J5,,deleted,,1,False,False
+T1KUK4,107367435,Uncharacterized protein,Tetranychus urticae (Two-spotted spider mite),1,False,False
+V9P0A9,tai,Chalcone isomerase (EC 5.5.1.6) (Taxifolin isomerase),Eubacterium ramulus,1,False,False

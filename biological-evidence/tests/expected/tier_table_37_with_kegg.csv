@@ -1,0 +1,38 @@
+target,uniprot,tier_final,n_kegg,n_cancer_core,n_chemcarc,kegg_cancer_core,kegg_chemcarc,any_cancer_core,any_cancer_incl_chem,ot_num,ot_ge30
+DAPK1,P53355,A,3,2,0,Pathways in cancer;Bladder cancer,,True,True,0.33,True
+ESR2,Q92731,A,8,2,1,Pathways in cancer;Breast cancer,Chem. carcinogenesis - receptor activation,True,True,0.62,True
+IPMK,Q8NFU5,A,3,0,0,,,False,False,0.37,True
+PIM1,P11309,A,5,3,0,Pathways in cancer;MicroRNAs in cancer;Acute myeloid leukemia,,True,True,0.54,True
+DYRK1A,Q13627,B,1,0,0,,,False,False,0.3,True
+MIF,P14174,B,3,0,0,,,False,False,,False
+PPARG,P37231,A,13,3,0,Pathways in cancer;Transcriptional misregulation in cancer;Thyroid cancer,,True,True,0.52,True
+SIRT6,Q8N6T7,B,4,1,0,Central carbon metabolism in cancer,,True,True,,False
+AKR1C3,P42330,C,7,0,1,,Chem. carcinogenesis - ROS,False,True,,False
+CGAS,Q8N884,C,6,0,0,,,False,False,,False
+GALNT2,Q10471,C,3,0,0,,,False,False,,False
+TTR,P02766,A,2,0,0,,,False,False,0.49,True
+PBRM1,Q86U86,A,2,1,0,Hepatocellular carcinoma,,True,True,0.63,True
+ALDH2,P05091,A,15,0,0,,,False,False,0.41,True
+BRD4,O60885,B,0,0,0,,,False,False,0.49,True
+GLO1,Q04760,B,2,0,0,,,False,False,,False
+PDE4D,Q08499,B,5,0,0,,,False,False,0.38,True
+CSNK2A1,P68400,B,10,1,0,PD-L1 / PD-1 checkpoint in cancer,,True,True,,False
+PARP1,P09874,A,6,0,0,,,False,False,0.62,True
+PDE5A,O76074,B,3,0,0,,,False,False,0.61,True
+CYP1A2,P05177,B,11,0,3,,Chem. carcinogenesis - DNA adducts;Chem. carcinogenesis - receptor activation;Chem. carcinogenesis - ROS,False,True,,False
+RARG,P13631,B,0,0,0,,,False,False,0.6,True
+CDK2,P24941,A,20,5,0,Pathways in cancer;Viral carcinogenesis;Prostate cancer;Small cell lung cancer;Gastric cancer,,True,True,0.31,True
+EPHX2,P34913,A,6,0,2,,Chem. carcinogenesis - receptor activation;Chem. carcinogenesis - ROS,False,True,0.3,True
+AKR1C1,Q04828,B,4,0,1,,Chem. carcinogenesis - ROS,False,True,0.34,True
+TNKS2,Q9H2K2,A,0,0,0,,,False,False,0.38,True
+HIF1AN,Q9NWT6,B,0,0,0,,,False,False,,False
+MAOB,P27338,B,14,0,0,,,False,False,,False
+AMY2A,P04746,C,5,0,0,,,False,False,,False
+CSNK2A2,P19784,C,10,1,0,PD-L1 / PD-1 checkpoint in cancer,,True,True,,False
+PDXK,O00764,C,3,0,0,,,False,False,,False
+STK17B,O94768,C,0,0,0,,,False,False,,False
+UCHL3,P15374,C,0,0,0,,,False,False,,False
+NAMPT,P43490,C,3,0,0,,,False,False,,False
+MAPK14,Q16539,C,65,2,1,Proteoglycans in cancer;PD-L1 / PD-1 checkpoint in cancer,Chem. carcinogenesis - ROS,True,True,0.21,True
+HIBCH,Q6NVY1,C,5,0,0,,,False,False,0.19,True
+PDXP,Q96GD0,C,3,0,0,,,False,False,,False

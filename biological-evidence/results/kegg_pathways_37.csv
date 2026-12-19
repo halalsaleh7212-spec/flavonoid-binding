@@ -1,0 +1,38 @@
+target,n_kegg,n_cancer_core,n_chemcarc,kegg_cancer_core,kegg_chemcarc,any_cancer_core,any_cancer_incl_chem
+DAPK1,3,2,0,Pathways in cancer;Bladder cancer,,True,True
+ESR2,8,2,1,Pathways in cancer;Breast cancer,Chem. carcinogenesis - receptor activation,True,True
+IPMK,3,0,0,,,False,False
+PIM1,5,3,0,Pathways in cancer;MicroRNAs in cancer;Acute myeloid leukemia,,True,True
+DYRK1A,1,0,0,,,False,False
+MIF,3,0,0,,,False,False
+PPARG,13,3,0,Pathways in cancer;Transcriptional misregulation in cancer;Thyroid cancer,,True,True
+SIRT6,4,1,0,Central carbon metabolism in cancer,,True,True
+AKR1C3,7,0,1,,Chem. carcinogenesis - ROS,False,True
+CGAS,6,0,0,,,False,False
+GALNT2,3,0,0,,,False,False
+TTR,2,0,0,,,False,False
+PBRM1,2,1,0,Hepatocellular carcinoma,,True,True
+ALDH2,15,0,0,,,False,False
+BRD4,0,0,0,,,False,False
+GLO1,2,0,0,,,False,False
+PDE4D,5,0,0,,,False,False
+CSNK2A1,10,1,0,PD-L1 / PD-1 checkpoint in cancer,,True,True
+PARP1,6,0,0,,,False,False
+PDE5A,3,0,0,,,False,False
+CYP1A2,11,0,3,,Chem. carcinogenesis - DNA adducts;Chem. carcinogenesis - receptor activation;Chem. carcinogenesis - ROS,False,True
+RARG,0,0,0,,,False,False
+CDK2,20,5,0,Pathways in cancer;Viral carcinogenesis;Prostate cancer;Small cell lung cancer;Gastric cancer,,True,True
+EPHX2,6,0,2,,Chem. carcinogenesis - receptor activation;Chem. carcinogenesis - ROS,False,True
+AKR1C1,4,0,1,,Chem. carcinogenesis - ROS,False,True
+TNKS2,0,0,0,,,False,False
+HIF1AN,0,0,0,,,False,False
+MAOB,14,0,0,,,False,False
+AMY2A,5,0,0,,,False,False
+CSNK2A2,10,1,0,PD-L1 / PD-1 checkpoint in cancer,,True,True
+PDXK,3,0,0,,,False,False
+STK17B,0,0,0,,,False,False
+UCHL3,0,0,0,,,False,False
+NAMPT,3,0,0,,,False,False
+MAPK14,65,2,1,Proteoglycans in cancer;PD-L1 / PD-1 checkpoint in cancer,Chem. carcinogenesis - ROS,True,True
+HIBCH,5,0,0,,,False,False
+PDXP,3,0,0,,,False,False

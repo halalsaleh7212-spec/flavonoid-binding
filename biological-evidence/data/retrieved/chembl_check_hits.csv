@@ -1,0 +1,11 @@
+target,uniprot,chembl_target,flavonoid,type,value_nM,assay,assay_description,document,journal,year
+PARP1,P09874,CHEMBL3105,luteolin,IC50,4265.8,CHEMBL2341185,Inhibition of human recombinant ARTD1 by fluorescence assay,CHEMBL2331472,J Med Chem,2013
+TNKS2,Q9H2K2,CHEMBL6154,luteolin,IC50,1071.52,CHEMBL2341186,Inhibition of human TNKS2 ART domain by fluorescence assay,CHEMBL2331472,J Med Chem,2013
+CDK2,P24941,CHEMBL301,luteolin,IC50,20000.0,CHEMBL897015,Inhibition of CDK2,CHEMBL1148833,Bioorg Med Chem Lett,2007
+CDK2,P24941,CHEMBL301,quercetin,IC50,40000.0,CHEMBL897015,Inhibition of CDK2,CHEMBL1148833,Bioorg Med Chem Lett,2007
+PPARG,P37231,CHEMBL235,quercetin,IC50,26000.0,CHEMBL5241789,Agonist activity at PPARgamma (unknown origin) [labelled IC50; check before citing],CHEMBL5241076,Eur J Med Chem,2021
+EPHX2,P34913,CHEMBL2409,quercetin,IC50,33540.0,CHEMBL3243099,"Inhibition of sEH (unknown origin), PHOME hydrolysis, fluorescence",CHEMBL3232869,Bioorg Med Chem Lett,2014
+MAOB,P27338,CHEMBL2039,genistein,IC50,6800.0,CHEMBL4433006,"Inhibition of recombinant human MAO-B, MAO-Glow assay",CHEMBL4431386,Bioorg Med Chem Lett,2016
+MAOB,P27338,CHEMBL2039,apigenin,IC50,12800.0,CHEMBL1071606,Inhibition of human MAOB,CHEMBL1159098,Bioorg Med Chem,2010
+MAOB,P27338,CHEMBL2039,luteolin,IC50,59700.0,CHEMBL1071606,Inhibition of human MAOB,CHEMBL1159098,Bioorg Med Chem,2010
+MAOB,P27338,CHEMBL2039,quercetin,IC50,90000.0,CHEMBL1071606,Inhibition of human MAOB,CHEMBL1159098,Bioorg Med Chem,2010

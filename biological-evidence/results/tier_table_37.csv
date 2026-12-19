@@ -1,0 +1,38 @@
+target,uniprot,geneid,ot_cancer_disease,ot_cancer_score,cancer_related,ot_cancer_nonlit,bindingdb_best_flavonoid,chembl_best_flavonoid,bindingdb_capped,disease_ok,bindingdb_ok,chembl_ok,tier_bindingdb_only,tier_final
+DAPK1,P53355,1612,plasma cell myeloma,0.3282235869435144,True,0.5336954564388217,morin IC50 1.6 uM,,False,True,True,False,A,A
+ESR2,Q92731,2100,breast cancer,0.620836499160382,True,0.9720563580727324,genistein IC50 0.0013 uM,,True,True,True,False,A,A
+IPMK,Q8NFU5,253430,hereditary neuroendocrine tumor of small intestine,0.3695798546847018,True,0.607930797611621,myricetin IC50 1.1 uM,,False,True,True,False,A,A
+PIM1,P11309,5292,diffuse large B-cell lymphoma,0.5426503853763736,True,0.6979839712119812,quercetin Kd 0.025 uM,,True,True,True,False,A,A
+DYRK1A,Q13627,1859,ovarian neoplasm,0.3014547644597717,True,0.4958701971410194,,,True,True,False,False,B,B
+MIF,P14174,4282,,,,,morin Ki 8.95 uM,,False,False,True,False,B,B
+PPARG,P37231,5468,colon carcinoma,0.5243240109597325,True,0.6839221473130737,,quercetin 26 uM (CHEMBL5241789),True,True,False,True,B,A
+SIRT6,Q8N6T7,51548,,,,,luteolin IC50 1.9 uM,,False,False,True,False,B,B
+AKR1C3,P42330,8644,,,,,,,True,False,False,False,C,C
+CGAS,Q8N884,115004,,,,,,,True,False,False,False,C,C
+GALNT2,Q10471,2590,,,,,,,False,False,False,False,C,C
+TTR,P02766,7276,classic familial adenomatous polyposis,0.4869094916370236,True,0.7599134970145264,luteolin Kd 0.07 uM,,False,True,True,False,A,A
+PBRM1,Q86U86,55193,clear cell renal carcinoma,0.6346274961842646,True,0.7835552502549783,luteolin Kd 12.9 uM,,False,True,True,False,A,A
+ALDH2,P05091,217,colorectal cancer,0.4112005953533362,True,0.6616807573740179,daidzein IC50 9 uM,,False,True,True,False,A,A
+BRD4,O60885,23476,neoplasm,0.4940436760910746,True,0.7149941658576676,,,True,True,False,False,B,B
+GLO1,Q04760,2739,,,,,myricetin IC50 0.56 uM,,False,False,True,False,B,B
+PDE4D,Q08499,5144,breast carcinoma,0.3771282801039837,True,0.5984246861523405,,,True,True,False,False,B,B
+CSNK2A1,P68400,1457,,,,,fisetin Ki 0.35 uM,,True,False,True,False,B,B
+PARP1,P09874,142,ovarian cancer,0.6213666842244865,True,0.9745529543048757,,luteolin 4.27 uM (CHEMBL2341185),True,True,False,True,B,A
+PDE5A,O76074,8654,benign prostatic hyperplasia,0.6067597621427674,True,0.9683689878199429,,,True,True,False,False,B,B
+CYP1A2,P05177,1544,,,,,kaempferol IC50 0.716 uM,,True,False,True,False,B,B
+RARG,P13631,5916,acute promyelocytic leukemia,0.598927765801582,True,0.9551490478722064,,,False,True,False,False,B,B
+CDK2,P24941,1017,B-cell chronic lymphocytic leukemia,0.3087540450669031,True,0.4937416696556436,,luteolin 20 uM (CHEMBL897015),True,True,False,True,B,A
+EPHX2,P34913,2053,lung carcinoma,0.3022608618718171,True,0.4885928406512222,,quercetin 33.5 uM (CHEMBL3243099),True,True,False,True,B,A
+AKR1C1,Q04828,1645,Peyronie disease,0.3425321982435924,True,0.5634394565784451,,,False,True,False,False,B,B
+TNKS2,Q9H2K2,80351,cancer,0.3755148192718529,True,0.607930797611621,,luteolin 1.07 uM (CHEMBL2341186),True,True,False,True,B,A
+HIF1AN,Q9NWT6,55662,,,,,quercetin IC50 10.2 uM,,False,False,True,False,B,B
+MAOB,P27338,4129,,,,,,genistein 6.8 uM (CHEMBL4433006),True,False,False,True,C,B
+AMY2A,P04746,279,,,,,,,False,False,False,False,C,C
+CSNK2A2,P19784,1459,,,,,,,False,False,False,False,C,C
+PDXK,O00764,8566,,,,,,,False,False,False,False,C,C
+STK17B,O94768,9262,,,,,,,False,False,False,False,C,C
+UCHL3,P15374,7347,,,,,,,False,False,False,False,C,C
+NAMPT,P43490,10135,,,,,,,True,False,False,False,C,C
+MAPK14,Q16539,1432,melanoma,0.2139806241216422,True,0.3267628037162463,,,True,False,False,False,C,C
+HIBCH,Q6NVY1,26275,cervical carcinoma,0.1895060465774759,True,0.3117230568380295,,,False,False,False,False,C,C
+PDXP,Q96GD0,57026,,,,,,,False,False,False,False,C,C

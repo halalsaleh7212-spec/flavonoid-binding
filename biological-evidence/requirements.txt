@@ -1,0 +1,5 @@
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+# only for scripts/flavonoid_filter.py (substructure filter used when the BindingDB tables were built)
+rdkit>=2024.3

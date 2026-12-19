@@ -11,3 +11,11 @@
 !/configs/harmony_confidence.json
 !/patches/
 !/patches/*.patch
+
+# Self-contained biological evidence analysis and frozen research data.
+!/biological-evidence/
+!/biological-evidence/**
+biological-evidence/**/__pycache__/
+biological-evidence/**/*.pyc
+biological-evidence/**/.DS_Store
+biological-evidence/.venv/

@@ -1,0 +1,5 @@
+tier,n_complexes,pre_cutoff,Boltz-2_success,Boltz-2_scorable,Chai-1_success,Chai-1_scorable,Protenix_success,Protenix_scorable,Harmony_success,Harmony_scorable
+A,31,28,26,31,26,31,21,31,20,31
+B,35,14,19,30,17,29,15,29,9,30
+C,16,10,8,16,6,16,6,16,8,16
+untiered,111,63,62,108,52,108,61,106,32,110

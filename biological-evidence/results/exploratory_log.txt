@@ -1,0 +1,54 @@
+complexes (unique PDB ids) among the 37 proteins: 77 | scored model rows: 306
+
+== (a) pooled complex-level success, KEGG cancer pathway vs none ==
+Boltz-2                            KEGG-cancer  23/26 | none  30/51 | Fisher p=0.009
+Chai-1                             KEGG-cancer  19/26 | none  30/50 | Fisher p=0.318
+Protenix                           KEGG-cancer  19/26 | none  23/50 | Fisher p=0.030
+Harmony (ESMFold, known pocket)    KEGG-cancer  22/26 | none  15/51 | Fisher p=0.000
+
+== same, pre-cutoff only / held-out only ==
+pre-cutoff Boltz-2                            KEGG-cancer  21/24 | none  20/28 | p=0.190
+pre-cutoff Chai-1                             KEGG-cancer  18/24 | none  20/28 | p=1.000
+pre-cutoff Protenix                           KEGG-cancer  19/24 | none  16/28 | p=0.139
+pre-cutoff Harmony (ESMFold, known pocket)    KEGG-cancer  21/24 | none   8/28 | p=0.000
+held-out   Boltz-2                            KEGG-cancer    2/2 | none  10/23 | p=0.220
+held-out   Chai-1                             KEGG-cancer    1/2 | none  10/22 | p=1.000
+held-out   Protenix                           KEGG-cancer    0/2 | none   7/22 | p=1.000
+held-out   Harmony (ESMFold, known pocket)    KEGG-cancer    1/2 | none   7/23 | p=1.000
+
+KEGG-cancer=True: complexes 26, pre-cutoff 24, proteins 10, largest contributors {'DAPK1': 12, 'CSNK2A1': 3, 'PBRM1': 2}
+
+KEGG-cancer=False: complexes 51, pre-cutoff 28, proteins 26, largest contributors {'BRD4': 7, 'IPMK': 6, 'MAOB': 5}
+
+== (a) with DAPK1 removed ==
+Boltz-2                            KEGG-cancer  12/14 | none  30/51 | p=0.112
+Chai-1                             KEGG-cancer   8/14 | none  30/50 | p=1.000
+Protenix                           KEGG-cancer  12/14 | none  23/50 | p=0.013
+Harmony (ESMFold, known pocket)    KEGG-cancer  11/14 | none  15/51 | p=0.002
+
+== (b) protein-level mean success (each protein once) ==
+Boltz-2                            KEGG-cancer proteins n=10 mean 0.84 | none n=26 mean 0.54 | Mann-Whitney p=0.120
+Chai-1                             KEGG-cancer proteins n=10 mean 0.64 | none n=26 mean 0.57 | Mann-Whitney p=0.707
+Protenix                           KEGG-cancer proteins n=10 mean 0.81 | none n=26 mean 0.39 | Mann-Whitney p=0.012
+Harmony (ESMFold, known pocket)    KEGG-cancer proteins n=10 mean 0.79 | none n=26 mean 0.37 | Mann-Whitney p=0.029
+
+== (a) cluster bootstrap: resample PROTEINS, difference of POOLED complex-level rates, 4000 reps, seed 0 ==
+Boltz-2                            pooled difference +0.30  95% CI [+0.05, +0.51]
+Chai-1                             pooled difference +0.13  95% CI [-0.30, +0.38]
+Protenix                           pooled difference +0.27  95% CI [+0.07, +0.59]
+Harmony (ESMFold, known pocket)    pooled difference +0.55  95% CI [+0.23, +0.73]
+
+== Spearman correlations at protein level (n = proteins with at least one scored complex) ==
+n_kegg         vs mean(Boltz-2, Chai-1, Protenix) rho=+0.10 p=0.569 | vs Harmony rho=-0.10 p=0.570   (n=36)
+n_cancer_core  vs mean(Boltz-2, Chai-1, Protenix) rho=+0.33 p=0.050 | vs Harmony rho=+0.36 p=0.029   (n=36)
+ot_num_f       vs mean(Boltz-2, Chai-1, Protenix) rho=+0.36 p=0.029 | vs Harmony rho=+0.03 p=0.843   (n=36)
+n              vs mean(Boltz-2, Chai-1, Protenix) rho=+0.01 p=0.939 | vs Harmony rho=-0.08 p=0.662   (n=36)
+pre_frac       vs mean(Boltz-2, Chai-1, Protenix) rho=+0.38 p=0.021 | vs Harmony rho=+0.21 p=0.227   (n=36)
+
+== annotation-bias check ==
+n_kegg vs n: rho=-0.04 p=0.834
+n_kegg vs pre_frac: rho=+0.21 p=0.211
+n_cancer_core vs n: rho=+0.01 p=0.941
+n_cancer_core vs pre_frac: rho=+0.42 p=0.011
+
+proteins among the 37 with no scored complex: ['GLO1']

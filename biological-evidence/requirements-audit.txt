@@ -1,0 +1,6 @@
+# Exact package versions used by the 19 December 2026 offline publication audit.
+# Python 3.12.14. Original research environment is documented separately.
+pandas==2.2.3
+numpy==2.3.5
+scipy==1.18.1
+rdkit==2026.9.3

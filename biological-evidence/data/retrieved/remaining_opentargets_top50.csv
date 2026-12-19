@@ -1,0 +1,1301 @@
+target,disease,score,areas,cancer_related,nonlit
+PDXK,"neuropathy, hereditary motor and sensory, type VIc, with optic atrophy",0.5809141648628545,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.765581316331371
+PDXK,neurodegenerative disease,0.42931042609188946,nervous system disorder,False,0.7061830520488881
+PDXK,autoimmune disorder of central nervous system,0.3695798546847018,nervous system disorder; immune system disorder; phenotype,False,0.607930797611621
+PDXK,hypertensive disorder,0.18760479419639456,cardiovascular disorder; phenotype,False,0.3070758140451121
+PDXK,ovarian neoplasm,0.16939144227655092,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True,0.278636060127303
+PDXK,essential hypertension,0.15615574858141165,cardiovascular disorder; phenotype,False,0.2568643490260751
+PDXK,coronary artery disorder,0.1503094347934256,cardiovascular disorder,False,0.24603174517835455
+PDXK,Abnormality of refraction,0.10748590639197293,phenotype,False,0.1768061542765279
+PDXK,refractive error,0.10566611747136159,disorder of visual system,False,0.17381273968433952
+PDXK,hepatocellular carcinoma,0.07623009828028605,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+PDXK,Miyoshi myopathy,0.06541563427919223,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXK,cardiovascular disorder,0.059270491704781075,cardiovascular disorder,False,0.09627959666686378
+PDXK,neoplasm,0.04958938146729555,cancer or benign tumor,True,0.0
+PDXK,colorectal carcinoma,0.04748895810556926,gastrointestinal disease; cancer or benign tumor,True,0.0
+PDXK,Increased blood pressure,0.041038700487531284,phenotype,False,0.06750554610616884
+PDXK,Parkinson disease,0.03929711621947552,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+PDXK,response to xenobiotic stimulus,0.03552067824559135,biological_process,False,0.05842881851872205
+PDXK,breast cancer,0.0353973309734953,reproductive system or breast disease; cancer or benign tumor,True,0.0
+PDXK,experimental autoimmune encephalomyelitis,0.033262186921623166,non-human animal disease,False,0.0
+PDXK,spinal cord injury,0.03249222889103003,"nervous system disorder; injury, poisoning or other complication; musculoskeletal or connective tissue disease",False,0.0
+PDXK,non-small cell lung carcinoma,0.029923563550849755,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+PDXK,hair color,0.02969499938489243,phenotype,False,0.04884601915473806
+PDXK,major depressive disorder,0.028524681229055097,psychiatric disorder; nervous system disorder,False,0.046920934654273265
+PDXK,Hypoventilation,0.028514050327718622,phenotype,False,0.04690344762881207
+PDXK,benign neoplasm of eye,0.0283296126759252,disorder of visual system; nervous system disorder; cancer or benign tumor,True,0.04660006169653488
+PDXK,neuropathy,0.028054806769115714,nervous system disorder; phenotype,False,0.0
+PDXK,cancer,0.02181342341224328,cancer or benign tumor,True,0.0
+PDXK,cardiomyopathy,0.021452229562241583,cardiovascular disorder; musculoskeletal or connective tissue disease,False,0.035287288695557126
+PDXK,benign urinary system neoplasm,0.021452229562241583,urinary system disorder; cancer or benign tumor,True,0.035287288695557126
+PDXK,crystal arthropathy,0.02079875852759345,musculoskeletal or connective tissue disease; phenotype,False,0.034212378463643514
+PDXK,acute myeloid leukemia,0.020351624765198372,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.0
+PDXK,eye color,0.01993498798436002,phenotype,False,0.03279154150880108
+PDXK,ovarian serous adenocarcinoma,0.019218152443604492,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True,0.0
+PDXK,age-related macular degeneration,0.017739833024865686,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+PDXK,infection,0.016683861251174898,biological_process,False,0.0
+PDXK,leukemia,0.01581318013943683,hematologic disorder; cancer or benign tumor,True,0.0
+PDXK,metabolic disease,0.014783194187388075,nutritional or metabolic disease,False,0.0
+PDXK,Other metabolic disease,0.014783194187388075,"genetic, familial or congenital disease",False,0.0
+PDXK,visceral leishmaniasis,0.01449574318929997,"genetic, familial or congenital disease; infectious disease",False,0.0
+PDXK,hereditary optic atrophy,0.01273264196031245,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+PDXK,optic atrophy,0.01273264196031245,disorder of visual system; nervous system disorder; phenotype,False,0.0
+PDXK,Leber hereditary optic neuropathy,0.01273264196031245,"disorder of visual system; nervous system disorder; genetic, familial or congenital disease; nutritional or metabolic disease; cardiovascular disorder; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXK,gastric cancer,0.012177040245436447,gastrointestinal disease; cancer or benign tumor,True,0.0
+PDXK,Down syndrome,0.011456975495225754,"genetic, familial or congenital disease",False,0.0
+PDXK,IgA glomerulonephritis,0.011087395640541052,"urinary system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+PDXK,incontinentia pigmenti,0.011087395640541052,"nervous system disorder; integumentary system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+PDXK,inflammatory bowel disease,0.011087395640541052,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False,0.0
+PDXK,asthma,0.011053869764433743,phenotype; respiratory or thoracic disease,False,0.0
+PDXK,anxiety,0.010348235931171651,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False,0.0
+PDXK,malaria,0.009588544007653096,hematologic disorder; infectious disease,False,0.0
+BRD4,Cornelia de Lange syndrome 6,0.6973179614270768,"genetic, familial or congenital disease",False,0.8632092212458029
+BRD4,Cornelia de Lange syndrome,0.504914098870027,"genetic, familial or congenital disease",False,0.6511060704285561
+BRD4,neoplasm,0.49404367609107463,cancer or benign tumor,True,0.7149941658576676
+BRD4,syndromic intellectual disability,0.4528995797019528,nervous system disorder,False,0.607930797611621
+BRD4,3q26 microduplication syndrome,0.4457899797660625,"genetic, familial or congenital disease",False,0.607930797611621
+BRD4,hereditary disease,0.41483695710059537,"genetic, familial or congenital disease",False,0.682375294573603
+BRD4,esophageal squamous cell carcinoma,0.39568431213335364,gastrointestinal disease; cancer or benign tumor,True,0.607930797611621
+BRD4,nut midline carcinoma,0.39114802953918676,cancer or benign tumor,True,0.607930797611621
+BRD4,cutaneous melanoma,0.37109477277516145,integumentary system disorder; cancer or benign tumor,True,0.607930797611621
+BRD4,skin squamous cell carcinoma,0.3709657791397694,integumentary system disorder; cancer or benign tumor,True,0.607930797611621
+BRD4,kidney neoplasm,0.3706423967669203,urinary system disorder; phenotype; cancer or benign tumor,True,0.607930797611621
+BRD4,squamous cell lung carcinoma,0.3705961992850847,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.607930797611621
+BRD4,colon adenocarcinoma,0.37050380432141355,gastrointestinal disease; cancer or benign tumor,True,0.607930797611621
+BRD4,skin basal cell carcinoma,0.37050380432141355,integumentary system disorder; cancer or benign tumor,True,0.607930797611621
+BRD4,endometrial endometrioid adenocarcinoma,0.3695798546847018,reproductive system or breast disease; cancer or benign tumor,True,0.607930797611621
+BRD4,lymphoid neoplasm,0.3695798546847018,hematologic disorder; cancer or benign tumor,True,0.607930797611621
+BRD4,hepatobiliary neoplasm,0.3695798546847018,hepatobiliary disorder; gastrointestinal disease; cancer or benign tumor,True,0.607930797611621
+BRD4,carcinoma of liver and intrahepatic biliary tract,0.3695798546847018,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.607930797611621
+BRD4,anaplastic lung carcinoma,0.3695798546847018,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.607930797611621
+BRD4,lung carcinoid tumor,0.3695798546847018,endocrine system disorder; respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.607930797611621
+BRD4,ovarian endometrioid adenocarcinoma with squamous differentiation,0.3695798546847018,reproductive system or breast disease; cancer or benign tumor; endocrine system disorder,True,0.607930797611621
+BRD4,bile duct carcinoma,0.3695798546847018,hepatobiliary disorder; gastrointestinal disease; endocrine system disorder; cancer or benign tumor,True,0.607930797611621
+BRD4,colorectal adenocarcinoma,0.3695798546847018,gastrointestinal disease; cancer or benign tumor,True,0.607930797611621
+BRD4,myelofibrosis,0.36007025704045215,"phenotype; immune system disorder; hematologic disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.5902585870643833
+BRD4,Intellectual disability,0.34047544112828154,phenotype,False,0.5592963338026914
+BRD4,Short stature,0.3307739699428081,phenotype,False,0.5440980638624009
+BRD4,acute myeloid leukemia,0.3160961515320997,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.4559480982087158
+BRD4,head and neck squamous cell carcinoma,0.315638459691995,cancer or benign tumor,True,0.39880618578355537
+BRD4,non-small cell lung carcinoma,0.3140090638720939,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.4559480982087158
+BRD4,small cell lung carcinoma,0.3110563425439681,endocrine system disorder; respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.4559480982087158
+BRD4,prostate adenocarcinoma,0.3103623180737792,reproductive system or breast disease; cancer or benign tumor,True,0.40656789615876293
+BRD4,hepatocellular carcinoma,0.30556890694363714,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.4559480982087158
+BRD4,breast carcinoma,0.3050613994410135,reproductive system or breast disease; cancer or benign tumor,True,0.4559480982087158
+BRD4,plasma cell myeloma,0.3035728376140683,immune system disorder; phenotype; hematologic disorder; cancer or benign tumor,True,0.4559480982087158
+BRD4,melanoma,0.30312803806787236,cancer or benign tumor,True,0.4559480982087158
+BRD4,pancreatic ductal adenocarcinoma,0.3018330778004646,gastrointestinal disease; cancer or benign tumor; endocrine system disorder; phenotype,True,0.4559480982087158
+BRD4,osteosarcoma,0.3012768621330796,cancer or benign tumor,True,0.4559480982087158
+BRD4,oral cavity squamous cell carcinoma,0.2972031228753727,gastrointestinal disease; cancer or benign tumor,True,0.4559480982087158
+BRD4,B-cell chronic lymphocytic leukemia,0.29706788192284644,hematologic disorder; immune system disorder; cancer or benign tumor,True,0.4559480982087158
+BRD4,diffuse large B-cell lymphoma,0.2968465057095785,hematologic disorder; immune system disorder; cancer or benign tumor,True,0.4559480982087158
+BRD4,mental disorder,0.29603346360244615,psychiatric disorder; nervous system disorder,False,0.48634463808929684
+BRD4,lung carcinoma,0.29497913647648116,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.4559480982087158
+BRD4,esophageal adenocarcinoma,0.293985734554816,gastrointestinal disease; cancer or benign tumor,True,0.4559480982087158
+BRD4,thyroid gland carcinoma,0.2909189150934416,endocrine system disorder; cancer or benign tumor,True,0.4559480982087158
+BRD4,prostate carcinoma,0.2909097940137927,reproductive system or breast disease; cancer or benign tumor,True,0.4559480982087158
+BRD4,uveal melanoma,0.2907278710255919,phenotype; disorder of visual system; cancer or benign tumor; nervous system disorder,True,0.4559480982087158
+BRD4,cardiovascular disorder,0.28937405490119433,cardiovascular disorder,False,0.4660802781689095
+BRD4,carcinoma of esophagus,0.28730213953552003,gastrointestinal disease; cancer or benign tumor,True,0.4559480982087158
+BRD4,urinary bladder carcinoma,0.2855564699337064,urinary system disorder; cancer or benign tumor,True,0.4559480982087158
+BRD4,ovarian serous adenocarcinoma,0.28497950929033655,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True,0.4559480982087158
+PDE5A,coronary artery disorder,0.6656215312484671,cardiovascular disorder,False,0.8932757310007899
+PDE5A,erectile dysfunction,0.6146558976427056,phenotype; reproductive system or breast disease,False,0.9967097752424418
+PDE5A,pulmonary arterial hypertension,0.6090906079900817,cardiovascular disorder; phenotype,False,0.9755913664589402
+PDE5A,benign prostatic hyperplasia,0.6067597621427674,cancer or benign tumor; reproductive system or breast disease,True,0.9683689878199427
+PDE5A,pulmonary hypertension,0.5961875499074418,cardiovascular disorder; phenotype,False,0.9685468197268967
+PDE5A,stroke disorder,0.5477404234129247,nervous system disorder; cardiovascular disorder; phenotype,False,0.890612893781055
+PDE5A,intermittent vascular claudication,0.47917054770579043,cardiovascular disorder,False,0.788199166070067
+PDE5A,cardiovascular disorder,0.4686879641302563,cardiovascular disorder,False,0.7143186871936548
+PDE5A,hypertensive disorder,0.46472128684763186,cardiovascular disorder; phenotype,False,0.7496112258594528
+PDE5A,heart failure,0.4104361845933324,cardiovascular disorder,False,0.6570151169709619
+PDE5A,chronic kidney disease,0.3902818075321195,urinary system disorder,False,0.6389672584123607
+PDE5A,lower urinary tract symptom,0.38798629733840845,phenotype,False,0.6382079981186856
+PDE5A,fetal growth restriction,0.380801316584356,pregnancy or perinatal disease; reproductive system or breast disease,False,0.6181682377490012
+PDE5A,connective tissue disorder,0.3727039850591011,musculoskeletal or connective tissue disease,False,0.607930797611621
+PDE5A,dysuria,0.3695798546847018,phenotype,False,0.607930797611621
+PDE5A,Giant Lymph Node Hyperplasia,0.3695798546847018,"hematologic disorder; immune system disorder; genetic, familial or congenital disease",False,0.607930797611621
+PDE5A,Airway obstruction,0.3695798546847018,phenotype,False,0.607930797611621
+PDE5A,Recurrent thrombophlebitis,0.3695798546847018,phenotype,False,0.607930797611621
+PDE5A,diabetes mellitus,0.3656582679489487,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.5792229543910723
+PDE5A,premature ejaculation,0.3616098551682376,psychiatric disorder; phenotype,False,0.5868220893612175
+PDE5A,idiopathic pulmonary fibrosis,0.35423715766174935,respiratory or thoracic disease; phenotype,False,0.5815533557819168
+PDE5A,peripheral arterial disease,0.3532772766502766,cardiovascular disorder,False,0.5796029111395795
+PDE5A,diabetic kidney disease,0.3497181713191276,nutritional or metabolic disease; urinary system disorder,False,0.5733125160809593
+PDE5A,COVID-19,0.34853189818051233,infectious disease,False,0.56240064936439
+PDE5A,alcoholic hepatitis,0.3464749541026632,hepatobiliary disorder; endocrine system disorder; psychiatric disorder; gastrointestinal disease,False,0.5699249905809346
+PDE5A,congestive heart failure,0.3451160095720794,cardiovascular disorder; phenotype,False,0.5424515846188694
+PDE5A,Raynaud disease,0.3414122233988365,"genetic, familial or congenital disease; cardiovascular disorder",False,0.5591781250364891
+PDE5A,ischemic stroke,0.33883029746958093,cardiovascular disorder; nervous system disorder; phenotype,False,0.5552687922685144
+PDE5A,Eisenmenger syndrome,0.33433887562445425,cardiovascular disorder; phenotype,False,0.5458289779389339
+PDE5A,obesity disorder,0.32694336197289503,endocrine system disorder; phenotype,False,0.46945767148897405
+PDE5A,Sepsis,0.3257744648544496,phenotype,False,0.5319394479101685
+PDE5A,transient ischemic attack,0.32449111241316814,cardiovascular disorder; nervous system disorder; phenotype,False,0.5319394479101685
+PDE5A,osteoradionecrosis,0.323793017132097,"injury, poisoning or other complication; musculoskeletal or connective tissue disease",False,0.5326149265741813
+PDE5A,metabolic dysfunction-associated steatohepatitis,0.31414184987128907,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False,0.5156756103773975
+PDE5A,carotid artery disorder,0.3129117907090669,cardiovascular disorder; nervous system disorder,False,0.51471613535357
+PDE5A,acute kidney injury,0.31185445855400296,urinary system disorder; phenotype,False,0.5089208237372683
+PDE5A,chronic obstructive pulmonary disease,0.3025266946873573,respiratory or thoracic disease,False,0.48927888734620256
+PDE5A,Insulin resistance,0.3004592640749606,phenotype,False,0.47515702271658306
+PDE5A,systemic sclerosis,0.2972535810262048,integumentary system disorder; immune system disorder; musculoskeletal or connective tissue disease; phenotype,False,0.46945767148897405
+PDE5A,Alzheimer disease,0.2949401851689432,psychiatric disorder; nervous system disorder; phenotype,False,0.4559480982087158
+PDE5A,persistent fetal circulation syndrome,0.2934677080604481,"genetic, familial or congenital disease; cardiovascular disorder; pregnancy or perinatal disease",False,0.47540019503562764
+PDE5A,type 2 diabetes mellitus,0.29072033284090065,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.4665024523339175
+PDE5A,major depressive disorder,0.2873020740161927,psychiatric disorder; nervous system disorder,False,0.46459253641142106
+PDE5A,myocardial infarction,0.28568479876150044,cardiovascular disorder,False,0.42555155832813474
+PDE5A,perinatal asphyxia,0.28152232125253424,respiratory or thoracic disease; phenotype,False,0.46308284159735214
+PDE5A,depressive disorder,0.280175900833404,psychiatric disorder; nervous system disorder,False,0.4559480982087158
+PDE5A,necrotizing enterocolitis,0.27930997517796335,"genetic, familial or congenital disease; gastrointestinal disease",False,0.4559480982087158
+PDE5A,kidney disorder,0.278952552026193,urinary system disorder,False,0.4551037498786996
+PDE5A,scleroderma,0.2783762695968449,immune system disorder; musculoskeletal or connective tissue disease; phenotype,False,0.4559480982087158
+PDE5A,"pulmonary hypertension, neonatal",0.27796511515119404,cardiovascular disorder; phenotype,False,0.4566235768727287
+STK17B,frozen shoulder,0.2958752092419293,musculoskeletal or connective tissue disease; phenotype,False,0.48669225248060277
+STK17B,neurodegenerative disease,0.2745757032945833,nervous system disorder,False,0.4516561825347711
+STK17B,placental retention,0.2711035445861136,pregnancy or perinatal disease; reproductive system or breast disease,False,0.4459447451111189
+STK17B,anxiety disorder,0.20124379464199588,psychiatric disorder; nervous system disorder,False,0.3282950725312943
+STK17B,hypothyroidism,0.1875838903997035,endocrine system disorder,False,0.3085612558808744
+STK17B,ulcerative colitis,0.1587082613848657,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False,0.26106303876754255
+STK17B,depressive disorder,0.13862916730957953,psychiatric disorder; nervous system disorder,False,0.22803445368159042
+STK17B,impetigo,0.12320145019078778,integumentary system disorder; phenotype,False,0.20265703049559186
+STK17B,generalized dystonia,0.11893102614191461,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.19563250720173936
+STK17B,mood disorder,0.11158380185076949,psychiatric disorder; nervous system disorder,False,0.18354688114033538
+STK17B,type 2 diabetes mellitus,0.1034332807801246,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.16459885695773946
+STK17B,smoking initiation,0.09224506748045384,biological_process,False,0.15173613155125093
+STK17B,mental disorder,0.08414118226413178,psychiatric disorder; nervous system disorder,False,0.13840585572354192
+STK17B,hepatocellular carcinoma,0.0789757477488698,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+STK17B,B-cell chronic lymphocytic leukemia,0.07880900134848254,hematologic disorder; immune system disorder; cancer or benign tumor,True,0.0
+STK17B,ovarian carcinoma,0.07860746775002632,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True,0.0
+STK17B,type 1 diabetes mellitus,0.0769502026877867,endocrine system disorder; immune system disorder; gastrointestinal disease; phenotype; nutritional or metabolic disease,False,0.0
+STK17B,ovarian cancer,0.07592812792355706,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True,0.0
+STK17B,hypertrophic cardiomyopathy,0.06493358666696238,cardiovascular disorder; musculoskeletal or connective tissue disease,False,0.10681081945850923
+STK17B,glioma,0.053589078929281754,nervous system disorder; cancer or benign tumor,True,0.0
+STK17B,central nervous system cancer,0.053589078929281754,nervous system disorder; cancer or benign tumor,True,0.0
+STK17B,autoimmune disease,0.05292461584890658,immune system disorder; phenotype,False,0.0
+STK17B,neoplasm,0.04617395769819021,cancer or benign tumor,True,0.0
+STK17B,ovarian dysfunction,0.04096576491823778,endocrine system disorder; reproductive system or breast disease,False,0.06738557263290502
+STK17B,melanoma,0.03427339846846881,cancer or benign tumor,True,0.0
+STK17B,cancer,0.03112016636445996,cancer or benign tumor,True,0.0
+STK17B,upper extremity fracture,0.030791220647175776,"injury, poisoning or other complication",False,0.050649219891713504
+STK17B,fallopian tube disorder,0.028934393261531237,reproductive system or breast disease,False,0.04759487983699106
+STK17B,ovarian disorder,0.028934393261531237,endocrine system disorder; reproductive system or breast disease,False,0.04759487983699106
+STK17B,alcohol drinking,0.02858323138455411,biological_process,False,0.047017245214174226
+STK17B,stroke disorder,0.02858323138455411,nervous system disorder; cardiovascular disorder; phenotype,False,0.047017245214174226
+STK17B,Miyoshi myopathy,0.027800617957949237,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+STK17B,colorectal carcinoma,0.02565500157936305,gastrointestinal disease; cancer or benign tumor,True,0.0
+STK17B,deficiency anemia,0.024559462420344857,hematologic disorder; phenotype,False,0.04039845080530821
+STK17B,non-alcoholic fatty liver,0.02378923927962978,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False,0.0
+STK17B,lung carcinoma,0.023180048485824497,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+STK17B,pneumonitis,0.021580963767728147,respiratory or thoracic disease,False,0.035499046688395
+STK17B,thyroid gland carcinoma,0.020696471862343302,endocrine system disorder; cancer or benign tumor,True,0.0
+STK17B,thyroid cancer,0.01847899273423509,endocrine system disorder; cancer or benign tumor,True,0.0
+STK17B,experimental autoimmune encephalomyelitis,0.01693588498458974,non-human animal disease,False,0.0
+STK17B,cerebellar ataxia,0.015522353896757475,nervous system disorder; phenotype,False,0.0
+STK17B,viral infectious disease,0.014762661973238922,infectious disease,False,0.0
+STK17B,bacterial infectious disease with sepsis,0.013981205902722268,infectious disease,False,0.0
+STK17B,colorectal neoplasm,0.013304874768649264,gastrointestinal disease; cancer or benign tumor,True,0.0
+STK17B,coronary artery disorder,0.013304874768649264,cardiovascular disorder,False,0.0
+STK17B,diabetes mellitus,0.013022570459463803,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.0
+STK17B,Acute hepatic failure,0.012353207415999231,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False,0.0
+STK17B,lung adenocarcinoma,0.012196135204595159,cancer or benign tumor; respiratory or thoracic disease; phenotype,True,0.0
+STK17B,plasma cell myeloma,0.012196135204595159,immune system disorder; phenotype; hematologic disorder; cancer or benign tumor,True,0.0
+STK17B,encephalitis,0.011826555349910457,nervous system disorder,False,0.0
+TTR,"amyloidosis, hereditary systemic 1",0.8464418617235102,"genetic, familial or congenital disease; nervous system disorder; nutritional or metabolic disease; phenotype",False,0.9821155852508887
+TTR,hereditary ATTR amyloidosis,0.8093589570722698,"genetic, familial or congenital disease; nervous system disorder; nutritional or metabolic disease; phenotype",False,0.962956459485188
+TTR,cardiomyopathy,0.7330717639841426,cardiovascular disorder; musculoskeletal or connective tissue disease,False,0.9154409516386244
+TTR,carpal tunnel syndrome 1,0.7164854506787531,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.8275919729594181
+TTR,amyloidosis,0.713514468411492,nutritional or metabolic disease,False,0.9496056418170382
+TTR,hereditary amyloidosis,0.6905664728413609,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.8897742701710087
+TTR,AL amyloidosis,0.6447382791765327,nervous system disorder; nutritional or metabolic disease; cardiovascular disorder; musculoskeletal or connective tissue disease,False,0.865457038266544
+TTR,polyneuropathy,0.5799329994100415,nervous system disorder; phenotype,False,0.9371537118759535
+TTR,cardiac amyloidosis,0.5723545791761656,nutritional or metabolic disease,False,0.7740647750255968
+TTR,Abnormality of the cardiovascular system,0.5683224259867381,phenotype,False,0.9348472362635806
+TTR,Charcot-Marie-Tooth disease,0.5210647925933727,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.8525989759262433
+TTR,ATTRV122I amyloidosis,0.5015235728355323,"cardiovascular disorder; genetic, familial or congenital disease; nervous system disorder; musculoskeletal or connective tissue disease; nutritional or metabolic disease; phenotype",False,0.607930797611621
+TTR,classic familial adenomatous polyposis,0.48690949163702363,"genetic, familial or congenital disease; cancer or benign tumor",True,0.7599134970145264
+TTR,"hyperthyroxinemia, dystransthyretinemic",0.4810240313852915,"genetic, familial or congenital disease; endocrine system disorder",False,0.7599134970145264
+TTR,hyperthyroxinemia,0.47278399039928476,endocrine system disorder,False,0.607930797611621
+TTR,peripheral nervous system disorder,0.44065821224787666,nervous system disorder,False,0.7230307411696973
+TTR,carpal tunnel syndrome,0.3940172286534129,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.607930797611621
+TTR,cardiovascular disorder,0.3879256771608669,cardiovascular disorder,False,0.607930797611621
+TTR,microphthalmia,0.38167527937889534,disorder of visual system,False,0.607930797611621
+TTR,male infertility,0.37013422446672883,reproductive system or breast disease,False,0.607930797611621
+TTR,heart conduction disease,0.3695798546847018,cardiovascular disorder,False,0.607930797611621
+TTR,hyperthyroidism,0.336970075724982,endocrine system disorder,False,0.547137717850459
+TTR,COVID-19,0.31709042630591266,infectious disease,False,0.5059230841660769
+TTR,severe acute respiratory syndrome,0.31052542945146067,respiratory or thoracic disease; infectious disease,False,0.5059230841660769
+TTR,Tip-toe gait,0.2956638837477614,nervous system disorder; phenotype,False,0.48634463808929684
+TTR,hypertrophic cardiomyopathy,0.13632273472163747,cardiovascular disorder; musculoskeletal or connective tissue disease,False,0.19453785523571876
+TTR,acute myocardial infarction,0.12307663258748695,cardiovascular disorder,False,0.19453785523571876
+TTR,myocarditis,0.11975095653172484,cardiovascular disorder; musculoskeletal or connective tissue disease,False,0.19453785523571876
+TTR,Brugada syndrome,0.11881992328113164,"cardiovascular disorder; genetic, familial or congenital disease; phenotype",False,0.19453785523571876
+TTR,progressive familial heart block,0.11826555349910459,"cardiovascular disorder; genetic, familial or congenital disease; phenotype",False,0.19453785523571876
+TTR,familial hypertrophic cardiomyopathy,0.11826555349910459,"cardiovascular disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",False,0.19453785523571876
+TTR,Alzheimer disease,0.11695938725627422,psychiatric disorder; nervous system disorder; phenotype,False,0.0
+TTR,neoplasm,0.10838879979126599,cancer or benign tumor,True,0.0
+TTR,rheumatoid arthritis,0.10169334061435285,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False,0.0
+TTR,infection,0.10004860593631554,biological_process,False,0.0
+TTR,gastric cancer,0.09859834442920057,gastrointestinal disease; cancer or benign tumor,True,0.0
+TTR,hydrops fetalis,0.09857126501612631,"genetic, familial or congenital disease; integumentary system disorder; phenotype",False,0.0
+TTR,acute kidney injury,0.0952125918022714,urinary system disorder; phenotype,False,0.0
+TTR,osteoporosis,0.09484642930603417,"musculoskeletal or connective tissue disease; genetic, familial or congenital disease; phenotype",False,0.0
+TTR,coronary artery disorder,0.09461014383452743,cardiovascular disorder,False,0.0
+TTR,type 1 diabetes mellitus,0.09242188774935928,endocrine system disorder; immune system disorder; gastrointestinal disease; phenotype; nutritional or metabolic disease,False,0.0
+TTR,Congenital deficiency in alpha-fetoprotein,0.09170200144364164,"genetic, familial or congenital disease; hematologic disorder",False,0.0
+TTR,Hereditary persistence of alpha-fetoprotein,0.09169276194727452,"hematologic disorder; genetic, familial or congenital disease",False,0.0
+TTR,isolated asymptomatic elevation of creatine phosphokinase,0.09167428295454029,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",False,0.0
+TTR,plasma fibronectin deficiency,0.09165580396180603,"genetic, familial or congenital disease",False,0.0
+TTR,early-onset non-syndromic cataract,0.08502793050109941,"genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+TTR,fetal growth restriction,0.0841241762701168,pregnancy or perinatal disease; reproductive system or breast disease,False,0.0
+TTR,sarcopenia,0.0837036702656318,musculoskeletal or connective tissue disease,False,0.0
+TTR,Insulin resistance,0.08364597042477957,phenotype,False,0.0
+TTR,"hyperthyroxinemia, familial dysalbuminemic",0.08351931661777358,"genetic, familial or congenital disease; endocrine system disorder",False,0.0
+AMY2A,type 2 diabetes mellitus,0.5995518800044899,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.9841106676900823
+AMY2A,diabetes mellitus,0.37342261255432135,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.6105060600181703
+AMY2A,neurodegenerative disease,0.3306347808407156,nervous system disorder,False,0.543869108358519
+AMY2A,endothelial dysfunction,0.25870589827929125,cardiovascular disorder,False,0.42555155832813474
+AMY2A,atherosclerosis,0.25870589827929125,cardiovascular disorder,False,0.42555155832813474
+AMY2A,cardiovascular disorder,0.25870589827929125,cardiovascular disorder,False,0.42555155832813474
+AMY2A,gestational diabetes,0.25870589827929125,pregnancy or perinatal disease; phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.42555155832813474
+AMY2A,hyperaldosteronism,0.15520703464297603,endocrine system disorder,False,0.2553037866361405
+AMY2A,polycythemia,0.14262440913842755,hematologic disorder; immune system disorder; musculoskeletal or connective tissue disease,False,0.23460632311894108
+AMY2A,chronic atrophic gastritis,0.13492416430077162,gastrointestinal disease,False,0.2219400050644719
+AMY2A,obesity disorder,0.09966336747997459,endocrine system disorder; phenotype,False,0.16211487936309896
+AMY2A,postprandial hypotension,0.09239496367117545,cardiovascular disorder; phenotype,False,0.15198269940290526
+AMY2A,renal cell carcinoma,0.07483992057365212,urinary system disorder; cancer or benign tumor; phenotype,True,0.12158615952232422
+AMY2A,non-alcoholic fatty liver,0.07391597093694036,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False,0.12158615952232422
+AMY2A,Alzheimer disease,0.04250168328874071,psychiatric disorder; nervous system disorder; phenotype,False,0.0
+AMY2A,intelligence,0.04205690252812538,biological_process,False,0.06918041114770697
+AMY2A,osteoarthritis,0.040505792396382787,musculoskeletal or connective tissue disease; phenotype,False,0.06662895276159388
+AMY2A,dentures,0.03842941351523591,medical procedure,False,0.06321346716799614
+AMY2A,seasonal allergic rhinitis,0.03816305096936221,respiratory or thoracic disease; immune system disorder,False,0.0627753210057682
+AMY2A,alcohol drinking,0.03816305096936221,biological_process,False,0.0627753210057682
+AMY2A,orthostatic hypotension,0.03695798546847018,cardiovascular disorder; phenotype,False,0.06079307976116211
+AMY2A,oropharynx cancer,0.03503684316050853,gastrointestinal disease; respiratory or thoracic disease; cancer or benign tumor,True,0.05763294654285955
+AMY2A,dental caries,0.03312358186378155,gastrointestinal disease; musculoskeletal or connective tissue disease,False,0.05448577698960841
+AMY2A,Abnormality of the skeletal system,0.03292998663133303,phenotype,False,0.05416732753251708
+AMY2A,autoimmune pancreatitis,0.024408478287624782,endocrine system disorder; immune system disorder; gastrointestinal disease; phenotype,False,0.0
+AMY2A,hearing loss disorder,0.02419106585801773,disorder of ear,False,0.039792466433773745
+AMY2A,sensorineural hearing loss disorder,0.02419106585801773,disorder of ear; phenotype,False,0.039792466433773745
+AMY2A,tuberculosis,0.014783194187388075,infectious disease,False,0.0
+AMY2A,neoplasm,0.013690059106087319,cancer or benign tumor,True,0.0
+AMY2A,posterior cortical atrophy,0.01293529491396456,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False,0.0
+AMY2A,type 1 diabetes mellitus,0.010443300082682214,endocrine system disorder; immune system disorder; gastrointestinal disease; phenotype; nutritional or metabolic disease,False,0.0
+AMY2A,pancreatic ductal adenocarcinoma,0.010050518826008974,gastrointestinal disease; cancer or benign tumor; endocrine system disorder; phenotype,True,0.0
+AMY2A,cancer,0.00927173194333171,cancer or benign tumor,True,0.0
+AMY2A,systemic lupus erythematosus,0.008869916512432843,"immune system disorder; urinary system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+AMY2A,temporal lobe epilepsy,0.008869916512432843,"nervous system disorder; genetic, familial or congenital disease",False,0.0
+AMY2A,pancreatic neoplasm,0.008572199407270168,endocrine system disorder; gastrointestinal disease; cancer or benign tumor; phenotype,True,0.0
+AMY2A,familial pancreatic carcinoma,0.008479804443598991,"genetic, familial or congenital disease; gastrointestinal disease; endocrine system disorder; cancer or benign tumor; phenotype",True,0.0
+AMY2A,gastric carcinoma,0.008295014516256641,gastrointestinal disease; cancer or benign tumor,True,0.0
+AMY2A,adenocarcinoma,0.0073915970936940375,cancer or benign tumor,True,0.0
+AMY2A,asthma,0.0073915970936940375,phenotype; respiratory or thoracic disease,False,0.0
+AMY2A,head and neck squamous cell carcinoma,0.0073915970936940375,cancer or benign tumor,True,0.0
+AMY2A,lung cancer,0.006529244099429731,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+AMY2A,lung carcinoma,0.006529244099429731,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+AMY2A,hydrops fetalis,0.005913277674955229,"genetic, familial or congenital disease; integumentary system disorder; phenotype",False,0.0
+AMY2A,prostate cancer,0.004619748183558772,reproductive system or breast disease; cancer or benign tumor,True,0.0
+AMY2A,Impaired glucose tolerance,0.004619748183558772,phenotype,False,0.007599134970145264
+AMY2A,polycystic ovary syndrome,0.004619748183558772,"endocrine system disorder; genetic, familial or congenital disease",False,0.007599134970145264
+AMY2A,chronic pancreatitis,0.004619748183558772,endocrine system disorder; gastrointestinal disease; phenotype,False,0.007599134970145264
+AMY2A,prostate carcinoma,0.004619748183558772,reproductive system or breast disease; cancer or benign tumor,True,0.0
+AMY2A,Familial prostate cancer,0.004619748183558772,"urinary system disorder; genetic, familial or congenital disease; cancer or benign tumor; reproductive system or breast disease",True,0.0
+ALDH2,alcohol dependence,0.654060638447889,psychiatric disorder,False,0.9100924788369328
+ALDH2,alcohol drinking,0.5491635147012242,biological_process,False,0.8861319115015361
+ALDH2,"AMED syndrome, digenic",0.5029555820863169,"hematologic disorder; immune system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",False,0.607930797611621
+ALDH2,gout,0.5014714970074357,nutritional or metabolic disease; musculoskeletal or connective tissue disease; phenotype,False,0.7890570605784678
+ALDH2,atrial fibrillation,0.46881468263937637,cardiovascular disorder; phenotype,False,0.7245130901492178
+ALDH2,parasitic infectious disease,0.46395617702127023,infectious disease,False,0.7599134970145264
+ALDH2,cirrhosis of liver,0.46358514457246364,hepatobiliary disorder; endocrine system disorder; gastrointestinal disease; phenotype,False,0.7495953751939093
+ALDH2,type 2 diabetes mellitus,0.46092205208146264,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.7270828272057963
+ALDH2,ischemic stroke,0.4459204691759659,cardiovascular disorder; nervous system disorder; phenotype,False,0.7106065759732626
+ALDH2,alcohol-related disorders,0.4353751625678099,psychiatric disorder,False,0.714836580248221
+ALDH2,chronic obstructive pulmonary disease,0.4331926780752539,respiratory or thoracic disease,False,0.6863325001772299
+ALDH2,stroke disorder,0.42637787508008357,nervous system disorder; cardiovascular disorder; phenotype,False,0.6624819732222798
+ALDH2,myocardial infarction,0.41140159273935567,cardiovascular disorder,False,0.6451614800360836
+ALDH2,colorectal cancer,0.41120059535333625,gastrointestinal disease; cancer or benign tumor,True,0.6616807573740179
+ALDH2,hypertensive disorder,0.3952832099658812,cardiovascular disorder; phenotype,False,0.6067704868288368
+ALDH2,coronary artery disorder,0.38466461132791235,cardiovascular disorder,False,0.5911453831449313
+ALDH2,angina pectoris,0.3695490988234687,phenotype,False,0.5881362327129056
+ALDH2,drinking behavior,0.3527146563164911,biological_process,False,0.5801888269227384
+ALDH2,metabolic syndrome,0.34668273542151207,nutritional or metabolic disease,False,0.5635523482763263
+ALDH2,physical activity,0.3381940613475674,biological_process,False,0.5563035507926742
+ALDH2,carcinoma of esophagus,0.3344469922250731,gastrointestinal disease; cancer or benign tumor,True,0.5064062080512727
+ALDH2,heart failure,0.29720259130825294,cardiovascular disorder,False,0.4524857825535599
+ALDH2,head and neck squamous cell carcinoma,0.28114405724008606,cancer or benign tumor,True,0.3783353186227861
+ALDH2,hypertriglyceridemia,0.25604476373220986,nutritional or metabolic disease,False,0.4211741940663862
+ALDH2,psoriasis,0.2456074237453252,"immune system disorder; integumentary system disorder; genetic, familial or congenital disease; phenotype",False,0.40248573533353127
+ALDH2,hyperuricemia,0.24192180959901377,"phenotype; genetic, familial or congenital disease; nutritional or metabolic disease",False,0.395742091512035
+ALDH2,non-autoimmune hemolytic anemia,0.24110506990051678,hematologic disorder; phenotype,False,0.39659953213054305
+ALDH2,coffee consumption,0.23945470352667245,biological_process,False,0.3938848047630069
+ALDH2,energy intake,0.23769102164371753,biological_process,False,0.390983681987382
+ALDH2,glioblastoma,0.22945441959634186,nervous system disorder; cancer or benign tumor,True,0.36227161426109655
+ALDH2,melanoma,0.2191471302766628,cancer or benign tumor,True,0.3039653988058105
+ALDH2,non-small cell lung carcinoma,0.21689937632617917,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.3039653988058105
+ALDH2,hepatocellular carcinoma,0.21636086268450294,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.3039653988058105
+ALDH2,lung adenocarcinoma,0.21248261294830945,cancer or benign tumor; respiratory or thoracic disease; phenotype,True,0.3039653988058105
+ALDH2,acute myeloid leukemia,0.20982407072378798,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.3039653988058105
+ALDH2,lung carcinoma,0.20794984971751668,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.3039653988058105
+ALDH2,esophageal squamous cell carcinoma,0.2051801262164202,gastrointestinal disease; cancer or benign tumor,True,0.3039653988058105
+ALDH2,breast carcinoma,0.20286358844553268,reproductive system or breast disease; cancer or benign tumor,True,0.3039653988058105
+ALDH2,oral cavity squamous cell carcinoma,0.1995235681193123,gastrointestinal disease; cancer or benign tumor,True,0.3039653988058105
+ALDH2,bladder transitional cell carcinoma,0.1987415668566984,urinary system disorder; cancer or benign tumor,True,0.3039653988058105
+ALDH2,gastric carcinoma,0.19633174219083763,gastrointestinal disease; cancer or benign tumor,True,0.3039653988058105
+ALDH2,plasma cell myeloma,0.19426041111864636,immune system disorder; phenotype; hematologic disorder; cancer or benign tumor,True,0.3039653988058105
+ALDH2,cutaneous melanoma,0.19240932935202976,integumentary system disorder; cancer or benign tumor,True,0.3039653988058105
+ALDH2,thyroid gland carcinoma,0.19125757479933317,endocrine system disorder; cancer or benign tumor,True,0.3039653988058105
+ALDH2,urinary bladder carcinoma,0.19123897409413762,urinary system disorder; cancer or benign tumor,True,0.3039653988058105
+ALDH2,prostate adenocarcinoma,0.19033362516262142,reproductive system or breast disease; cancer or benign tumor,True,0.3039653988058105
+ALDH2,cervical squamous cell carcinoma,0.18940967552590965,cancer or benign tumor; reproductive system or breast disease,True,0.3039653988058105
+ALDH2,prostate carcinoma,0.1888323264832246,reproductive system or breast disease; cancer or benign tumor,True,0.3039653988058105
+ALDH2,gastric adenocarcinoma,0.18877830994082329,gastrointestinal disease; cancer or benign tumor,True,0.3039653988058105
+ALDH2,squamous cell lung carcinoma,0.18816234351634878,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.3039653988058105
+CYP1A2,osteoarthritis,0.40995181583772206,musculoskeletal or connective tissue disease; phenotype,False,0.6743396081401051
+CYP1A2,hypertensive disorder,0.3560714186909467,cardiovascular disorder; phenotype,False,0.5716752625131083
+CYP1A2,arthritic joint disease,0.32907522753919094,musculoskeletal or connective tissue disease; phenotype,False,0.5366682892674418
+CYP1A2,arthropathy,0.3262571811472201,musculoskeletal or connective tissue disease; phenotype,False,0.5366682892674418
+CYP1A2,scleritis,0.2724594095911206,disorder of visual system,False,0.44817504008932
+CYP1A2,coffee consumption,0.23203685992337925,biological_process,False,0.3816830152954628
+CYP1A2,essential hypertension,0.23122990619703918,cardiovascular disorder; phenotype,False,0.38035563769013275
+CYP1A2,hearing loss disorder,0.22291835596409676,disorder of ear,False,0.3666837686787321
+CYP1A2,Increased blood pressure,0.20472093915070108,phenotype,False,0.33675039980699883
+CYP1A2,cardiovascular disorder,0.2003195312606982,cardiovascular disorder,False,0.3228759267957557
+CYP1A2,abdominal aortic aneurysm,0.17281950077125732,cardiovascular disorder,False,0.28427495604798053
+CYP1A2,"osteoarthritis, hip",0.1710831571635582,musculoskeletal or connective tissue disease; phenotype,False,0.2814188026592713
+CYP1A2,gout,0.15849612915897462,nutritional or metabolic disease; musculoskeletal or connective tissue disease; phenotype,False,0.25806284360755893
+CYP1A2,Abnormal urine sodium concentration,0.15645627534919365,phenotype,False,0.25735869273914685
+CYP1A2,degeneration of macula and posterior pole,0.14110138916348464,nervous system disorder; disorder of visual system; phenotype,False,0.23210107090779072
+CYP1A2,Abnormality of the skeletal system,0.12877762951404015,phenotype,False,0.21182942206575003
+CYP1A2,hepatocellular carcinoma,0.12403863807290083,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+CYP1A2,kidney failure,0.11853278072366898,urinary system disorder; phenotype,False,0.19497742372873517
+CYP1A2,chronic kidney disease,0.1153884371138102,urinary system disorder,False,0.1760809007592461
+CYP1A2,breast cancer,0.10053574246524309,reproductive system or breast disease; cancer or benign tumor,True,0.0
+CYP1A2,breast carcinoma,0.09902184429325504,reproductive system or breast disease; cancer or benign tumor,True,0.0
+CYP1A2,Parkinson disease,0.09053793505466477,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+CYP1A2,macular degeneration,0.08731326754424547,nervous system disorder; disorder of visual system; phenotype,False,0.14362369514305456
+CYP1A2,cancer,0.08036130467099695,cancer or benign tumor,True,0.0
+CYP1A2,psychiatric disorder,0.07703686748761115,psychiatric disorder,False,0.0
+CYP1A2,stroke disorder,0.07362092301961708,nervous system disorder; cardiovascular disorder; phenotype,False,0.0
+CYP1A2,urinary bladder carcinoma,0.07342104622286094,urinary system disorder; cancer or benign tumor,True,0.0
+CYP1A2,type 2 diabetes mellitus,0.07271233305531997,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.0
+CYP1A2,hereditary pulmonary alveolar proteinosis,0.07252347617334501,"genetic, familial or congenital disease; phenotype; respiratory or thoracic disease",False,0.0
+CYP1A2,"surfactant metabolism dysfunction, pulmonary, 1",0.07190956297028542,"pregnancy or perinatal disease; genetic, familial or congenital disease; phenotype; respiratory or thoracic disease",False,0.0
+CYP1A2,urinary bladder cancer,0.07055166929551719,urinary system disorder; cancer or benign tumor,True,0.0
+CYP1A2,prostate carcinoma,0.07008802395811232,reproductive system or breast disease; cancer or benign tumor,True,0.0
+CYP1A2,prostate cancer,0.07008802395811232,reproductive system or breast disease; cancer or benign tumor,True,0.0
+CYP1A2,Familial prostate cancer,0.07008802395811232,"urinary system disorder; genetic, familial or congenital disease; cancer or benign tumor; reproductive system or breast disease",True,0.0
+CYP1A2,colorectal cancer,0.06984601710577254,gastrointestinal disease; cancer or benign tumor,True,0.0
+CYP1A2,neoplasm,0.06861902438861679,cancer or benign tumor,True,0.0
+CYP1A2,amyotrophic lateral sclerosis,0.06469766488566583,nervous system disorder; phenotype,False,0.0
+CYP1A2,autoimmune pulmonary alveolar proteinosis,0.062137460968138915,immune system disorder; phenotype; respiratory or thoracic disease,False,0.0
+CYP1A2,Alzheimer disease,0.06209537248587869,psychiatric disorder; nervous system disorder; phenotype,False,0.05088480951945756
+CYP1A2,Kartagener Syndrome,0.06019964205361643,"respiratory or thoracic disease; genetic, familial or congenital disease",False,0.0
+CYP1A2,idiopathic pulmonary fibrosis,0.05584536394213187,respiratory or thoracic disease; phenotype,False,0.0
+CYP1A2,idiopathic bronchiectasis,0.05513946641968408,"genetic, familial or congenital disease; phenotype; respiratory or thoracic disease",False,0.0
+CYP1A2,colorectal carcinoma,0.05265949350771119,gastrointestinal disease; cancer or benign tumor,True,0.0
+CYP1A2,bronchopulmonary dysplasia,0.0518150956267952,respiratory or thoracic disease,False,0.0
+CYP1A2,chronic respiratory distress with surfactant metabolism deficiency,0.050898537587177134,"genetic, familial or congenital disease; phenotype; respiratory or thoracic disease",False,0.0
+CYP1A2,"surfactant metabolism dysfunction, pulmonary, 2",0.050898537587177134,"genetic, familial or congenital disease; phenotype; respiratory or thoracic disease",False,0.0
+CYP1A2,asbestosis,0.04941282657134463,respiratory or thoracic disease; phenotype,False,0.0
+CYP1A2,laryngotracheoesophageal cleft,0.04920586185272119,gastrointestinal disease; respiratory or thoracic disease; phenotype,False,0.0
+CYP1A2,bronchiolitis obliterans syndrome,0.04820799624507251,phenotype; respiratory or thoracic disease,False,0.0
+CYP1A2,psoriasis,0.04781557430214686,"immune system disorder; integumentary system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+PARP1,ovarian cancer,0.6213666842244865,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True,0.9745529543048755
+PARP1,neoplasm,0.587010435090866,cancer or benign tumor,True,0.9161546941557213
+PARP1,breast cancer,0.5794008130398383,reproductive system or breast disease; cancer or benign tumor,True,0.9041200988156635
+PARP1,ovarian carcinoma,0.5711481319053181,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True,0.8916336900530197
+PARP1,fallopian tube cancer,0.5552866253251312,reproductive system or breast disease; cancer or benign tumor,True,0.9108955218310384
+PARP1,prostate cancer,0.5361277738952273,reproductive system or breast disease; cancer or benign tumor,True,0.8566827048861457
+PARP1,primary peritoneal carcinoma,0.5242790025434608,cancer or benign tumor,True,0.8623991490531435
+PARP1,pancreatic neoplasm,0.5129416231129212,endocrine system disorder; gastrointestinal disease; cancer or benign tumor; phenotype,True,0.8023031085679384
+PARP1,breast neoplasm,0.5105350770178799,reproductive system or breast disease; cancer or benign tumor,True,0.829361147158354
+PARP1,ovarian neoplasm,0.5103561468598755,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True,0.8274613634158176
+PARP1,peritoneum cancer,0.5037288689733226,cancer or benign tumor,True,0.8182483021734399
+PARP1,fallopian tube carcinoma,0.4863455148087606,cancer or benign tumor; reproductive system or breast disease,True,0.8000014421369458
+PARP1,peritoneal neoplasm,0.4619748183558772,cancer or benign tumor,True,0.7599134970145264
+PARP1,clonal hematopoiesis,0.43459011582977025,hematologic disorder; cancer or benign tumor,True,0.7148677407644839
+PARP1,non-small cell lung carcinoma,0.42484372299438994,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.6551329543948948
+PARP1,cancer,0.4112426538567986,cancer or benign tumor,True,0.6285517502436104
+PARP1,breast carcinoma,0.4082507155732958,reproductive system or breast disease; cancer or benign tumor,True,0.6231290675519116
+PARP1,triple-negative breast carcinoma,0.4066181111220424,reproductive system or breast disease; cancer or benign tumor,True,0.6216136390251783
+PARP1,cutaneous melanoma,0.4029025856244726,integumentary system disorder; cancer or benign tumor,True,0.647452059823756
+PARP1,melanoma,0.39754240177913325,cancer or benign tumor,True,0.5097739756122727
+PARP1,endometrial cancer,0.39696005046561317,reproductive system or breast disease; cancer or benign tumor,True,0.6354828681293414
+PARP1,fallopian tube neoplasm,0.38805884741893687,reproductive system or breast disease; cancer or benign tumor,True,0.6383273374922022
+PARP1,small cell lung carcinoma,0.3787775616541501,endocrine system disorder; respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.575919242963566
+PARP1,Orthomyxoviridae infectious disease,0.3777530129251954,infectious disease; respiratory or thoracic disease,False,0.607930797611621
+PARP1,myeloproliferative disorder,0.3748302287993995,"immune system disorder; hematologic disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.5756580125688098
+PARP1,malignant pancreatic neoplasm,0.3616330907123349,endocrine system disorder; gastrointestinal disease; cancer or benign tumor; phenotype,True,0.594858974299515
+PARP1,malignant epithelial tumor of ovary,0.3557608334563866,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True,0.5841356781163674
+PARP1,glioblastoma,0.3549387591251453,nervous system disorder; cancer or benign tumor,True,0.538733822639114
+PARP1,gastric cancer,0.32705000668025785,gastrointestinal disease; cancer or benign tumor,True,0.4942809241075749
+PARP1,colorectal cancer,0.3222904142802959,gastrointestinal disease; cancer or benign tumor,True,0.4962904845290034
+PARP1,benign neoplasm of skin,0.31843869739137776,integumentary system disorder; cancer or benign tumor,True,0.5238074771708038
+PARP1,neurodegenerative disease,0.3127639886104995,nervous system disorder,False,0.49625389589425284
+PARP1,uterine corpus leiomyoma,0.3083086392824311,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype; cancer or benign tumor; reproductive system or breast disease",True,0.5065363699907082
+PARP1,soft tissue sarcoma,0.2999948686859032,cancer or benign tumor,True,0.4811772263095981
+PARP1,ovarian endometrioid adenocarcinoma,0.29366712592175653,reproductive system or breast disease; cancer or benign tumor; endocrine system disorder,True,0.47827266805434254
+PARP1,eye disorder,0.2773571112021396,disorder of visual system,False,0.4562313873417715
+PARP1,non-small cell squamous lung carcinoma,0.27718489101352634,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.4559480982087158
+PARP1,psoriatic arthritis,0.25907547813397597,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False,0.42555155832813474
+PARP1,pancreatic ductal adenocarcinoma,0.2455997605661478,gastrointestinal disease; cancer or benign tumor; endocrine system disorder; phenotype,True,0.36860041972385915
+PARP1,leiomyosarcoma,0.2245866935963967,infectious disease; musculoskeletal or connective tissue disease; cancer or benign tumor,True,0.36371148663775266
+PARP1,carcinosarcoma,0.21905819275728242,cancer or benign tumor,True,0.36033409331768806
+PARP1,Cerebral degeneration,0.2132469894853749,phenotype,False,0.35077510519808963
+PARP1,leiomyosarcoma of the corpus uteri,0.21148180573624606,cancer or benign tumor; infectious disease; musculoskeletal or connective tissue disease; reproductive system or breast disease,True,0.3478715119666499
+PARP1,acute tonsillitis,0.21004639909857592,immune system disorder; respiratory or thoracic disease,False,0.3455103770425608
+PARP1,acute myeloid leukemia,0.13968081628076343,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.1743894955419974
+PARP1,cervical cancer,0.13660423770473268,reproductive system or breast disease; cancer or benign tumor,True,0.18476348941986762
+PARP1,head and neck squamous cell carcinoma,0.13620086215932517,cancer or benign tumor,True,0.18821650529502681
+PARP1,cholangiocarcinoma,0.13606475648453167,hepatobiliary disorder; endocrine system disorder; gastrointestinal disease; cancer or benign tumor,True,0.18352281432270104
+PARP1,renal cell carcinoma,0.13208742752711952,urinary system disorder; cancer or benign tumor; phenotype,True,0.18048789902425016
+PARP1,cervical carcinoma,0.1287841491837078,cancer or benign tumor; reproductive system or breast disease,True,0.16253705352810702
+RARG,acne,0.60967332763209,"integumentary system disorder; genetic, familial or congenital disease; phenotype",False,0.9967849955249328
+RARG,acute promyelocytic leukemia,0.598927765801582,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; hematologic disorder; immune system disorder; cancer or benign tumor",True,0.9551490478722064
+RARG,psoriasis,0.5898544275269582,"immune system disorder; integumentary system disorder; genetic, familial or congenital disease; phenotype",False,0.9683406296131418
+RARG,psoriasis vulgaris,0.5743086617079836,"immune system disorder; integumentary system disorder; genetic, familial or congenital disease; phenotype",False,0.9446941394715832
+RARG,hyperpigmentation of the skin,0.5410238428301052,integumentary system disorder; phenotype,False,0.889943139837012
+RARG,freckles,0.5378294266221266,phenotype,False,0.8846885677368183
+RARG,fibrodysplasia ossificans progressiva,0.5236816055251797,"integumentary system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",False,0.8388262919378348
+RARG,neoplasm,0.4924020587750233,cancer or benign tumor,True,0.7666682836546554
+RARG,Kaposi's sarcoma,0.4704186914247152,infectious disease; cardiovascular disorder; cancer or benign tumor,True,0.7738030270432918
+RARG,atopic eczema,0.46300142906333475,immune system disorder; integumentary system disorder; phenotype,False,0.7616021936745586
+RARG,acute myeloid leukemia,0.4331009872968651,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.6697420088341287
+RARG,neuroblastoma,0.408392397387057,nervous system disorder; cancer or benign tumor,True,0.6607550791507337
+RARG,neurodegenerative disease,0.4062366520165329,nervous system disorder,False,0.6682284457581614
+RARG,hand eczema,0.3756881883940739,immune system disorder; integumentary system disorder; phenotype,False,0.6179785427388131
+RARG,keratosis,0.3695798546847018,integumentary system disorder,False,0.607930797611621
+RARG,Genetic hypopigmentation of the skin,0.3695798546847018,"genetic, familial or congenital disease",False,0.607930797611621
+RARG,myelodysplastic syndrome,0.36085747375386196,phenotype; hematologic disorder; cancer or benign tumor,True,0.5918437857379951
+RARG,autoimmune thrombocytopenic purpura,0.3551104314893047,immune system disorder; hematologic disorder; phenotype,False,0.5841296951633768
+RARG,COVID-19,0.3458662298231114,infectious disease,False,0.5674038583693655
+RARG,malignant glioma,0.32748881567894406,nervous system disorder; cancer or benign tumor,True,0.5386942345502975
+RARG,rosacea,0.313116265774539,integumentary system disorder,False,0.5150524813098456
+RARG,breast cancer,0.30123865081022083,reproductive system or breast disease; cancer or benign tumor,True,0.4794885296495658
+RARG,non-small cell lung carcinoma,0.300547368222066,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.48360894950004457
+RARG,autoimmune disorder of central nervous system,0.29210138587133677,nervous system disorder; immune system disorder; phenotype,False,0.48048459959409207
+RARG,recessive X-linked ichthyosis,0.2853977766731864,"integumentary system disorder; genetic, familial or congenital disease; nutritional or metabolic disease",False,0.46945767148897405
+RARG,renal cell carcinoma,0.2833445552582714,urinary system disorder; cancer or benign tumor; phenotype,True,0.4660802781689095
+RARG,medulloblastoma,0.2724214173309235,cancer or benign tumor; nervous system disorder,True,0.44750461490855437
+RARG,primitive neuroectodermal tumor,0.2684997644284358,nervous system disorder; cancer or benign tumor,True,0.44074982826842524
+RARG,autosomal recessive congenital ichthyosis,0.26794539464640876,"integumentary system disorder; genetic, familial or congenital disease",False,0.44074982826842524
+RARG,glioma,0.2592602680613183,nervous system disorder; cancer or benign tumor,True,0.42555155832813474
+RARG,molluscum contagiosum,0.25870589827929125,infectious disease,False,0.42555155832813474
+RARG,acanthosis nigricans,0.25870589827929125,integumentary system disorder; phenotype,False,0.42555155832813474
+RARG,oropharynx squamous cell carcinoma,0.25870589827929125,gastrointestinal disease; respiratory or thoracic disease; cancer or benign tumor,True,0.42555155832813474
+RARG,ganglioneuroblastoma,0.25870589827929125,nervous system disorder; cancer or benign tumor,True,0.42555155832813474
+RARG,laryngeal squamous cell carcinoma,0.25870589827929125,respiratory or thoracic disease; cancer or benign tumor,True,0.42555155832813474
+RARG,hypopharynx squamous cell carcinoma,0.25870589827929125,gastrointestinal disease; respiratory or thoracic disease; cancer or benign tumor,True,0.42555155832813474
+RARG,Alzheimer disease,0.1875226590111093,psychiatric disorder; nervous system disorder; phenotype,False,0.2716891651239233
+RARG,articular cartilage disorder,0.1847899273423509,musculoskeletal or connective tissue disease; phenotype,False,0.3039653988058105
+RARG,Parkinson disease,0.16553779071090682,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.2716891651239233
+RARG,lysosomal storage disease,0.16516821085622213,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.2716891651239233
+RARG,prostate cancer,0.11918138870901096,reproductive system or breast disease; cancer or benign tumor,True,0.1654922726831635
+RARG,plasma cell myeloma,0.11164559635490648,immune system disorder; phenotype; hematologic disorder; cancer or benign tumor,True,0.1803133525038286
+RARG,melanoma,0.1112068626041315,cancer or benign tumor,True,0.17399486036642606
+RARG,pulmonary emphysema,0.10389223049398305,respiratory or thoracic disease,False,0.1654922726831635
+RARG,pancreatic ductal adenocarcinoma,0.10326099279875099,gastrointestinal disease; cancer or benign tumor; endocrine system disorder; phenotype,True,0.13678442946261474
+RARG,pancreatic neoplasm,0.10158036399548345,endocrine system disorder; gastrointestinal disease; cancer or benign tumor; phenotype,True,0.14543899984528016
+RARG,Azoospermia,0.10060784933083547,phenotype,False,0.1654922726831635
+RARG,Hodgkins lymphoma,0.09855462791592048,hematologic disorder; infectious disease; cancer or benign tumor,True,0.16211487936309896
+RARG,kidney cancer,0.09855462791592048,urinary system disorder; phenotype; cancer or benign tumor,True,0.16211487936309896
+RARG,colorectal cancer,0.09772093480455404,gastrointestinal disease; cancer or benign tumor,True,0.15198269940290526
+UCHL3,Abnormality of the skeletal system,0.3539060817897327,phenotype,False,0.5821486313575891
+UCHL3,liver disorder,0.23181941024006872,hepatobiliary disorder; endocrine system disorder; gastrointestinal disease,False,0.3813253270780459
+UCHL3,placenta praevia,0.14715156088404488,pregnancy or perinatal disease; reproductive system or breast disease,False,0.2420531439798074
+UCHL3,Varicose veins,0.1441667468853904,phenotype,False,0.2371433515982059
+UCHL3,smoking initiation,0.14033158744470464,biological_process,False,0.23083480553382987
+UCHL3,ankylosing spondylitis,0.13530187899302754,immune system disorder; musculoskeletal or connective tissue disease; phenotype,False,0.22256131705218474
+UCHL3,glomerulonephritis,0.10825992797899049,urinary system disorder; phenotype,False,0.17807936101331184
+UCHL3,asthma,0.10490336355209484,phenotype; respiratory or thoracic disease,False,0.17255806740541668
+UCHL3,retinitis pigmentosa,0.10255383500152757,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+UCHL3,neoplasm,0.09874550646542778,cancer or benign tumor,True,0.0
+UCHL3,non-small cell lung carcinoma,0.09666783586848023,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+UCHL3,hepatocellular carcinoma,0.09615667062544124,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+UCHL3,cone-rod dystrophy,0.0909285480292555,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+UCHL3,Pathologic fracture,0.08977159068041544,phenotype,False,0.14766745003395332
+UCHL3,cone dystrophy,0.08754232884862992,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+UCHL3,colorectal carcinoma,0.08368580092728911,gastrointestinal disease; cancer or benign tumor,True,0.0
+UCHL3,Usher syndrome type 1,0.08197565753394793,"genetic, familial or congenital disease",False,0.0
+UCHL3,Usher syndrome,0.08147302893157674,"genetic, familial or congenital disease",False,0.0
+UCHL3,gastric cancer,0.08124164705247229,gastrointestinal disease; cancer or benign tumor,True,0.0
+UCHL3,urinary bladder carcinoma,0.08075319824860736,urinary system disorder; cancer or benign tumor,True,0.0
+UCHL3,urinary bladder cancer,0.08075319824860736,urinary system disorder; cancer or benign tumor,True,0.0
+UCHL3,Leber congenital amaurosis,0.08060977265428773,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+UCHL3,systemic lupus erythematosus,0.07930188968740645,"immune system disorder; urinary system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.1304455868973244
+UCHL3,exudative vitreoretinopathy,0.07821739782552424,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; cardiovascular disorder; phenotype",False,0.0
+UCHL3,"hearing loss, autosomal recessive",0.07753022579529403,"genetic, familial or congenital disease; disorder of ear",False,0.0
+UCHL3,Doyne honeycomb retinal dystrophy,0.07667293399181749,"genetic, familial or congenital disease; disorder of visual system; nervous system disorder; phenotype",False,0.0
+UCHL3,achromatopsia,0.07654702634821207,"nervous system disorder; disorder of visual system; genetic, familial or congenital disease",False,0.0
+UCHL3,deafness,0.07630346706431061,disorder of ear,False,0.0
+UCHL3,lung cancer,0.07491178332317414,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+UCHL3,lung carcinoma,0.07491178332317414,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+UCHL3,congenital stationary night blindness,0.07440387383532379,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system",False,0.0
+UCHL3,adult-onset foveomacular vitelliform dystrophy,0.07416559133045865,"nervous system disorder; disorder of visual system; genetic, familial or congenital disease; phenotype",False,0.0
+UCHL3,central areolar choroidal dystrophy,0.07239694640365087,"genetic, familial or congenital disease; disorder of visual system; cardiovascular disorder",False,0.0
+UCHL3,Oguchi disease,0.0721633411371689,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+UCHL3,Stargardt disease,0.07107333650618378,"nervous system disorder; disorder of visual system; genetic, familial or congenital disease; phenotype",False,0.0
+UCHL3,microphthalmia,0.0699680532261131,disorder of visual system,False,0.0
+UCHL3,Sorsby fundus dystrophy,0.06877778434611556,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+UCHL3,blue cone monochromacy,0.06843920813479606,"nervous system disorder; disorder of visual system; genetic, familial or congenital disease; phenotype",False,0.0
+UCHL3,nanophthalmia,0.0681649490842988,"genetic, familial or congenital disease; disorder of visual system",False,0.0
+UCHL3,Senior-Loken syndrome,0.06771626887460448,"genetic, familial or congenital disease; urinary system disorder",False,0.0
+UCHL3,X-linked retinoschisis,0.06744508965622958,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+UCHL3,age-related macular degeneration,0.067435234193438,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+UCHL3,progressive bifocal chorioretinal atrophy,0.06653032818534958,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+UCHL3,Butterfly-shaped pigment dystrophy,0.06646154526794992,"genetic, familial or congenital disease; disorder of visual system",False,0.0
+UCHL3,bone osteosarcoma,0.06600696204668774,musculoskeletal or connective tissue disease; cancer or benign tumor,True,0.0
+UCHL3,osteosarcoma,0.06600696204668774,cancer or benign tumor,True,0.0
+UCHL3,Bietti crystalline corneoretinal dystrophy,0.06488015413418238,"genetic, familial or congenital disease; disorder of visual system; nervous system disorder; phenotype",False,0.0
+UCHL3,juvenile open angle glaucoma,0.06449353254175388,"genetic, familial or congenital disease; disorder of visual system",False,0.0
+UCHL3,early-onset non-syndromic cataract,0.0641670703367824,"genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+UCHL3,retinopathy of prematurity,0.06398905604010928,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; cardiovascular disorder; phenotype",False,0.0
+CSNK2A2,neurodegenerative disease,0.3912753569603095,nervous system disorder,False,0.6424023898529906
+CSNK2A2,autoimmune disorder of central nervous system,0.3231167914704401,nervous system disorder; immune system disorder; phenotype,False,0.5315025867086676
+CSNK2A2,Alzheimer disease,0.3184101301047053,psychiatric disorder; nervous system disorder; phenotype,False,0.519327418687649
+CSNK2A2,Parkinson disease,0.31816231513826854,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.519327418687649
+CSNK2A2,lysosomal storage disease,0.3157151318643667,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.519327418687649
+CSNK2A2,alcohol drinking,0.18244350024248465,biological_process,False,0.3001057043980183
+CSNK2A2,systemic lupus erythematosus,0.1408403368080914,"immune system disorder; urinary system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.22148881874568926
+CSNK2A2,non-syndromic male infertility due to sperm motility disorder,0.07973130995040413,reproductive system or breast disease,False,0.0
+CSNK2A2,partial chromosome Y deletion,0.0718370842543389,"reproductive system or breast disease; genetic, familial or congenital disease",False,0.0
+CSNK2A2,male infertility with azoospermia or oligozoospermia due to single gene mutation,0.07133218068263998,reproductive system or breast disease,False,0.0
+CSNK2A2,spermatogenic failure 89,0.06758876382473827,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 98,0.06758876382473827,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 100,0.06758876382473827,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 65,0.06741875709158329,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 93,0.06722657556714726,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 84,0.06722657556714726,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 39,0.06721179237295988,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,"spermatogenic failure, X-linked, 8",0.06718222598458509,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 54,0.06709352681946076,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 92,0.06669438057640129,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 56,0.06669438057640129,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 94,0.06669438057640129,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,"spermatogenic failure, X-linked, 3",0.06669438057640129,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 91,0.06657611502290217,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 51,0.06647263266359046,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 76,0.0659478292699382,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 80,0.06594043767284449,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 24,0.06545259226466069,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 79,0.06535650150244267,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 10,0.06519388636638139,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 11,0.06519388636638139,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 42,0.06505344602160122,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,"spermatogenic failure, X-linked, 7",0.06475778213785345,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 85,0.06472082415238499,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 64,0.06460255859888589,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 21,0.06449168464248047,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 16,0.06449168464248047,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 99,0.06307988959758491,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 41,0.06301336522374165,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 58,0.06295423244699211,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 60,0.06260682738358848,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 74,0.06260682738358848,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 59,0.06260682738358848,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 73,0.06260682738358848,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 88,0.06257726099521371,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 61,0.06257726099521371,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 62,0.06257726099521371,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,spermatogenic failure 12,0.062436820650433524,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CSNK2A2,male infertility due to globozoospermia,0.062340729888215506,reproductive system or breast disease,False,0.0
+CSNK2A2,spermatogenic failure 6,0.062340729888215506,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CDK2,neurodegenerative disease,0.3737153557039873,nervous system disorder,False,0.6123367052016547
+CDK2,Alzheimer disease,0.36321351747851394,psychiatric disorder; nervous system disorder; phenotype,False,0.5742311489815048
+CDK2,autoimmune disorder of central nervous system,0.3520034912504908,nervous system disorder; immune system disorder; phenotype,False,0.5784110835925256
+CDK2,Parkinson disease,0.35134302842343995,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.5742311489815048
+CDK2,lysosomal storage disease,0.34909280041376384,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.5742311489815048
+CDK2,B-cell chronic lymphocytic leukemia,0.3087540450669031,hematologic disorder; immune system disorder; cancer or benign tumor,True,0.4937416696556436
+CDK2,breast cancer,0.13768154683181336,reproductive system or breast disease; cancer or benign tumor,True,0.1590583384084405
+CDK2,acute myeloid leukemia,0.1335746385707611,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.18819138545355332
+CDK2,hepatocellular carcinoma,0.13194160276811304,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.1587374860430344
+CDK2,melanoma,0.1305476056953066,cancer or benign tumor,True,0.16591444684817158
+CDK2,neoplasm,0.1290540499769862,cancer or benign tumor,True,0.083126093090089
+CDK2,cancer,0.12445532371722491,cancer or benign tumor,True,0.08274613634158175
+CDK2,triple-negative breast carcinoma,0.12187323507681833,reproductive system or breast disease; cancer or benign tumor,True,0.07599134970145263
+CDK2,non-small cell lung carcinoma,0.12126679001263682,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.18048789902425016
+CDK2,glioblastoma,0.11597376095346382,nervous system disorder; cancer or benign tumor,True,0.10638788958203368
+CDK2,mantle cell lymphoma,0.11274925518532274,hematologic disorder; immune system disorder; cancer or benign tumor,True,0.18172857412141674
+CDK2,renal cell carcinoma,0.11266703697283413,urinary system disorder; cancer or benign tumor; phenotype,True,0.15198269940290526
+CDK2,breast carcinoma,0.11052460436801156,reproductive system or breast disease; cancer or benign tumor,True,0.0
+CDK2,plasma cell myeloma,0.1099619065310009,immune system disorder; phenotype; hematologic disorder; cancer or benign tumor,True,0.17317532553835327
+CDK2,ovarian carcinoma,0.10962541939068388,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True,0.1587374860430344
+CDK2,small cell lung carcinoma,0.10815614214003022,endocrine system disorder; respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.17119162391077247
+CDK2,colorectal carcinoma,0.1026883501547441,gastrointestinal disease; cancer or benign tumor,True,0.0
+CDK2,neuroblastoma,0.10031916698649114,nervous system disorder; cancer or benign tumor,True,0.0
+CDK2,malignant epithelial tumor of ovary,0.09650140650100547,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True,0.1587374860430344
+CDK2,pancreatic neoplasm,0.09534094108610167,endocrine system disorder; gastrointestinal disease; cancer or benign tumor; phenotype,True,0.1473387835878165
+CDK2,thymic carcinoma,0.09239496367117545,immune system disorder; endocrine system disorder; hematologic disorder; cancer or benign tumor,True,0.15198269940290526
+CDK2,primary peritoneal carcinoma,0.09239496367117545,cancer or benign tumor,True,0.15198269940290526
+CDK2,head and neck squamous cell carcinoma,0.09201098312187468,cancer or benign tumor,True,0.12158615952232422
+CDK2,malignant pancreatic neoplasm,0.0895717842256673,endocrine system disorder; gastrointestinal disease; cancer or benign tumor; phenotype,True,0.1473387835878165
+CDK2,"spermatogenic failure, X-linked, 2",0.0891855732775218,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+CDK2,acute lymphoblastic leukemia,0.08856797152114862,hematologic disorder; cancer or benign tumor,True,0.13678442946261474
+CDK2,osteosarcoma,0.08656582831408749,cancer or benign tumor,True,0.0
+CDK2,partial chromosome Y deletion,0.08649210609490092,"reproductive system or breast disease; genetic, familial or congenital disease",False,0.0
+CDK2,esophageal cancer,0.08547749809875164,gastrointestinal disease; cancer or benign tumor,True,0.13678442946261474
+CDK2,liver cancer,0.08534645549465539,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.12158615952232422
+CDK2,non-Hodgkin lymphoma,0.08532161589679324,hematologic disorder; cancer or benign tumor,True,0.13678442946261474
+CDK2,prostate cancer,0.08465145350831314,reproductive system or breast disease; cancer or benign tumor,True,0.12158615952232422
+CDK2,hydrops fetalis,0.0845065542718281,"genetic, familial or congenital disease; integumentary system disorder; phenotype",False,0.0
+CDK2,myelodysplastic syndrome,0.08382104154828446,phenotype; hematologic disorder; cancer or benign tumor,True,0.1245413786773807
+CDK2,leukemia,0.08367118437911811,hematologic disorder; cancer or benign tumor,True,0.0
+CDK2,gastric cancer,0.08343042089372915,gastrointestinal disease; cancer or benign tumor,True,0.0
+CDK2,male infertility with azoospermia or oligozoospermia due to single gene mutation,0.08328905280269845,reproductive system or breast disease,False,0.0
+CDK2,fallopian tube cancer,0.0831554673040579,reproductive system or breast disease; cancer or benign tumor,True,0.13678442946261474
+CDK2,non-syndromic male infertility due to sperm motility disorder,0.08301641288373278,reproductive system or breast disease,False,0.0
+CDK2,lung adenocarcinoma,0.082214508066709,cancer or benign tumor; respiratory or thoracic disease; phenotype,True,0.0
+CDK2,cervical carcinoma,0.08018418310689007,cancer or benign tumor; reproductive system or breast disease,True,0.0
+CDK2,cervical cancer,0.08016872103213149,reproductive system or breast disease; cancer or benign tumor,True,0.0
+CDK2,endometrial carcinoma,0.0784787388591749,cancer or benign tumor; reproductive system or breast disease,True,0.12158615952232422
+CDK2,glioma,0.0779276941254508,nervous system disorder; cancer or benign tumor,True,0.06079307976116211
+CDK2,spermatogenic failure 88,0.07692619885334727,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+MAOB,Parkinson disease,0.6284120788112691,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.9881099390785142
+MAOB,major depressive disorder,0.5971376814227487,psychiatric disorder; nervous system disorder,False,0.9585652408953452
+MAOB,depressive disorder,0.5028597830236976,psychiatric disorder; nervous system disorder,False,0.8128963547230391
+MAOB,hypertensive disorder,0.47103833272895773,cardiovascular disorder; phenotype,False,0.7599134970145264
+MAOB,melancholia,0.3695798546847018,psychiatric disorder; nervous system disorder,False,0.607930797611621
+MAOB,neurodegenerative disease,0.30865975615144325,nervous system disorder,False,0.4982527381137063
+MAOB,cocaine dependence,0.28922256885542547,psychiatric disorder,False,0.4732572389740467
+MAOB,neuropathic pain,0.2788480003596075,phenotype,False,0.4559480982087158
+MAOB,Borderline personality disorder,0.2648320845975516,psychiatric disorder; phenotype,False,0.42555155832813474
+MAOB,progressive supranuclear palsy,0.2611048591425322,"nervous system disorder; disorder of visual system; genetic, familial or congenital disease; phenotype",False,0.42555155832813474
+MAOB,Postural instability,0.25870589827929125,nervous system disorder; phenotype,False,0.42555155832813474
+MAOB,restless legs syndrome,0.18604434296579322,nervous system disorder,False,0.3039653988058105
+MAOB,internet addiction disorder,0.16627457187271752,psychiatric disorder; nervous system disorder,False,0.2735090449866346
+MAOB,Alzheimer disease,0.13330392091133378,psychiatric disorder; nervous system disorder; phenotype,False,0.15198269940290526
+MAOB,open-angle glaucoma,0.1211134001847778,disorder of visual system,False,0.19922234678781903
+MAOB,amyotrophic lateral sclerosis,0.1077957643604636,nervous system disorder; phenotype,False,0.1654922726831635
+MAOB,neoplasm,0.10772797709793705,cancer or benign tumor,True,0.0
+MAOB,multiple system atrophy,0.10276674568973199,nervous system disorder; nutritional or metabolic disease; phenotype,False,0.15198269940290526
+MAOB,nicotine dependence,0.1021455581790007,psychiatric disorder,False,0.16568225105741713
+MAOB,prostate cancer,0.10181071478710317,reproductive system or breast disease; cancer or benign tumor,True,0.15265817806691817
+MAOB,post-traumatic stress disorder,0.10012525484727085,psychiatric disorder; nervous system disorder,False,0.0
+MAOB,dementia,0.09841376017475445,psychiatric disorder; nervous system disorder; phenotype,False,0.15198269940290526
+MAOB,glioblastoma,0.09231019175464615,nervous system disorder; cancer or benign tumor,True,0.0
+MAOB,glioma,0.08930426206890349,nervous system disorder; cancer or benign tumor,True,0.0
+MAOB,central nervous system cancer,0.08920470708280234,nervous system disorder; cancer or benign tumor,True,0.0
+MAOB,Cognitive impairment,0.08919586920379927,phenotype,False,0.12310598651635328
+MAOB,cancer,0.08870737040887157,cancer or benign tumor,True,0.0
+MAOB,schizophrenia,0.08688878532347381,psychiatric disorder; nervous system disorder,False,0.030396539880581056
+MAOB,asthma,0.0851805595855886,phenotype; respiratory or thoracic disease,False,0.0
+MAOB,Dyskinesia,0.08159327398096909,nervous system disorder; phenotype,False,0.12158615952232422
+MAOB,pachyonychia congenita,0.08153342238627503,"integumentary system disorder; genetic, familial or congenital disease",False,0.0
+MAOB,non-small cell lung carcinoma,0.08084470980160628,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+MAOB,colorectal carcinoma,0.0802471692601582,gastrointestinal disease; cancer or benign tumor,True,0.0
+MAOB,Parkinsonism,0.07951976539384258,phenotype,False,0.12158615952232422
+MAOB,spinal cord injury,0.07835092919315678,"nervous system disorder; injury, poisoning or other complication; musculoskeletal or connective tissue disease",False,0.0
+MAOB,posterior cortical atrophy,0.07784664369697372,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False,0.0
+MAOB,rheumatoid arthritis,0.0767007551419896,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False,0.0
+MAOB,acute myeloid leukemia,0.07539300709229484,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.12074181119230806
+MAOB,cocaine use disorder,0.07391597093694036,psychiatric disorder,False,0.12158615952232422
+MAOB,smoking cessation,0.07391597093694036,biological_process,False,0.12158615952232422
+MAOB,nonpapillary renal cell carcinoma,0.07391597093694036,urinary system disorder; cancer or benign tumor; phenotype,True,0.0
+MAOB,prostate adenocarcinoma,0.07391597093694036,reproductive system or breast disease; cancer or benign tumor,True,0.12158615952232422
+MAOB,smoking behavior,0.07391597093694036,biological_process,False,0.12158615952232422
+MAOB,cannabis dependence,0.07391597093694036,psychiatric disorder,False,0.12158615952232422
+MAOB,hepatocellular carcinoma,0.06949248712038444,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+MAOB,glaucoma,0.06864845878694206,disorder of visual system,False,0.10866598643083175
+MAOB,endometrial carcinoma,0.06479207093548252,cancer or benign tumor; reproductive system or breast disease,True,0.0
+MAOB,myelodysplastic syndrome,0.06467647456982281,phenotype; hematologic disorder; cancer or benign tumor,True,0.10638788958203368
+MAOB,pharynx cancer,0.06462268016875204,gastrointestinal disease; respiratory or thoracic disease; cancer or benign tumor,True,0.0
+MAOB,oral cavity squamous cell carcinoma,0.05618548507539782,gastrointestinal disease; cancer or benign tumor,True,0.0
+EPHX2,neurodegenerative disease,0.33793717339442503,nervous system disorder,False,0.5523398627552021
+EPHX2,Alzheimer disease,0.32182970893089646,psychiatric disorder; nervous system disorder; phenotype,False,0.4864547695480234
+EPHX2,smoking initiation,0.3139848984793461,biological_process,False,0.5164813161512777
+EPHX2,lung carcinoma,0.3022608618718171,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.4885928406512222
+EPHX2,short-term memory,0.25282701300684224,biological_process,False,0.41588123845694974
+EPHX2,"hypercholesterolemia, familial, 1",0.23516017105947035,"nutritional or metabolic disease; genetic, familial or congenital disease; phenotype",False,0.3742151798631534
+EPHX2,chronic obstructive pulmonary disease,0.11941447434031276,respiratory or thoracic disease,False,0.17315145068722718
+EPHX2,neoplasm,0.11164692067717277,cancer or benign tumor,True,0.0
+EPHX2,chronic bronchitis,0.10706893384558137,respiratory or thoracic disease,False,0.17612026609973258
+EPHX2,hypertensive disorder,0.10617540328247421,cardiovascular disorder; phenotype,False,0.15198269940290526
+EPHX2,cannabis dependence,0.10293746359449628,psychiatric disorder,False,0.16932431125204858
+EPHX2,acanthosis nigricans,0.10246574478115442,integumentary system disorder; phenotype,False,0.0
+EPHX2,Insulin resistance,0.09804080952855274,phenotype,False,0.12158615952232422
+EPHX2,acute kidney injury,0.09315549144414484,urinary system disorder; phenotype,False,0.0
+EPHX2,nicotine dependence,0.09199240820480006,psychiatric disorder,False,0.15132052622800296
+EPHX2,hydrops fetalis,0.09018815643707433,"genetic, familial or congenital disease; integumentary system disorder; phenotype",False,0.0
+EPHX2,schizophrenia,0.08941047343229974,psychiatric disorder; nervous system disorder,False,0.14074334751029502
+EPHX2,cancer,0.08887427258523434,cancer or benign tumor,True,0.0
+EPHX2,colorectal carcinoma,0.08856226054235859,gastrointestinal disease; cancer or benign tumor,True,0.0
+EPHX2,hepatocellular carcinoma,0.08721573818011204,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+EPHX2,Parkinson disease,0.08582118738441696,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+EPHX2,lung adenocarcinoma,0.08002692873254284,cancer or benign tumor; respiratory or thoracic disease; phenotype,True,0.12422948665038355
+EPHX2,"hemorrhage, intracerebral, susceptibility to",0.0796961998642091,"genetic, familial or congenital disease",False,0.0
+EPHX2,posterior cortical atrophy,0.07687527896225736,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False,0.0
+EPHX2,nonpapillary renal cell carcinoma,0.07585113212049777,urinary system disorder; cancer or benign tumor; phenotype,True,0.0
+EPHX2,Impaired glucose tolerance,0.07468787952787766,phenotype,False,0.12158615952232422
+EPHX2,acute lung injury,0.07458356066582206,"injury, poisoning or other complication; respiratory or thoracic disease",False,0.0
+EPHX2,ischemic stroke,0.07305794343764575,cardiovascular disorder; nervous system disorder; phenotype,False,0.0
+EPHX2,breast cancer,0.07287833973636151,reproductive system or breast disease; cancer or benign tumor,True,0.0
+EPHX2,pulmonary emphysema,0.07133306421270705,respiratory or thoracic disease,False,0.1047482404885389
+EPHX2,diabetes mellitus,0.06989827770159443,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.0
+EPHX2,retinitis pigmentosa,0.06956018664113894,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+EPHX2,chronic lung disease,0.06950814262528407,respiratory or thoracic disease,False,0.1131197550545021
+EPHX2,preeclampsia,0.06937508913311032,"genetic, familial or congenital disease; pregnancy or perinatal disease; cardiovascular disorder; phenotype",False,0.10692814094617245
+EPHX2,atherosclerosis,0.06610367423616105,cardiovascular disorder,False,0.0
+EPHX2,type 2 diabetes mellitus,0.0646741945577615,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.0
+EPHX2,subarachnoid hemorrhage,0.06454883355795676,nervous system disorder; cardiovascular disorder; phenotype,False,0.09118961964174316
+EPHX2,exudative vitreoretinopathy,0.06325549341231693,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; cardiovascular disorder; phenotype",False,0.0
+EPHX2,smoking cessation,0.06280744590595584,biological_process,False,0.10331347935111625
+EPHX2,major depressive disorder,0.06230813269593199,psychiatric disorder; nervous system disorder,False,0.0
+EPHX2,cone-rod dystrophy,0.061316568129173785,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+EPHX2,Leber congenital amaurosis,0.060533750479541695,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+EPHX2,coronary artery disorder,0.06048154875179483,cardiovascular disorder,False,0.0
+EPHX2,myocardial infarction,0.05977224059215961,cardiovascular disorder,False,0.0
+EPHX2,obesity disorder,0.05835764902747782,endocrine system disorder; phenotype,False,0.0
+EPHX2,obesity due to melanocortin 4 receptor deficiency,0.05835764902747782,"endocrine system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+EPHX2,adrenoleukodystrophy,0.05671468531846353,"endocrine system disorder; genetic, familial or congenital disease; nervous system disorder; psychiatric disorder; nutritional or metabolic disease; reproductive system or breast disease; phenotype",False,0.0
+EPHX2,placental abruption,0.05648424018196257,pregnancy or perinatal disease; reproductive system or breast disease,False,0.09291228607577098
+EPHX2,central areolar choroidal dystrophy,0.0562937874991493,"genetic, familial or congenital disease; disorder of visual system; cardiovascular disorder",False,0.0
+EPHX2,fatty liver disease,0.05406214213281106,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False,0.0
+NAMPT,neurodegenerative disease,0.32203507760964234,nervous system disorder,False,0.5180863062871938
+NAMPT,asthma,0.2586146341191053,phenotype; respiratory or thoracic disease,False,0.41442794128894467
+NAMPT,esophageal squamous cell carcinoma,0.1740067398208807,gastrointestinal disease; cancer or benign tumor,True,0.25229128100882275
+NAMPT,Genu varum,0.17222674214433237,phenotype,False,0.2832999131166901
+NAMPT,Genu valgum,0.17222674214433237,phenotype,False,0.2832999131166901
+NAMPT,eosinophilic esophagitis,0.16391124740160182,gastrointestinal disease; phenotype,False,0.2696215556862068
+NAMPT,melanoma,0.12178261712423712,cancer or benign tumor,True,0.12158615952232422
+NAMPT,colorectal carcinoma,0.11631872836436678,gastrointestinal disease; cancer or benign tumor,True,0.0
+NAMPT,neoplasm,0.11549443159315398,cancer or benign tumor,True,0.0
+NAMPT,breast cancer,0.11437519430872133,reproductive system or breast disease; cancer or benign tumor,True,0.0
+NAMPT,Insulin resistance,0.11385285355624132,phenotype,False,0.0
+NAMPT,psoriasis,0.11330289501824974,"immune system disorder; integumentary system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+NAMPT,hepatocellular carcinoma,0.11289139778704413,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+NAMPT,breast carcinoma,0.11245586933396787,reproductive system or breast disease; cancer or benign tumor,True,0.0
+NAMPT,polycystic ovary syndrome,0.1121396302991889,"endocrine system disorder; genetic, familial or congenital disease",False,0.0
+NAMPT,periodontitis,0.11200196804763386,musculoskeletal or connective tissue disease,False,0.0
+NAMPT,malnutrition,0.11034557428475662,endocrine system disorder,False,0.17956749861383584
+NAMPT,rheumatoid arthritis,0.11022789489209404,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False,0.0
+NAMPT,cancer,0.10968974147196366,cancer or benign tumor,True,0.0
+NAMPT,type 2 diabetes mellitus,0.10962675078434977,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.0
+NAMPT,osteoarthritis,0.10725970764556035,musculoskeletal or connective tissue disease; phenotype,False,0.0
+NAMPT,glioblastoma,0.1065160552373562,nervous system disorder; cancer or benign tumor,True,0.0
+NAMPT,metabolic syndrome,0.10648782958284053,nutritional or metabolic disease,False,0.0
+NAMPT,chronic obstructive pulmonary disease,0.10591529142364371,respiratory or thoracic disease,False,0.0
+NAMPT,coronary artery disorder,0.1057332525589017,cardiovascular disorder,False,0.05241981887060741
+NAMPT,non-alcoholic fatty liver,0.10562736603037931,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False,0.0
+NAMPT,hypertensive disorder,0.10496813720903739,cardiovascular disorder; phenotype,False,0.06622337329909536
+NAMPT,chondrosarcoma,0.1033638679260592,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; cancer or benign tumor",True,0.0
+NAMPT,acute myeloid leukemia,0.10061991974825737,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.0
+NAMPT,atopic eczema,0.09820378164519117,immune system disorder; integumentary system disorder; phenotype,False,0.0
+NAMPT,glioma,0.09674016943498609,nervous system disorder; cancer or benign tumor,True,0.0
+NAMPT,central nervous system cancer,0.09674016943498609,nervous system disorder; cancer or benign tumor,True,0.0
+NAMPT,non-small cell lung carcinoma,0.09438186537408041,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+NAMPT,renal cell carcinoma,0.09401916935434969,urinary system disorder; cancer or benign tumor; phenotype,True,0.0
+NAMPT,type 1 diabetes mellitus,0.09288974904998022,endocrine system disorder; immune system disorder; gastrointestinal disease; phenotype; nutritional or metabolic disease,False,0.0
+NAMPT,stroke disorder,0.09241469520492061,nervous system disorder; cardiovascular disorder; phenotype,False,0.036255188704059915
+NAMPT,colitis,0.09169369312453378,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False,0.0
+NAMPT,Miyoshi myopathy,0.09112455402477884,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+NAMPT,chronic periodontitis,0.09072754520564635,musculoskeletal or connective tissue disease,False,0.0
+NAMPT,ovarian carcinoma,0.09050374115193359,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True,0.0
+NAMPT,ovarian cancer,0.0904492397360674,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True,0.0
+NAMPT,colonic neoplasm,0.0904205532946656,gastrointestinal disease; cancer or benign tumor,True,0.0
+NAMPT,malignant colon neoplasm,0.0903381320375058,gastrointestinal disease; cancer or benign tumor,True,0.0
+NAMPT,acute lung injury,0.08942196223983777,"injury, poisoning or other complication; respiratory or thoracic disease",False,0.0
+NAMPT,oral cavity squamous cell carcinoma,0.08905263056638343,gastrointestinal disease; cancer or benign tumor,True,0.0
+NAMPT,infection,0.08824675934595068,biological_process,False,0.0
+NAMPT,Sepsis,0.08801543860389782,phenotype,False,0.0
+NAMPT,aortic stenosis,0.08797560659565287,cardiovascular disorder; phenotype,False,0.0
+NAMPT,acute respiratory distress syndrome,0.08794484848533726,respiratory or thoracic disease,False,0.0
+NAMPT,acute lymphoblastic leukemia,0.08784158099336906,hematologic disorder; cancer or benign tumor,True,0.0
+CSNK2A1,Okur-Chung neurodevelopmental syndrome,0.7990035454545794,"nervous system disorder; genetic, familial or congenital disease",False,0.9227394063266487
+CSNK2A1,neurodegenerative disease,0.5206540204606181,nervous system disorder,False,0.8548531756642205
+CSNK2A1,hereditary disease,0.5163855199748425,"genetic, familial or congenital disease",False,0.8475996206948467
+CSNK2A1,autoimmune disorder of central nervous system,0.4351784888107869,nervous system disorder; immune system disorder; phenotype,False,0.7158355696412708
+CSNK2A1,syndromic intellectual disability,0.37013422446672883,nervous system disorder,False,0.607930797611621
+CSNK2A1,complex neurodevelopmental disorder,0.3695798546847018,nervous system disorder,False,0.607930797611621
+CSNK2A1,epilepsy,0.341267881933368,nervous system disorder,False,0.5592963338026914
+CSNK2A1,developmental disability,0.34111707282044246,nervous system disorder,False,0.5592963338026914
+CSNK2A1,Neurodevelopmental delay,0.3405678360919527,phenotype,False,0.5592963338026914
+CSNK2A1,Intellectual disability,0.2676070830303802,phenotype,False,0.4377101742803672
+CSNK2A1,autism spectrum disorder,0.2675785834979484,psychiatric disorder; nervous system disorder,False,0.4377101742803672
+CSNK2A1,corneal ulcer,0.21682532760744372,integumentary system disorder; disorder of visual system; phenotype,False,0.35666119969458004
+CSNK2A1,mouth disorder,0.21678600642086474,gastrointestinal disease,False,0.3565965193284373
+CSNK2A1,Abnormality of the gastrointestinal tract,0.187626846317815,phenotype,False,0.30863191510439175
+CSNK2A1,breast carcinoma,0.17850028217672773,reproductive system or breast disease; cancer or benign tumor,True,0.2770948686829222
+CSNK2A1,sialolithiasis,0.14173553003498257,gastrointestinal disease,False,0.23314418448912153
+CSNK2A1,neurodevelopmental disorder,0.11909987687836945,nervous system disorder,False,0.19453785523571876
+CSNK2A1,dementia,0.10851139252940387,psychiatric disorder; nervous system disorder; phenotype,False,0.17317360662515688
+CSNK2A1,neoplasm,0.0984927994079882,cancer or benign tumor,True,0.0
+CSNK2A1,cancer,0.09536968635271557,cancer or benign tumor,True,0.0
+CSNK2A1,COVID-19,0.09458487830178842,infectious disease,False,0.15198269940290526
+CSNK2A1,gastric cancer,0.09109441916791987,gastrointestinal disease; cancer or benign tumor,True,0.0
+CSNK2A1,cholangiocarcinoma,0.08402295335185948,hepatobiliary disorder; endocrine system disorder; gastrointestinal disease; cancer or benign tumor,True,0.12411920451237263
+CSNK2A1,osteosarcoma,0.08026042510902776,cancer or benign tumor,True,0.0
+CSNK2A1,type 2 diabetes mellitus,0.07541316742195303,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.0
+CSNK2A1,Orthocoronavirinae infectious disease,0.07391597093694036,infectious disease,False,0.12158615952232422
+CSNK2A1,lung adenocarcinoma,0.07303087225541806,cancer or benign tumor; respiratory or thoracic disease; phenotype,True,0.0
+CSNK2A1,hepatocellular carcinoma,0.06477053156292796,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+CSNK2A1,esophageal squamous cell carcinoma,0.062212608871924806,gastrointestinal disease; cancer or benign tumor,True,0.0
+CSNK2A1,ovarian carcinoma,0.061606954785010874,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True,0.0
+CSNK2A1,breast cancer,0.059617781142815816,reproductive system or breast disease; cancer or benign tumor,True,0.0
+CSNK2A1,ovarian cancer,0.05940450803307294,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True,0.0
+CSNK2A1,pneumonitis,0.05657769133253106,respiratory or thoracic disease,False,0.09306600612242043
+CSNK2A1,Joubert syndrome,0.05333548542429026,"genetic, familial or congenital disease",False,0.0
+CSNK2A1,holoprosencephaly,0.05313942138619396,"nervous system disorder; genetic, familial or congenital disease; endocrine system disorder",False,0.0
+CSNK2A1,type 1 diabetes mellitus,0.05294792889656819,endocrine system disorder; immune system disorder; gastrointestinal disease; phenotype; nutritional or metabolic disease,False,0.08618342633796448
+CSNK2A1,orofaciodigital syndrome type 6,0.052615792435191,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+CSNK2A1,Meckel syndrome,0.05206602597557619,"genetic, familial or congenital disease",False,0.0
+CSNK2A1,lung carcinoma,0.05008401831955533,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+CSNK2A1,lung cancer,0.05008401831955533,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+CSNK2A1,plasma cell myeloma,0.04840726138339,immune system disorder; phenotype; hematologic disorder; cancer or benign tumor,True,0.07599134970145263
+CSNK2A1,Joubert syndrome with oculorenal defect,0.04834861111367296,"disorder of visual system; nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+CSNK2A1,Alzheimer disease,0.048266573859159494,psychiatric disorder; nervous system disorder; phenotype,False,0.06752931885838875
+CSNK2A1,alcohol drinking,0.04744192442082399,biological_process,False,0.07803836325978084
+CSNK2A1,Joubert syndrome with Jeune asphyxiating thoracic dystrophy,0.04722306593233777,"respiratory or thoracic disease; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; nervous system disorder; phenotype",False,0.0
+CSNK2A1,Joubert syndrome with ocular defect,0.04716044267918287,"disorder of visual system; nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+CSNK2A1,orofaciodigital syndrome type 14,0.04621411292904854,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease",False,0.0
+CSNK2A1,"muscular dystrophy-dystroglycanopathy, type A",0.04567822213975571,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+CSNK2A1,Adams-Oliver syndrome,0.045480496917499405,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease",False,0.0
+CSNK2A1,acromelic frontonasal dysostosis,0.044966780919487664,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease",False,0.0
+GLO1,migraine disorder,0.16755029655460157,nervous system disorder; cardiovascular disorder,False,0.2756075152186018
+GLO1,iridocyclitis,0.1221592735313746,disorder of visual system; phenotype,False,0.20094272902656352
+GLO1,type 1 diabetes nephropathy,0.12164029995455966,immune system disorder; nutritional or metabolic disease; urinary system disorder,False,0.20008905689997636
+GLO1,diabetes mellitus,0.11700508774616239,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.15423948253105058
+GLO1,neoplasm,0.11443198668562855,cancer or benign tumor,True,0.0
+GLO1,breast cancer,0.11007571447156579,reproductive system or breast disease; cancer or benign tumor,True,0.0
+GLO1,posterior cortical atrophy,0.10930649240925375,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False,0.0
+GLO1,male reproductive organ cancer,0.10927740899470857,reproductive system or breast disease; cancer or benign tumor,True,0.17853717842845535
+GLO1,cancer,0.1087281551264445,cancer or benign tumor,True,0.0
+GLO1,breast carcinoma,0.10790466646658216,reproductive system or breast disease; cancer or benign tumor,True,0.0
+GLO1,melanoma,0.10277171155850301,cancer or benign tumor,True,0.0
+GLO1,placenta praevia,0.09583547112138069,pregnancy or perinatal disease; reproductive system or breast disease,False,0.15764207291009058
+GLO1,maturity-onset diabetes of the young,0.09426191273288653,"endocrine system disorder; genetic, familial or congenital disease; nutritional or metabolic disease; phenotype; gastrointestinal disease",False,0.0
+GLO1,hepatocellular carcinoma,0.09313378347760365,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+GLO1,anxiety,0.09260421347870389,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False,0.0
+GLO1,schizophrenia,0.08668891327079384,psychiatric disorder; nervous system disorder,False,0.0
+GLO1,hypertrophic cardiomyopathy,0.08512622755245665,cardiovascular disorder; musculoskeletal or connective tissue disease,False,0.1400261804252922
+GLO1,glioblastoma,0.08309352185715049,nervous system disorder; cancer or benign tumor,True,0.0
+GLO1,hyperinsulinism due to INSR deficiency,0.0803411167106339,"endocrine system disorder; nutritional or metabolic disease; gastrointestinal disease; phenotype; genetic, familial or congenital disease",False,0.0
+GLO1,type 1 diabetes mellitus,0.07904930543416099,endocrine system disorder; immune system disorder; gastrointestinal disease; phenotype; nutritional or metabolic disease,False,0.0
+GLO1,gastric cancer,0.07783492011571262,gastrointestinal disease; cancer or benign tumor,True,0.0
+GLO1,thyroid gland papillary carcinoma,0.07631823999239092,endocrine system disorder; cancer or benign tumor,True,0.0
+GLO1,urinary bladder carcinoma,0.0752248995889487,urinary system disorder; cancer or benign tumor,True,0.0
+GLO1,urinary bladder cancer,0.07508630714344193,urinary system disorder; cancer or benign tumor,True,0.0
+GLO1,neuroendocrine neoplasm,0.07463459843216061,endocrine system disorder; cancer or benign tumor,True,0.0
+GLO1,iris disorder,0.07323604043352779,disorder of visual system,False,0.12046772547344263
+GLO1,ciliary body disorder,0.07323604043352779,disorder of visual system,False,0.12046772547344263
+GLO1,corneal disorder,0.07323604043352779,disorder of visual system,False,0.12046772547344263
+GLO1,scleral disorder,0.07323604043352779,disorder of visual system,False,0.12046772547344263
+GLO1,maturity-onset diabetes of the young type 3,0.07311767845082141,"endocrine system disorder; genetic, familial or congenital disease; nutritional or metabolic disease; phenotype; gastrointestinal disease",False,0.0
+GLO1,hyperproinsulinemia,0.07128456237158527,"genetic, familial or congenital disease",False,0.0
+GLO1,ovarian neoplasm,0.06984445591903325,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True,0.11488882648063119
+GLO1,Hyperglycemia,0.06856672562922901,phenotype,False,0.0
+GLO1,"hyperinsulinemic hypoglycemia, familial, 3",0.0679989974634383,"genetic, familial or congenital disease; endocrine system disorder; nutritional or metabolic disease; gastrointestinal disease; phenotype",False,0.0
+GLO1,restless legs syndrome,0.06755419008349331,nervous system disorder,False,0.10705698909712504
+GLO1,obesity due to melanocortin 4 receptor deficiency,0.0641705840397553,"endocrine system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+GLO1,endothelial dysfunction,0.0628641154799037,cardiovascular disorder,False,0.0
+GLO1,transient neonatal diabetes mellitus,0.06254954250611236,"endocrine system disorder; genetic, familial or congenital disease; nutritional or metabolic disease; phenotype; gastrointestinal disease",False,0.0
+GLO1,esophageal squamous cell carcinoma,0.06190462565968755,gastrointestinal disease; cancer or benign tumor,True,0.0
+GLO1,obesity disorder,0.0601774949207496,endocrine system disorder; phenotype,False,0.04624979092859043
+GLO1,preeclampsia,0.059295758904502484,"genetic, familial or congenital disease; pregnancy or perinatal disease; cardiovascular disorder; phenotype",False,0.08819008487373323
+GLO1,central nervous system cancer,0.059191172042691594,nervous system disorder; cancer or benign tumor,True,0.0
+GLO1,glioma,0.059191172042691594,nervous system disorder; cancer or benign tumor,True,0.0
+GLO1,cystic fibrosis,0.05728487747612879,"respiratory or thoracic disease; genetic, familial or congenital disease",False,0.0
+GLO1,exercise-induced hyperinsulinism,0.05724791949066032,"genetic, familial or congenital disease; endocrine system disorder; nutritional or metabolic disease; gastrointestinal disease; phenotype",False,0.0
+GLO1,type 2 diabetes mellitus,0.05513220485623833,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.0
+GLO1,Alzheimer disease,0.05308268237578515,psychiatric disorder; nervous system disorder; phenotype,False,0.0
+GLO1,hyperinsulinism-hyperammonemia syndrome,0.05270208727803848,"genetic, familial or congenital disease; endocrine system disorder; nutritional or metabolic disease; gastrointestinal disease; phenotype",False,0.0
+GLO1,"diabetes mellitus, transient neonatal, 3",0.05269469568094478,"endocrine system disorder; genetic, familial or congenital disease; nutritional or metabolic disease; phenotype; gastrointestinal disease",False,0.0
+GLO1,prostate carcinoma,0.047893300136615816,reproductive system or breast disease; cancer or benign tumor,True,0.0
+AKR1C1,alcohol drinking,0.41398142887938194,biological_process,False,0.6809680156126184
+AKR1C1,Peyronie disease,0.34253219824359243,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; reproductive system or breast disease; cancer or benign tumor",True,0.5634394565784451
+AKR1C1,fasciitis,0.3206747622015036,musculoskeletal or connective tissue disease; phenotype,False,0.527485633992124
+AKR1C1,lumbar disc herniation,0.2829317540252441,musculoskeletal or connective tissue disease; phenotype,False,0.4654012514858577
+AKR1C1,carpal tunnel syndrome,0.2595879440874551,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.42700245670609016
+AKR1C1,bronchopneumonia,0.20917036271321254,infectious disease; respiratory or thoracic disease; phenotype,False,0.34406936370879804
+AKR1C1,lung abscess,0.20917036271321254,infectious disease; respiratory or thoracic disease,False,0.34406936370879804
+AKR1C1,atrial septal defect,0.20770488301665535,"cardiovascular disorder; genetic, familial or congenital disease; phenotype",False,0.34165876088638036
+AKR1C1,non-small cell lung carcinoma,0.11742605925728554,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+AKR1C1,neoplasm,0.10702021841370962,cancer or benign tumor,True,0.0
+AKR1C1,breast cancer,0.09498480512735494,reproductive system or breast disease; cancer or benign tumor,True,0.0
+AKR1C1,small cell lung carcinoma,0.09332197967176822,endocrine system disorder; respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+AKR1C1,urinary bladder cancer,0.08818755006440848,urinary system disorder; cancer or benign tumor,True,0.0
+AKR1C1,urinary bladder carcinoma,0.08818755006440848,urinary system disorder; cancer or benign tumor,True,0.0
+AKR1C1,hepatocellular carcinoma,0.08652658607506046,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+AKR1C1,breast carcinoma,0.0853672490357622,reproductive system or breast disease; cancer or benign tumor,True,0.0
+AKR1C1,colorectal cancer,0.07802104378853605,gastrointestinal disease; cancer or benign tumor,True,0.0
+AKR1C1,lung adenocarcinoma,0.07743186252824581,cancer or benign tumor; respiratory or thoracic disease; phenotype,True,0.0
+AKR1C1,head and neck squamous cell carcinoma,0.07672236867285895,cancer or benign tumor,True,0.0
+AKR1C1,liver cancer,0.0762112768175229,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+AKR1C1,cholangiocarcinoma,0.07602052288722821,hepatobiliary disorder; endocrine system disorder; gastrointestinal disease; cancer or benign tumor,True,0.0
+AKR1C1,nasopharyngeal carcinoma,0.07499391217977075,infectious disease; gastrointestinal disease; respiratory or thoracic disease; cancer or benign tumor,True,0.0
+AKR1C1,esophageal squamous cell carcinoma,0.07435227335023893,gastrointestinal disease; cancer or benign tumor,True,0.0
+AKR1C1,cancer,0.07226599799223782,cancer or benign tumor,True,0.0
+AKR1C1,inherited retinal dystrophy,0.06889512462159983,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.11332724858202321
+AKR1C1,pyruvate kinase hyperactivity,0.06773474786733873,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.0
+AKR1C1,deafness,0.06654297460701698,disorder of ear,False,0.0
+AKR1C1,"hearing loss, autosomal recessive",0.06633636297267982,"genetic, familial or congenital disease; disorder of ear",False,0.0
+AKR1C1,oocyte/zygote/embryo maturation arrest 20,0.06614001079437423,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+AKR1C1,oocyte/zygote/embryo maturation arrest 17,0.06614001079437423,"genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+AKR1C1,primary familial polycythemia due to EPO receptor mutation,0.06610218018980442,"genetic, familial or congenital disease; hematologic disorder; immune system disorder; musculoskeletal or connective tissue disease",False,0.0
+AKR1C1,autosomal dominant nonsyndromic hearing loss,0.06490664774280297,"genetic, familial or congenital disease; disorder of ear",False,0.0
+AKR1C1,Kartagener Syndrome,0.0626468009593035,"respiratory or thoracic disease; genetic, familial or congenital disease",False,0.0
+AKR1C1,acute lung injury,0.06099545921716319,"injury, poisoning or other complication; respiratory or thoracic disease",False,0.0
+AKR1C1,common variable immunodeficiency,0.060964558234868724,"immune system disorder; hematologic disorder; genetic, familial or congenital disease; phenotype",False,0.0
+AKR1C1,male infertility with azoospermia or oligozoospermia due to single gene mutation,0.06069876872270796,reproductive system or breast disease,False,0.0
+AKR1C1,premature ovarian failure 19,0.0597462793083289,"endocrine system disorder; genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+AKR1C1,"erythrocytosis, familial, 6",0.05894798682220994,"genetic, familial or congenital disease; hematologic disorder; immune system disorder; musculoskeletal or connective tissue disease",False,0.0
+AKR1C1,placental site trophoblastic tumor,0.058777980089054965,pregnancy or perinatal disease; reproductive system or breast disease; cancer or benign tumor,True,0.0
+AKR1C1,invasive hydatidiform mole,0.05866710613264957,"genetic, familial or congenital disease; pregnancy or perinatal disease; reproductive system or breast disease; cancer or benign tumor",True,0.0
+AKR1C1,congenital plasminogen activator inhibitor type 1 deficiency,0.05834926745762072,"hematologic disorder; genetic, familial or congenital disease",False,0.0
+AKR1C1,mathematical ability,0.058207053363852665,biological_process,False,0.09574618294143154
+AKR1C1,isolated agammaglobulinemia,0.05799028017221555,"immune system disorder; hematologic disorder; genetic, familial or congenital disease; phenotype",False,0.0
+AKR1C1,"erythrocytosis, familial, 3",0.057709894309016185,"genetic, familial or congenital disease; hematologic disorder; immune system disorder; musculoskeletal or connective tissue disease",False,0.0
+AKR1C1,autosomal dominant secondary polycythemia,0.057709894309016185,"hematologic disorder; genetic, familial or congenital disease; immune system disorder; musculoskeletal or connective tissue disease",False,0.0
+AKR1C1,Kallmann syndrome,0.05669380636131013,"genetic, familial or congenital disease; phenotype; endocrine system disorder; reproductive system or breast disease",False,0.0
+AKR1C1,46 XX gonadal dysgenesis,0.056015370675286835,"endocrine system disorder; genetic, familial or congenital disease; reproductive system or breast disease",False,0.0
+AKR1C1,hyperaldosteronism,0.05581254179475423,endocrine system disorder,False,0.09180739323295525
+AKR1C1,colorectal carcinoma,0.05542638792781662,gastrointestinal disease; cancer or benign tumor,True,0.0
+AKR1C1,autosomal agammaglobulinemia,0.05459474677830712,"immune system disorder; hematologic disorder; genetic, familial or congenital disease; phenotype",False,0.0
+PDE4D,acrodysostosis 2 with or without hormone resistance,0.8080230581899147,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.9363376592161183
+PDE4D,acrodysostosis,0.6945352086361807,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.856840549716722
+PDE4D,asthma,0.6834930689111964,phenotype; respiratory or thoracic disease,False,0.9902580111714235
+PDE4D,Oral ulcer,0.6296535177239072,phenotype,False,0.8541934315441285
+PDE4D,atopic eczema,0.6159797925675595,immune system disorder; integumentary system disorder; phenotype,False,0.9785196217332385
+PDE4D,chronic obstructive pulmonary disease,0.6052650504447136,respiratory or thoracic disease,False,0.9803620802448998
+PDE4D,psoriasis,0.5987388820637649,"immune system disorder; integumentary system disorder; genetic, familial or congenital disease; phenotype",False,0.9702665605031853
+PDE4D,psoriasis vulgaris,0.5856666293603243,"immune system disorder; integumentary system disorder; genetic, familial or congenital disease; phenotype",False,0.9633771338139703
+PDE4D,psoriatic arthritis,0.5808653021055536,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False,0.954719401562529
+PDE4D,Airway obstruction,0.5761868916985912,phenotype,False,0.9471757543886921
+PDE4D,chronic bronchitis,0.5663464487232092,respiratory or thoracic disease,False,0.9315969037071581
+PDE4D,coronary artery disorder,0.5508995350012231,cardiovascular disorder,False,0.8931516634910733
+PDE4D,stroke disorder,0.5467487863731572,nervous system disorder; cardiovascular disorder; phenotype,False,0.8824791005996693
+PDE4D,Behcet disease,0.4983989662564695,cardiovascular disorder; integumentary system disorder,False,0.8198284545124717
+PDE4D,dysuria,0.4619748183558772,phenotype,False,0.7599134970145264
+PDE4D,cardiovascular disorder,0.43541562625323516,cardiovascular disorder,False,0.7143186871936548
+PDE4D,irritable bowel syndrome,0.4346259091092093,gastrointestinal disease,False,0.7143186871936548
+PDE4D,intermittent vascular claudication,0.4342563292545246,cardiovascular disorder,False,0.7143186871936548
+PDE4D,hypertensive disorder,0.38995798448453706,cardiovascular disorder; phenotype,False,0.607930797611621
+PDE4D,chronic kidney disease,0.3819468059222533,urinary system disorder,False,0.6282734933364266
+PDE4D,kidney disorder,0.3797573861176522,urinary system disorder,False,0.5162577384332221
+PDE4D,breast carcinoma,0.37712828010398375,reproductive system or breast disease; cancer or benign tumor,True,0.5984246861523405
+PDE4D,Acrodysostosis 1 with or without hormone resistance,0.37013422446672883,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.607930797611621
+PDE4D,Recurrent thrombophlebitis,0.3695798546847018,phenotype,False,0.607930797611621
+PDE4D,Cough,0.3695798546847018,phenotype,False,0.607930797611621
+PDE4D,gastrointestinal disease,0.3695798546847018,gastrointestinal disease,False,0.607930797611621
+PDE4D,urethritis,0.3695798546847018,urinary system disorder; infectious disease,False,0.607930797611621
+PDE4D,Polyuria,0.3695798546847018,phenotype,False,0.607930797611621
+PDE4D,prostatitis,0.3695798546847018,reproductive system or breast disease,False,0.607930797611621
+PDE4D,Urinary incontinence,0.3695798546847018,phenotype,False,0.607930797611621
+PDE4D,urinary tract infection,0.3695798546847018,infectious disease; urinary system disorder,False,0.607930797611621
+PDE4D,immune system disorder,0.3695798546847018,immune system disorder,False,0.607930797611621
+PDE4D,Giant Lymph Node Hyperplasia,0.3695798546847018,"hematologic disorder; immune system disorder; genetic, familial or congenital disease",False,0.607930797611621
+PDE4D,COVID-19,0.3690718922460869,infectious disease,False,0.6006306538521605
+PDE4D,ulcerative colitis,0.36760480430109166,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False,0.5984941711277764
+PDE4D,fragile X syndrome,0.3590602105971645,"genetic, familial or congenital disease",False,0.5783448321278555
+PDE4D,diabetic kidney disease,0.35065941934626,nutritional or metabolic disease; urinary system disorder,False,0.5733125160809593
+PDE4D,alcoholic hepatitis,0.3464749541026632,hepatobiliary disorder; endocrine system disorder; psychiatric disorder; gastrointestinal disease,False,0.5699249905809346
+PDE4D,hypothyroidism,0.34627587003220517,endocrine system disorder,False,0.568077685408073
+PDE4D,ischemic stroke,0.3458846540023094,cardiovascular disorder; nervous system disorder; phenotype,False,0.5420716278703621
+PDE4D,Sepsis,0.32932262811986174,phenotype,False,0.5319394479101685
+PDE4D,liver disorder,0.3277120849645663,hepatobiliary disorder; endocrine system disorder; gastrointestinal disease,False,0.5351099453871411
+PDE4D,mathematical ability,0.3270147913706515,biological_process,False,0.5379145005572923
+PDE4D,osteoradionecrosis,0.323793017132097,"injury, poisoning or other complication; musculoskeletal or connective tissue disease",False,0.5326149265741813
+PDE4D,transient ischemic attack,0.3233823728491141,cardiovascular disorder; nervous system disorder; phenotype,False,0.5319394479101685
+PDE4D,metabolic dysfunction-associated steatohepatitis,0.3208707383264609,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False,0.5278079998366038
+PDE4D,urolithiasis,0.31958317610307124,urinary system disorder,False,0.5241702307536921
+PDE4D,alcohol drinking,0.31865922646635947,biological_process,False,0.5241702307536921
+PDE4D,eye color,0.3072224225415907,phenotype,False,0.5053575567294436
+PDE4D,bladder calculus,0.3045089302375003,urinary system disorder,False,0.5008940679331022
+MAPK14,neurodegenerative disease,0.46443809025320437,nervous system disorder,False,0.7588443548279089
+MAPK14,autoimmune disorder of central nervous system,0.4586603850661795,nervous system disorder; immune system disorder; phenotype,False,0.7533300791659522
+MAPK14,Alzheimer disease,0.3371249859527067,psychiatric disorder; nervous system disorder; phenotype,False,0.4982527381137063
+MAPK14,Parkinson disease,0.31573775135683446,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.4982527381137063
+MAPK14,lysosomal storage disease,0.3029031844936396,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.4982527381137063
+MAPK14,facioscapulohumeral muscular dystrophy,0.2988193226060523,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.4770568064591193
+MAPK14,COVID-19,0.287438125096346,infectious disease,False,0.4559480982087158
+MAPK14,acute coronary syndrome,0.26153248806271584,cardiovascular disorder,False,0.42555155832813474
+MAPK14,ulcerative colitis,0.2220783811846622,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False,0.3546804585996425
+MAPK14,melanoma,0.21398062412164226,cancer or benign tumor,True,0.32676280371624633
+MAPK14,spondyloarthropathy,0.2120228864502641,immune system disorder; musculoskeletal or connective tissue disease; phenotype,False,0.3455699119678116
+MAPK14,ankylosing spondylitis,0.21064451669534823,immune system disorder; musculoskeletal or connective tissue disease; phenotype,False,0.31461164213091747
+MAPK14,type 1 diabetes mellitus,0.210300638114692,endocrine system disorder; immune system disorder; gastrointestinal disease; phenotype; nutritional or metabolic disease,False,0.30591867100178805
+MAPK14,inflammatory spondylopathy,0.20827421414670255,musculoskeletal or connective tissue disease,False,0.3425952673642294
+MAPK14,enteritis,0.18948714773580097,gastrointestinal disease,False,0.3086523156904637
+MAPK14,diabetes mellitus,0.1776927723183174,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.2658159586140607
+MAPK14,iridocyclitis,0.17363964765213935,disorder of visual system; phenotype,False,0.2856240353907349
+MAPK14,dilated cardiomyopathy,0.17051059407150365,"cardiovascular disorder; genetic, familial or congenital disease; phenotype; musculoskeletal or connective tissue disease",False,0.26428102729505193
+MAPK14,celiac disease,0.16600455150015675,"genetic, familial or congenital disease; immune system disorder; gastrointestinal disease; phenotype",False,0.27215298578083913
+MAPK14,dermatitis herpetiformis,0.15581231657218117,immune system disorder; integumentary system disorder; phenotype,False,0.2562994294487487
+MAPK14,rheumatoid arthritis,0.13798543372723532,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False,0.19504126834907762
+MAPK14,chronic obstructive pulmonary disease,0.13797490452627736,respiratory or thoracic disease,False,0.19303259999368366
+MAPK14,autoimmune bullous skin disease,0.13608445872065347,immune system disorder; integumentary system disorder; phenotype,False,0.2238486012804233
+MAPK14,neoplasm,0.1170021383259464,cancer or benign tumor,True,0.0
+MAPK14,plasma cell myeloma,0.11306144564023626,immune system disorder; phenotype; hematologic disorder; cancer or benign tumor,True,0.15198269940290526
+MAPK14,non-small cell lung carcinoma,0.11136038519357568,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.09118961964174316
+MAPK14,Crohn disease,0.1108348425374564,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False,0.17795485403420175
+MAPK14,hepatocellular carcinoma,0.1083719153510684,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+MAPK14,cancer,0.10689003236125315,cancer or benign tumor,True,0.08274613634158175
+MAPK14,inflammatory bowel disease,0.10625520843169953,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False,0.1654922726831635
+MAPK14,osteoarthritis,0.10564610593430848,musculoskeletal or connective tissue disease; phenotype,False,0.15198269940290526
+MAPK14,atherosclerosis,0.10514409874150077,cardiovascular disorder,False,0.1654922726831635
+MAPK14,head and neck squamous cell carcinoma,0.10347230170871545,cancer or benign tumor,True,0.09118961964174316
+MAPK14,prolactin-producing pituitary gland adenoma,0.10314663246889118,"nervous system disorder; phenotype; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; endocrine system disorder; reproductive system or breast disease; cancer or benign tumor",True,0.0
+MAPK14,Lewy body dementia,0.10171658889488958,psychiatric disorder; nutritional or metabolic disease; nervous system disorder; phenotype,False,0.1654922726831635
+MAPK14,major depressive disorder,0.10159214352684724,psychiatric disorder; nervous system disorder,False,0.15198269940290526
+MAPK14,neuropathic pain,0.10106982414919134,phenotype,False,0.1654922726831635
+MAPK14,acute lung injury,0.10019530679922506,"injury, poisoning or other complication; respiratory or thoracic disease",False,0.15198269940290526
+MAPK14,infection,0.09988113095865374,biological_process,False,0.0
+MAPK14,colorectal carcinoma,0.09975979900438173,gastrointestinal disease; cancer or benign tumor,True,0.0
+MAPK14,Pain,0.09966336747997459,phenotype,False,0.16211487936309896
+MAPK14,asthma,0.09937615497385621,phenotype; respiratory or thoracic disease,False,0.15198269940290526
+MAPK14,glioma,0.09807954750011089,nervous system disorder; cancer or benign tumor,True,0.0
+MAPK14,central nervous system cancer,0.09807954750011089,nervous system disorder; cancer or benign tumor,True,0.0
+MAPK14,coronary artery disorder,0.0970457121778634,cardiovascular disorder,False,0.15198269940290526
+MAPK14,myelodysplastic syndrome,0.095720097222219,phenotype; hematologic disorder; cancer or benign tumor,True,0.1473387835878165
+MAPK14,psoriasis vulgaris,0.0929493334532025,"immune system disorder; integumentary system disorder; genetic, familial or congenital disease; phenotype",False,0.15198269940290526
+MAPK14,breast cancer,0.09201383059366212,reproductive system or breast disease; cancer or benign tumor,True,0.12158615952232422
+MAPK14,"osteoarthritis, knee",0.09024457355279958,musculoskeletal or connective tissue disease; phenotype,False,0.14438356443276001
+MAPK14,Miyoshi myopathy,0.08998461498376392,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+HIBCH,3-hydroxyisobutyryl-CoA hydrolase deficiency,0.820799318647939,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.8539007869518103
+HIBCH,hereditary disease,0.47600280006370366,"genetic, familial or congenital disease",False,0.7829884617357383
+HIBCH,neurodegenerative disease,0.4632221503654381,nervous system disorder,False,0.7599134970145264
+HIBCH,Leigh syndrome,0.37324594998944793,"nervous system disorder; genetic, familial or congenital disease; phenotype; nutritional or metabolic disease",False,0.607930797611621
+HIBCH,liver disorder,0.264181630389255,hepatobiliary disorder; endocrine system disorder; gastrointestinal disease,False,0.4345587218597017
+HIBCH,cervical carcinoma,0.18950604657747594,cancer or benign tumor; reproductive system or breast disease,True,0.3117230568380295
+HIBCH,placental retention,0.18813588496177439,pregnancy or perinatal disease; reproductive system or breast disease,False,0.3094692450208218
+HIBCH,mitochondrial disease,0.12038550461000433,"genetic, familial or congenital disease",False,0.19453785523571876
+HIBCH,hypertensive disorder,0.0838367721214916,cardiovascular disorder; phenotype,False,0.13790512415370515
+HIBCH,colorectal carcinoma,0.07589732960233334,gastrointestinal disease; cancer or benign tumor,True,0.0
+HIBCH,nephronophthisis,0.07194241451292406,"genetic, familial or congenital disease; urinary system disorder; phenotype",False,0.0
+HIBCH,"hyperinsulinemic hypoglycemia, familial, 4",0.050516901960371945,"endocrine system disorder; genetic, familial or congenital disease; nutritional or metabolic disease; gastrointestinal disease; phenotype",False,0.0
+HIBCH,atopic eczema,0.04922212368036812,immune system disorder; integumentary system disorder; phenotype,False,0.08096665586567942
+HIBCH,Genetic renal or urinary tract malformation,0.04285647994923802,"genetic, familial or congenital disease",False,0.0
+HIBCH,congenital herpes simplex virus infection,0.03785976031390085,"infectious disease; genetic, familial or congenital disease",False,0.0
+HIBCH,nonpapillary renal cell carcinoma,0.037512355250497224,urinary system disorder; cancer or benign tumor; phenotype,True,0.0
+HIBCH,essential hypertension,0.03654559819097857,cardiovascular disorder; phenotype,False,0.060114734003533524
+HIBCH,osteosarcoma,0.036403615686443125,cancer or benign tumor,True,0.0
+HIBCH,bronchial disorder,0.036082968460086566,respiratory or thoracic disease,False,0.0593537432251266
+HIBCH,Alzheimer disease,0.0333015434006873,psychiatric disorder; nervous system disorder; phenotype,False,0.0
+HIBCH,lung abscess,0.032166735231134294,infectious disease; respiratory or thoracic disease,False,0.05291183693523639
+HIBCH,bronchopneumonia,0.032166735231134294,infectious disease; respiratory or thoracic disease; phenotype,False,0.05291183693523639
+HIBCH,systemic sclerosis,0.03104470779351495,integumentary system disorder; immune system disorder; musculoskeletal or connective tissue disease; phenotype,False,0.0
+HIBCH,posterior cortical atrophy,0.030305548084145546,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False,0.0
+HIBCH,type 2 diabetes mellitus,0.027548071723914682,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.0
+HIBCH,upper extremity fracture,0.027496364048798,"injury, poisoning or other complication",False,0.045229430976063426
+HIBCH,primary biliary cholangitis,0.023381955343788955,"hepatobiliary disorder; genetic, familial or congenital disease; endocrine system disorder; gastrointestinal disease; phenotype",False,0.03846154107613842
+HIBCH,B-cell acute lymphoblastic leukemia,0.023381955343788955,hematologic disorder; immune system disorder; cancer or benign tumor,True,0.03846154107613842
+HIBCH,neoplasm,0.022675797476458096,cancer or benign tumor,True,0.0
+HIBCH,Crohn disease,0.022291975080762007,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False,0.03666860630904131
+HIBCH,clear cell renal carcinoma,0.017755470860420168,urinary system disorder; cancer or benign tumor; phenotype,True,0.0
+HIBCH,dystonic disorder,0.015434065375916132,nervous system disorder; phenotype,False,0.0
+HIBCH,colorectal cancer,0.014971359359321675,gastrointestinal disease; cancer or benign tumor,True,0.0
+HIBCH,fatty liver disease,0.014783194187388075,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False,0.0
+HIBCH,kidney cancer,0.01404403447801867,urinary system disorder; phenotype; cancer or benign tumor,True,0.0
+HIBCH,metabolic dysfunction-associated steatohepatitis,0.012935294913964564,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False,0.0
+HIBCH,cerebellar ataxia,0.012280933249031149,nervous system disorder; phenotype,False,0.0
+HIBCH,cancer,0.011856327060426722,cancer or benign tumor,True,0.0
+HIBCH,developmental dysplasia of the hip,0.011826555349910457,"genetic, familial or congenital disease; phenotype; musculoskeletal or connective tissue disease",False,0.0
+HIBCH,Insulin resistance,0.011621233208418957,phenotype,False,0.0
+HIBCH,movement disorder,0.011621233208418956,nervous system disorder; phenotype,False,0.0
+HIBCH,Parkinson disease,0.011087395640541052,"nervous system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+HIBCH,early-onset autosomal dominant Alzheimer disease,0.010348235931171651,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False,0.0
+HIBCH,interstitial lung disease,0.008869916512432843,respiratory or thoracic disease; phenotype,False,0.0
+HIBCH,Epstein-Barr virus infection,0.008869916512432843,infectious disease,False,0.0
+HIBCH,rheumatoid arthritis,0.008726191013388791,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False,0.0
+HIBCH,metabolic disease,0.008654328263866766,nutritional or metabolic disease,False,0.0
+HIBCH,Other metabolic disease,0.008654328263866766,"genetic, familial or congenital disease",False,0.0
+HIBCH,Abnormal sperm morphology,0.008617716067121507,phenotype,False,0.0
+HIBCH,Global developmental delay,0.007925434661571938,phenotype,False,0.0
+PBRM1,clear cell renal carcinoma,0.6346274961842646,urinary system disorder; cancer or benign tumor; phenotype,True,0.7835552502549783
+PBRM1,renal cell carcinoma,0.49920814419279147,urinary system disorder; cancer or benign tumor; phenotype,True,0.607930797611621
+PBRM1,cholangiocarcinoma,0.4948702274847801,hepatobiliary disorder; endocrine system disorder; gastrointestinal disease; cancer or benign tumor,True,0.8018745198636154
+PBRM1,melanoma,0.4477768115150314,cancer or benign tumor,True,0.585933844347454
+PBRM1,cutaneous melanoma,0.4392661895069172,integumentary system disorder; cancer or benign tumor,True,0.57753425773104
+PBRM1,pleural mesothelioma,0.42666848902338644,respiratory or thoracic disease; cancer or benign tumor,True,0.559038089754895
+PBRM1,papillary renal cell carcinoma,0.4089319737990366,urinary system disorder; cancer or benign tumor; phenotype,True,0.5375111980974931
+PBRM1,kidney neoplasm,0.39229520691843156,urinary system disorder; phenotype; cancer or benign tumor,True,0.607930797611621
+PBRM1,neurodegenerative disease,0.38685252908439144,nervous system disorder,False,0.6363430354313677
+PBRM1,hemangioblastoma,0.37031901439407117,nervous system disorder; cardiovascular disorder; cancer or benign tumor,True,0.607930797611621
+PBRM1,carcinoma of liver and intrahepatic biliary tract,0.3695798546847018,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.607930797611621
+PBRM1,bile duct adenocarcinoma,0.3695798546847018,cancer or benign tumor; hepatobiliary disorder; gastrointestinal disease; endocrine system disorder,True,0.607930797611621
+PBRM1,hepatobiliary neoplasm,0.3695798546847018,hepatobiliary disorder; gastrointestinal disease; cancer or benign tumor,True,0.607930797611621
+PBRM1,skin basal cell carcinoma,0.3695798546847018,integumentary system disorder; cancer or benign tumor,True,0.607930797611621
+PBRM1,bile duct carcinoma,0.3695798546847018,hepatobiliary disorder; gastrointestinal disease; endocrine system disorder; cancer or benign tumor,True,0.607930797611621
+PBRM1,skin squamous cell carcinoma,0.3695798546847018,integumentary system disorder; cancer or benign tumor,True,0.607930797611621
+PBRM1,gastric adenocarcinoma,0.32059464792995485,gastrointestinal disease; cancer or benign tumor,True,0.4193645388023108
+PBRM1,lung adenocarcinoma,0.31548340614220677,cancer or benign tumor; respiratory or thoracic disease; phenotype,True,0.40801026069630575
+PBRM1,non-small cell lung carcinoma,0.31543357087641277,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.40326938060930556
+PBRM1,colorectal adenocarcinoma,0.31492856944271214,gastrointestinal disease; cancer or benign tumor,True,0.41442686658412126
+PBRM1,esophageal cancer,0.3148067727937657,gastrointestinal disease; cancer or benign tumor,True,0.5169213407946146
+PBRM1,pancreatic ductal adenocarcinoma,0.2976259304617807,gastrointestinal disease; cancer or benign tumor; endocrine system disorder; phenotype,True,0.4559480982087158
+PBRM1,urinary bladder carcinoma,0.2966504577121929,urinary system disorder; cancer or benign tumor,True,0.4559480982087158
+PBRM1,bladder transitional cell carcinoma,0.29374986032735606,urinary system disorder; cancer or benign tumor,True,0.4559480982087158
+PBRM1,breast carcinoma,0.2921183121009397,reproductive system or breast disease; cancer or benign tumor,True,0.4559480982087158
+PBRM1,chordoma,0.2915554162061741,phenotype; cancer or benign tumor; musculoskeletal or connective tissue disease,True,0.4559480982087158
+PBRM1,ulcerative colitis,0.28749347694341587,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False,0.4559480982087158
+PBRM1,small cell lung carcinoma,0.2847415896315614,endocrine system disorder; respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.4559480982087158
+PBRM1,acute myeloid leukemia,0.2836544890308528,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.4559480982087158
+PBRM1,lung carcinoma,0.28253980773180176,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.4559480982087158
+PBRM1,cervical squamous cell carcinoma,0.28245140394278334,cancer or benign tumor; reproductive system or breast disease,True,0.4559480982087158
+PBRM1,hepatocellular carcinoma,0.28227959496519905,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.4559480982087158
+PBRM1,chromophobe renal cell carcinoma,0.2808546688471748,urinary system disorder; cancer or benign tumor; phenotype,True,0.4559480982087158
+PBRM1,prostate carcinoma,0.28053811198250705,reproductive system or breast disease; cancer or benign tumor,True,0.4559480982087158
+PBRM1,exocrine pancreatic carcinoma,0.28014152985100393,gastrointestinal disease; endocrine system disorder; cancer or benign tumor; phenotype,True,0.4559480982087158
+PBRM1,prostate adenocarcinoma,0.27977261729327907,reproductive system or breast disease; cancer or benign tumor,True,0.4559480982087158
+PBRM1,glioma,0.27927917685673964,nervous system disorder; cancer or benign tumor,True,0.4559480982087158
+PBRM1,Unclassified Renal Cell Carcinoma,0.27903279028694983,urinary system disorder; cancer or benign tumor; phenotype,True,0.4559480982087158
+PBRM1,gastric carcinoma,0.27903279028694983,gastrointestinal disease; cancer or benign tumor,True,0.4559480982087158
+PBRM1,colon adenocarcinoma,0.2785400684779056,gastrointestinal disease; cancer or benign tumor,True,0.4559480982087158
+PBRM1,urothelial carcinoma,0.27849417897928225,urinary system disorder; cancer or benign tumor,True,0.4559480982087158
+PBRM1,esophageal squamous cell carcinoma,0.2784732874513855,gastrointestinal disease; cancer or benign tumor,True,0.4559480982087158
+PBRM1,head and neck squamous cell carcinoma,0.2784441317072937,cancer or benign tumor,True,0.4559480982087158
+PBRM1,squamous cell lung carcinoma,0.2783808924877143,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.4559480982087158
+PBRM1,rectum adenocarcinoma,0.278339828059416,gastrointestinal disease; cancer or benign tumor,True,0.4559480982087158
+PBRM1,thyroid gland papillary carcinoma,0.27824743309574484,endocrine system disorder; cancer or benign tumor,True,0.4559480982087158
+PBRM1,carcinoma of esophagus,0.27824743309574484,gastrointestinal disease; cancer or benign tumor,True,0.4559480982087158
+PBRM1,B-cell chronic lymphocytic leukemia,0.27820123561390925,hematologic disorder; immune system disorder; cancer or benign tumor,True,0.4559480982087158
+PBRM1,thyroid gland carcinoma,0.27820123561390925,endocrine system disorder; cancer or benign tumor,True,0.4559480982087158
+PBRM1,lymphoid neoplasm,0.27810884065023805,hematologic disorder; cancer or benign tumor,True,0.4559480982087158
+PDXP,experimental autoimmune encephalomyelitis,0.05541644598855612,non-human animal disease,False,0.0
+PDXP,neoplasm,0.051426404635603495,cancer or benign tumor,True,0.0
+PDXP,spinal cord injury,0.05063244009180415,"nervous system disorder; injury, poisoning or other complication; musculoskeletal or connective tissue disease",False,0.0
+PDXP,cancer,0.04876819354221506,cancer or benign tumor,True,0.0
+PDXP,glioblastoma,0.04773739789677398,nervous system disorder; cancer or benign tumor,True,0.0
+PDXP,myofibrillar myopathy 2,0.04154631936438076,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; nervous system disorder; phenotype",False,0.0
+PDXP,congenital myasthenic syndromes with glycosylation defect,0.04076281007244919,"nervous system disorder; genetic, familial or congenital disease",False,0.0
+PDXP,congenital myasthenic syndrome,0.04038583862067079,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; musculoskeletal or connective tissue disease",False,0.0
+PDXP,pure mitochondrial myopathy,0.035915770278259325,"genetic, familial or congenital disease",False,0.0
+PDXP,zebra body myopathy,0.03587881229279085,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,"congenital myopathy 7A, myosin storage, autosomal dominant",0.03472572314617458,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; cardiovascular disorder; phenotype",False,0.0
+PDXP,myofibrillar myopathy 3,0.03393482225714932,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,autosomal recessive limb-girdle muscular dystrophy type 2H,0.032988697829156484,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,Bethlem myopathy,0.032899998664032155,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,Seizure,0.032892607066938466,phenotype,False,0.0
+PDXP,GNE myopathy,0.032626509571565473,"hematologic disorder; genetic, familial or congenital disease; nutritional or metabolic disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,childhood-onset nemaline myopathy,0.03258215998900331,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,nemaline myopathy 6,0.03258215998900331,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,autosomal dominant centronuclear myopathy,0.03210909777500689,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,Miyoshi muscular dystrophy 3,0.03202039860988257,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; nervous system disorder; phenotype",False,0.0
+PDXP,mitochondrial myopathy with diabetes,0.03148820361913659,"genetic, familial or congenital disease; nutritional or metabolic disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,tibial muscular dystrophy,0.03131819688598163,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,glycogen storage disease IXd,0.03131819688598163,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.0
+PDXP,maternally-inherited progressive external ophthalmoplegia,0.03131080528888794,"disorder of visual system; genetic, familial or congenital disease; nutritional or metabolic disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,autosomal dominant limb-girdle muscular dystrophy type 1D (DNAJB6),0.03119253973538884,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; nervous system disorder; phenotype",False,0.0
+PDXP,postsynaptic congenital myasthenic syndrome,0.031007749808046485,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; musculoskeletal or connective tissue disease",False,0.0
+PDXP,hypokalemic periodic paralysis,0.030867309463266292,"endocrine system disorder; nervous system disorder; nutritional or metabolic disease; genetic, familial or congenital disease; phenotype; musculoskeletal or connective tissue disease",False,0.0
+PDXP,"congenital myopathy 10b, mild variant",0.030786001895235657,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,"mitochondrial DNA depletion syndrome, myopathic form",0.03066773634173656,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.0
+PDXP,nemaline myopathy 7,0.030645561550455475,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,typical nemaline myopathy,0.030645561550455475,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,"myopathy, distal, 5",0.030623386759174392,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,oculopharyngeal muscular dystrophy 1,0.030505121205675285,"disorder of visual system; nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,"myopathy, tubular aggregate, 2",0.03049772960858159,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,tubular aggregate myopathy,0.03049772960858159,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,"congenital myopathy 2a, typical, autosomal dominant",0.030453380026019432,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,mitochondrial DNA deletion syndrome with progressive myopathy,0.030453380026019432,"nervous system disorder; genetic, familial or congenital disease; nutritional or metabolic disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,autosomal recessive limb-girdle muscular dystrophy type 2T,0.030438596831832043,"genetic, familial or congenital disease; nervous system disorder; musculoskeletal or connective tissue disease; phenotype; nutritional or metabolic disease",False,0.0
+PDXP,myofibrillar myopathy 9 with early respiratory failure,0.030416422040550957,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease",False,0.0
+PDXP,"myopathy, myofibrillar, 9, with early respiratory failure",0.030416422040550957,"genetic, familial or congenital disease; nervous system disorder; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,autosomal recessive limb-girdle muscular dystrophy type 2G,0.030364680860895103,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,brain neoplasm,0.02956638837477615,nervous system disorder; cancer or benign tumor,True,0.0
+PDXP,cervical squamous intraepithelial neoplasia,0.028840468284012773,cancer or benign tumor; reproductive system or breast disease,True,0.0
+PDXP,major depressive disorder,0.027328377032518787,psychiatric disorder; nervous system disorder,False,0.0
+PDXP,depressive disorder,0.027328377032518787,psychiatric disorder; nervous system disorder,False,0.0
+PDXP,glioma,0.02334779667542306,nervous system disorder; cancer or benign tumor,True,0.0
+PDXP,Miyoshi myopathy,0.022698362741885435,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+PDXP,anxiety,0.02162042149905505,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False,0.0
+PDXP,acute myeloid leukemia,0.0194645390133943,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True,0.0
+PDXP,lung carcinoma,0.019002564195038416,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+TNKS2,cancer,0.3755148192718529,cancer or benign tumor,True,0.607930797611621
+TNKS2,type 2 diabetes mellitus,0.15234662785122413,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.24809303099394578
+TNKS2,ovarian cancer,0.10869240865206335,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True,0.17119162391077247
+TNKS2,breast cancer,0.106127911215072,reproductive system or breast disease; cancer or benign tumor,True,0.16211487936309896
+TNKS2,non-small cell lung carcinoma,0.06105007490679992,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+TNKS2,lung cancer,0.0598174234303557,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.09118961964174316
+TNKS2,colorectal cancer,0.059386323492542456,gastrointestinal disease; cancer or benign tumor,True,0.09118961964174316
+TNKS2,pancreatic neoplasm,0.05672537464056444,endocrine system disorder; gastrointestinal disease; cancer or benign tumor; phenotype,True,0.09118961964174316
+TNKS2,small cell lung carcinoma,0.05636092783941702,endocrine system disorder; respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.09118961964174316
+TNKS2,malignant pancreatic neoplasm,0.05543697820270527,endocrine system disorder; gastrointestinal disease; cancer or benign tumor; phenotype,True,0.09118961964174316
+TNKS2,lung disorder,0.05430542790064279,respiratory or thoracic disease,False,0.08932830531697462
+TNKS2,neoplasm,0.05344853058364755,cancer or benign tumor,True,0.0
+TNKS2,intracranial subdural hematoma,0.042542420588753446,nervous system disorder; cardiovascular disorder; phenotype,False,0.06997905149054784
+TNKS2,hepatocellular carcinoma,0.04027147418786002,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True,0.0
+TNKS2,aortic stenosis,0.03715000379191841,cardiovascular disorder; phenotype,False,0.061108935322687546
+TNKS2,intelligence,0.029682525647133126,biological_process,False,0.048825500803293606
+TNKS2,injury,0.025746238062308663,"injury, poisoning or other complication",False,0.04235060662078309
+TNKS2,viral infectious disease,0.025685799900586778,infectious disease,False,0.0
+TNKS2,tuberculosis,0.02289341877630236,infectious disease,False,0.0
+TNKS2,migraine disorder,0.022075343704632003,nervous system disorder; cardiovascular disorder,False,0.03631226414479979
+TNKS2,diabetic ketoacidosis,0.020607254986766434,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.03389736968044093
+TNKS2,psoriatic arthritis,0.020208701167057433,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False,0.03324177891044737
+TNKS2,diabetes mellitus,0.020163974694116068,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.033168207258678646
+TNKS2,smoking behavior,0.020012929570264213,biological_process,False,0.032919749499267105
+TNKS2,ovarian carcinoma,0.018848572588919792,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True,0.0
+TNKS2,oral cavity squamous cell carcinoma,0.01847899273423509,gastrointestinal disease; cancer or benign tumor,True,0.0
+TNKS2,lung carcinoma,0.017726474514925386,respiratory or thoracic disease; cancer or benign tumor; phenotype,True,0.0
+TNKS2,chronic myeloid leukemia,0.014783194187388075,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; immune system disorder; hematologic disorder; cancer or benign tumor",True,0.0
+TNKS2,cervical carcinoma,0.014587714937944805,cancer or benign tumor; reproductive system or breast disease,True,0.0
+TNKS2,cervical cancer,0.014370086038707174,reproductive system or breast disease; cancer or benign tumor,True,0.0
+TNKS2,laryngeal squamous cell carcinoma,0.01404403447801867,respiratory or thoracic disease; cancer or benign tumor,True,0.0
+TNKS2,pituitary gland adenoma,0.013304874768649264,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor; nervous system disorder; musculoskeletal or connective tissue disease,True,0.0
+TNKS2,myocardial infarction,0.012565715059279862,cardiovascular disorder,False,0.0
+TNKS2,colonic neoplasm,0.012360392917788357,gastrointestinal disease; cancer or benign tumor,True,0.0
+TNKS2,gastric cancer,0.012267997954117182,gastrointestinal disease; cancer or benign tumor,True,0.0
+TNKS2,colorectal carcinoma,0.012196135204595159,gastrointestinal disease; cancer or benign tumor,True,0.0
+TNKS2,triple-negative breast carcinoma,0.012019147518629486,reproductive system or breast disease; cancer or benign tumor,True,0.0
+TNKS2,osteosarcoma,0.011826555349910457,cancer or benign tumor,True,0.0
+TNKS2,acute promyelocytic leukemia,0.011087395640541052,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; hematologic disorder; immune system disorder; cancer or benign tumor",True,0.0
+TNKS2,lymphoma,0.011066863426391904,hematologic disorder; cancer or benign tumor,True,0.0
+TNKS2,age-related macular degeneration,0.010348235931171651,"nervous system disorder; genetic, familial or congenital disease; disorder of visual system; phenotype",False,0.0
+TNKS2,breast carcinoma,0.009678475105626375,reproductive system or breast disease; cancer or benign tumor,True,0.0
+TNKS2,disseminated peritoneal leiomyomatosis,0.008869916512432843,cancer or benign tumor; musculoskeletal or connective tissue disease,True,0.0
+TNKS2,major depressive disorder,0.007987031304019388,psychiatric disorder; nervous system disorder,False,0.0
+TNKS2,chronic obstructive pulmonary disease,0.00796937359985112,respiratory or thoracic disease,False,0.0
+TNKS2,breast neoplasm,0.00794596687572109,reproductive system or breast disease; cancer or benign tumor,True,0.0
+TNKS2,squamous cell carcinoma,0.007925434661571938,cancer or benign tumor,True,0.0
+TNKS2,malignant colon neoplasm,0.007761176948378739,gastrointestinal disease; cancer or benign tumor,True,0.0
+TNKS2,endometrial cancer,0.007576387021036387,reproductive system or breast disease; cancer or benign tumor,True,0.0
+TNKS2,adrenal cortex carcinoma,0.0073915970936940375,cardiovascular disorder; endocrine system disorder; cancer or benign tumor; urinary system disorder; phenotype,True,0.0
+HIF1AN,"mitochondrial complex I deficiency, nuclear type 32",0.4363095506694396,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.7176960805137194
+HIF1AN,mitochondrial complex I deficiency,0.4363095506694396,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.7176960805137194
+HIF1AN,neurodegenerative disease,0.3883705328861213,nervous system disorder,False,0.6388400364184762
+HIF1AN,femoral neck fracture,0.2702094446864674,"injury, poisoning or other complication",False,0.4444740186679796
+HIF1AN,hereditary disease,0.18516427784699535,"genetic, familial or congenital disease",False,0.3045811769603557
+HIF1AN,cancer,0.17819815654234353,cancer or benign tumor,True,0.27806750702648314
+HIF1AN,Abnormality of the skeletal system,0.09124049438934342,phenotype,False,0.15008368509672504
+HIF1AN,alcohol drinking,0.08658888207132265,biological_process,False,0.14243213604493235
+HIF1AN,urolithiasis,0.08658888207132265,urinary system disorder,False,0.14243213604493235
+HIF1AN,breast cancer,0.08391185905266844,reproductive system or breast disease; cancer or benign tumor,True,0.0
+HIF1AN,esophageal squamous cell carcinoma,0.07428555079162505,gastrointestinal disease; cancer or benign tumor,True,0.0
+HIF1AN,male reproductive system disorder,0.07226067674828497,reproductive system or breast disease,False,0.11886332627360817
+HIF1AN,neoplasm,0.07119379033287436,cancer or benign tumor,True,0.0
+HIF1AN,type 2 diabetes mellitus,0.06339672039499442,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.08812230184296803
+HIF1AN,asthma,0.05849304615660253,phenotype; respiratory or thoracic disease,False,0.09621661936918524
+HIF1AN,pneumonia,0.05849304615660253,infectious disease; respiratory or thoracic disease; phenotype,False,0.09621661936918524
+HIF1AN,ocular melanoma,0.05617613791207468,disorder of visual system; cancer or benign tumor; nervous system disorder,True,0.0
+HIF1AN,adolescent idiopathic scoliosis,0.050292183136370856,musculoskeletal or connective tissue disease,False,0.08272682241787035
+HIF1AN,hereditary pulmonary alveolar proteinosis,0.05026655603566628,"genetic, familial or congenital disease; phenotype; respiratory or thoracic disease",False,0.0
+HIF1AN,Berardinelli-Seip congenital lipodystrophy,0.04787362913765359,"nutritional or metabolic disease; integumentary system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+HIF1AN,diabetes mellitus,0.047519040702383546,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False,0.07208590571115164
+HIF1AN,ichthyosis-hepatosplenomegaly-cerebellar degeneration syndrome,0.04644879613677332,"nervous system disorder; genetic, familial or congenital disease",False,0.0
+HIF1AN,obesity due to melanocortin 4 receptor deficiency,0.04591660114602735,"endocrine system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+HIF1AN,congenital generalized lipodystrophy type 4,0.045373318759640846,"cardiovascular disorder; genetic, familial or congenital disease; endocrine system disorder; nutritional or metabolic disease; integumentary system disorder; musculoskeletal or connective tissue disease; phenotype; gastrointestinal disease",False,0.0
+HIF1AN,Gaucher disease,0.04511461286136156,"disorder of visual system; genetic, familial or congenital disease; nutritional or metabolic disease",False,0.0
+HIF1AN,neonatal ichthyosis-sclerosing cholangitis syndrome,0.045094285969353894,"integumentary system disorder; genetic, familial or congenital disease; endocrine system disorder; hepatobiliary disorder; phenotype; gastrointestinal disease",False,0.0
+HIF1AN,hyperinsulinism due to HNF1A deficiency,0.0449852599122219,"genetic, familial or congenital disease; endocrine system disorder; gastrointestinal disease; nutritional or metabolic disease; phenotype",False,0.0
+HIF1AN,PPARG-related familial partial lipodystrophy,0.04479492628705928,"genetic, familial or congenital disease; nutritional or metabolic disease; integumentary system disorder; phenotype",False,0.0
+HIF1AN,autosomal recessive osteopetrosis,0.04476351199941108,"disorder of visual system; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False,0.0
+HIF1AN,glycogen storage disease VI,0.044386540547632684,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.0
+HIF1AN,Gaucher disease type III,0.044338495166523675,"disorder of visual system; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; nutritional or metabolic disease",False,0.0
+HIF1AN,Emery-Dreifuss muscular dystrophy,0.044279362389774125,"cardiovascular disorder; genetic, familial or congenital disease; nervous system disorder; musculoskeletal or connective tissue disease; phenotype",False,0.0
+HIF1AN,hereditary persistence of fetal hemoglobin-beta-thalassemia syndrome,0.04416479263482186,"hematologic disorder; genetic, familial or congenital disease; phenotype",False,0.0
+HIF1AN,LIPE-related familial partial lipodystrophy,0.04273267069791865,"genetic, familial or congenital disease; endocrine system disorder; nutritional or metabolic disease; integumentary system disorder; phenotype",False,0.0
+HIF1AN,Griscelli syndrome,0.04271973540300468,"integumentary system disorder; genetic, familial or congenital disease; disorder of visual system; nutritional or metabolic disease; phenotype",False,0.0
+HIF1AN,cutaneous porphyria,0.04260701354732586,"genetic, familial or congenital disease; hematologic disorder; integumentary system disorder; nutritional or metabolic disease; phenotype",False,0.0
+HIF1AN,autosomal dominant hyperinsulinism due to SUR1 deficiency,0.04253864127420917,"genetic, familial or congenital disease; endocrine system disorder; gastrointestinal disease; nutritional or metabolic disease; phenotype",False,0.0
+HIF1AN,Niemann-Pick disease type B,0.04246842110181909,"genetic, familial or congenital disease; nervous system disorder; phenotype; hematologic disorder; respiratory or thoracic disease; immune system disorder; nutritional or metabolic disease",False,0.0
+HIF1AN,obesity disorder,0.04236821761553904,endocrine system disorder; phenotype,False,0.06505702849559362
+HIF1AN,hepatorenocardiac degenerative fibrosis,0.04234645974977313,"genetic, familial or congenital disease",False,0.0
+HIF1AN,Adams-Oliver syndrome,0.04226145638319566,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease",False,0.0
+HIF1AN,hemolytic anemia due to glucophosphate isomerase deficiency,0.04179948156483978,"hematologic disorder; genetic, familial or congenital disease; nutritional or metabolic disease; phenotype",False,0.0
+HIF1AN,hyperinsulinism due to UCP2 deficiency,0.041511209278185704,"genetic, familial or congenital disease; endocrine system disorder; gastrointestinal disease; nutritional or metabolic disease; phenotype",False,0.0
+HIF1AN,"lipodystrophy, congenital generalized, type 5",0.041474251292717236,"nutritional or metabolic disease; integumentary system disorder; genetic, familial or congenital disease; phenotype",False,0.0
+HIF1AN,congenital analbuminemia,0.041433597508701916,"genetic, familial or congenital disease; hematologic disorder",False,0.0
+HIF1AN,familial tumoral calcinosis,0.041363377336311825,integumentary system disorder; endocrine system disorder; biological_process; cancer or benign tumor; nutritional or metabolic disease,True,0.0
+HIF1AN,CIDEC-related familial partial lipodystrophy,0.041352289940671284,"genetic, familial or congenital disease; nutritional or metabolic disease; integumentary system disorder; phenotype",False,0.0
+HIF1AN,congenital bile acid synthesis defect 1,0.041344898343577595,"genetic, familial or congenital disease; nutritional or metabolic disease",False,0.0
+HIF1AN,"surfactant metabolism dysfunction, pulmonary, 1",0.04121554539443795,"pregnancy or perinatal disease; genetic, familial or congenital disease; phenotype; respiratory or thoracic disease",False,0.0
+HIF1AN,autosomal recessive polycystic kidney disease,0.040936512604150994,"genetic, familial or congenital disease; urinary system disorder; phenotype",False,0.0

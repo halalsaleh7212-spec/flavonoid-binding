@@ -1,0 +1,551 @@
+target,ensembl,disease_id,disease,score,areas,cancer_related
+DAPK1,ENSG00000196730,MONDO_0005559,neurodegenerative disease,0.4130101508466129,nervous system disorder,False
+DAPK1,ENSG00000196730,MONDO_0009693,plasma cell myeloma,0.3282235869435144,immune system disorder; phenotype; hematologic disorder; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0021113,respiratory failure,0.29905965260925355,respiratory or thoracic disease,False
+DAPK1,ENSG00000196730,MONDO_0005154,liver disorder,0.2711735517182974,hepatobiliary disorder; endocrine system disorder; gastrointestinal disease,False
+DAPK1,ENSG00000196730,MONDO_0005468,hypotensive disorder,0.27093758054147143,cardiovascular disorder; phenotype,False
+DAPK1,ENSG00000196730,HP_0000924,Abnormality of the skeletal system,0.26877567670419383,phenotype,False
+DAPK1,ENSG00000196730,MONDO_0001618,balanoposthitis,0.2655565036939802,reproductive system or breast disease,False
+DAPK1,ENSG00000196730,MONDO_0002305,thrombophilia,0.2405863166104614,hematologic disorder,False
+DAPK1,ENSG00000196730,MONDO_0021253,gallbladder neoplasm,0.2399769373475287,hepatobiliary disorder; gastrointestinal disease; cancer or benign tumor,True
+DAPK1,ENSG00000196730,EFO_0000768,idiopathic pulmonary fibrosis,0.17546898875736153,respiratory or thoracic disease; phenotype,False
+DAPK1,ENSG00000196730,EFO_0009578,placental retention,0.16066169828249371,pregnancy or perinatal disease; reproductive system or breast disease,False
+DAPK1,ENSG00000196730,MONDO_0021678,gram-negative bacterial infections,0.15937912268238774,infectious disease,False
+DAPK1,ENSG00000196730,HP_0031273,Shock,0.1335234158685071,phenotype,False
+DAPK1,ENSG00000196730,MONDO_0005070,neoplasm,0.1173262051851191,cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0004975,Alzheimer disease,0.11614368931591144,psychiatric disorder; nervous system disorder; phenotype,False
+DAPK1,ENSG00000196730,MONDO_0002380,myoepithelial tumor,0.11087395640541053,cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0005233,non-small cell lung carcinoma,0.10957006038138917,respiratory or thoracic disease; cancer or benign tumor; phenotype,True
+DAPK1,ENSG00000196730,MONDO_0007254,breast cancer,0.10770940878040275,reproductive system or breast disease; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0001056,gastric cancer,0.10752997276672692,gastrointestinal disease; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0004992,cancer,0.10727306168819972,cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0004989,breast carcinoma,0.10617113888110061,reproductive system or breast disease; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0004948,B-cell chronic lymphocytic leukemia,0.10329962746925883,hematologic disorder; immune system disorder; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0024331,colorectal carcinoma,0.1011072734124232,gastrointestinal disease; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0005027,epilepsy,0.09929541467483084,nervous system disorder,False
+DAPK1,ENSG00000196730,MONDO_0015459,nasopharyngeal carcinoma,0.09849398458054395,infectious disease; gastrointestinal disease; respiratory or thoracic disease; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0007256,hepatocellular carcinoma,0.09641945842873378,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0005138,lung carcinoma,0.0961516632973421,respiratory or thoracic disease; cancer or benign tumor; phenotype,True
+DAPK1,ENSG00000196730,MONDO_0010150,head and neck squamous cell carcinoma,0.0958983463525776,cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0002691,liver cancer,0.09565425156912753,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0005140,ovarian carcinoma,0.09436020949996896,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True
+DAPK1,ENSG00000196730,MONDO_0005131,cervical carcinoma,0.09389305480502606,cancer or benign tumor; reproductive system or breast disease,True
+DAPK1,ENSG00000196730,MONDO_0002974,cervical cancer,0.09338185111988936,reproductive system or breast disease; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0007763,nonpapillary renal cell carcinoma,0.09320556291504056,urinary system disorder; cancer or benign tumor; phenotype,True
+DAPK1,ENSG00000196730,MONDO_0005098,stroke disorder,0.09094913769797187,nervous system disorder; cardiovascular disorder; phenotype,False
+DAPK1,ENSG00000196730,MONDO_0019005,nephronophthisis,0.08991407142928809,"genetic, familial or congenital disease; urinary system disorder; phenotype",False
+DAPK1,ENSG00000196730,MONDO_0019006,familial idiopathic steroid-resistant nephrotic syndrome,0.08968436211243545,"urinary system disorder; genetic, familial or congenital disease",False
+DAPK1,ENSG00000196730,MONDO_0001187,urinary bladder cancer,0.08847760282693828,urinary system disorder; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0008903,lung cancer,0.08843252714912102,respiratory or thoracic disease; cancer or benign tumor; phenotype,True
+DAPK1,ENSG00000196730,MONDO_0002714,central nervous system cancer,0.08774919169172692,nervous system disorder; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0021042,glioma,0.08774919169172692,nervous system disorder; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0004986,urinary bladder carcinoma,0.08699489237852207,urinary system disorder; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0008170,ovarian cancer,0.08555336556726258,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0100313,focal segmental glomerulosclerosis,0.08488965055453851,urinary system disorder; phenotype,False
+DAPK1,ENSG00000196730,MONDO_0015075,thyroid gland carcinoma,0.08251359817666014,endocrine system disorder; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0002108,thyroid cancer,0.0819592283946331,endocrine system disorder; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0002492,acute kidney injury,0.07867174841471465,urinary system disorder; phenotype,False
+DAPK1,ENSG00000196730,MONDO_0005062,lymphoma,0.07814198242930173,hematologic disorder; cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0002009,major depressive disorder,0.07780907149101735,psychiatric disorder; nervous system disorder,False
+DAPK1,ENSG00000196730,MONDO_0005105,melanoma,0.0762059973325151,cancer or benign tumor,True
+DAPK1,ENSG00000196730,MONDO_0016695,oligodendroglioma,0.07463459843216061,nervous system disorder; cancer or benign tumor,True
+AKR1C3,ENSG00000196139,MONDO_0008315,prostate cancer,0.12856689019503093,reproductive system or breast disease; cancer or benign tumor,True
+AKR1C3,ENSG00000196139,Orphanet_1331,Familial prostate cancer,0.12856689019503093,"urinary system disorder; genetic, familial or congenital disease; cancer or benign tumor; reproductive system or breast disease",True
+AKR1C3,ENSG00000196139,MONDO_0007256,hepatocellular carcinoma,0.11392037546645599,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+AKR1C3,ENSG00000196139,MONDO_0018899,posterior cortical atrophy,0.10387525553801101,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False
+AKR1C3,ENSG00000196139,MONDO_0005070,neoplasm,0.10075708945849637,cancer or benign tumor,True
+AKR1C3,ENSG00000196139,MONDO_0005028,esophageal adenocarcinoma,0.09314386361152233,gastrointestinal disease; cancer or benign tumor,True
+AKR1C3,ENSG00000196139,MONDO_0005084,mental disorder,0.09057796137807238,psychiatric disorder; nervous system disorder,False
+AKR1C3,ENSG00000196139,MONDO_0001056,gastric cancer,0.09025085182433583,gastrointestinal disease; cancer or benign tumor,True
+AKR1C3,ENSG00000196139,MONDO_0002691,liver cancer,0.07617458013497264,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+AKR1C3,ENSG00000196139,MONDO_0008433,small cell lung carcinoma,0.07590759570940792,endocrine system disorder; respiratory or thoracic disease; cancer or benign tumor; phenotype,True
+AKR1C3,ENSG00000196139,MONDO_0008487,polycystic ovary syndrome,0.07378195183884655,"endocrine system disorder; genetic, familial or congenital disease",False
+AKR1C3,ENSG00000196139,MONDO_0005159,prostate carcinoma,0.07082588763451736,reproductive system or breast disease; cancer or benign tumor,True
+AKR1C3,ENSG00000196139,MONDO_0007067,pyruvate kinase hyperactivity,0.06773474786733873,"genetic, familial or congenital disease; nutritional or metabolic disease",False
+AKR1C3,ENSG00000196139,EFO_0001063,deafness,0.06654297460701698,disorder of ear,False
+AKR1C3,ENSG00000196139,MONDO_0019588,"hearing loss, autosomal recessive",0.06633636297267982,"genetic, familial or congenital disease; disorder of ear",False
+AKR1C3,ENSG00000196139,MONDO_0957278,oocyte/zygote/embryo maturation arrest 20,0.06614001079437423,"genetic, familial or congenital disease; reproductive system or breast disease",False
+AKR1C3,ENSG00000196139,MONDO_0957220,oocyte/zygote/embryo maturation arrest 17,0.06614001079437423,"genetic, familial or congenital disease; reproductive system or breast disease",False
+AKR1C3,ENSG00000196139,MONDO_0007572,primary familial polycythemia due to EPO receptor mutation,0.06610218018980442,"genetic, familial or congenital disease; hematologic disorder; immune system disorder; musculoskeletal or connective tissue disease",False
+AKR1C3,ENSG00000196139,MONDO_0009685,Miyoshi myopathy,0.06560042420653457,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False
+AKR1C3,ENSG00000196139,MONDO_0019587,autosomal dominant nonsyndromic hearing loss,0.06490664774280297,"genetic, familial or congenital disease; disorder of ear",False
+AKR1C3,ENSG00000196139,MONDO_0004967,acute lymphoblastic leukemia,0.06441148329148089,hematologic disorder; cancer or benign tumor,True
+AKR1C3,ENSG00000196139,EFO_1001352,Kartagener Syndrome,0.0626468009593035,"respiratory or thoracic disease; genetic, familial or congenital disease",False
+AKR1C3,ENSG00000196139,MONDO_0015517,common variable immunodeficiency,0.061262686905702766,"immune system disorder; hematologic disorder; genetic, familial or congenital disease; phenotype",False
+AKR1C3,ENSG00000196139,EFO_0700088,male infertility with azoospermia or oligozoospermia due to single gene mutation,0.06069876872270796,reproductive system or breast disease,False
+AKR1C3,ENSG00000196139,MONDO_0030985,premature ovarian failure 19,0.0597462793083289,"endocrine system disorder; genetic, familial or congenital disease; reproductive system or breast disease",False
+AKR1C3,ENSG00000196139,MONDO_0054801,"erythrocytosis, familial, 6",0.05894798682220994,"genetic, familial or congenital disease; hematologic disorder; immune system disorder; musculoskeletal or connective tissue disease",False
+AKR1C3,ENSG00000196139,MONDO_0020552,placental site trophoblastic tumor,0.058777980089054965,pregnancy or perinatal disease; reproductive system or breast disease; cancer or benign tumor,True
+AKR1C3,ENSG00000196139,MONDO_0020549,invasive hydatidiform mole,0.05866710613264957,"genetic, familial or congenital disease; pregnancy or perinatal disease; reproductive system or breast disease; cancer or benign tumor",True
+AKR1C3,ENSG00000196139,MONDO_0013227,congenital plasminogen activator inhibitor type 1 deficiency,0.05834926745762072,"hematologic disorder; genetic, familial or congenital disease",False
+AKR1C3,ENSG00000196139,MONDO_0016462,isolated agammaglobulinemia,0.05799028017221555,"immune system disorder; hematologic disorder; genetic, familial or congenital disease; phenotype",False
+AKR1C3,ENSG00000196139,MONDO_0012353,"erythrocytosis, familial, 3",0.057709894309016185,"genetic, familial or congenital disease; hematologic disorder; immune system disorder; musculoskeletal or connective tissue disease",False
+AKR1C3,ENSG00000196139,EFO_0700057,autosomal dominant secondary polycythemia,0.057709894309016185,"hematologic disorder; genetic, familial or congenital disease; immune system disorder; musculoskeletal or connective tissue disease",False
+AKR1C3,ENSG00000196139,MONDO_0018800,Kallmann syndrome,0.05669380636131013,"genetic, familial or congenital disease; phenotype; endocrine system disorder; reproductive system or breast disease",False
+AKR1C3,ENSG00000196139,MONDO_0009299,46 XX gonadal dysgenesis,0.056015370675286835,"endocrine system disorder; genetic, familial or congenital disease; reproductive system or breast disease",False
+AKR1C3,ENSG00000196139,MONDO_0011096,autosomal agammaglobulinemia,0.05459474677830712,"immune system disorder; hematologic disorder; genetic, familial or congenital disease; phenotype",False
+AKR1C3,ENSG00000196139,MONDO_0018555,hypogonadotropic hypogonadism,0.054577499718421844,"genetic, familial or congenital disease; phenotype; endocrine system disorder; reproductive system or breast disease",False
+AKR1C3,ENSG00000196139,MONDO_0009113,hemolytic anemia due to diphosphoglycerate mutase deficiency,0.05312710411092588,"genetic, familial or congenital disease; nutritional or metabolic disease; hematologic disorder; phenotype",False
+AKR1C3,ENSG00000196139,MONDO_0008243,Pick disease,0.052812961234443886,"genetic, familial or congenital disease; nervous system disorder; psychiatric disorder; phenotype",False
+AKR1C3,ENSG00000196139,MONDO_0033483,"erythrocytosis, familial, 5",0.051510192246680304,"genetic, familial or congenital disease; hematologic disorder; immune system disorder; musculoskeletal or connective tissue disease",False
+AKR1C3,ENSG00000196139,MONDO_0010857,semantic dementia,0.050979845155207766,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False
+AKR1C3,ENSG00000196139,MONDO_0013423,immunodeficiency due to MASP-2 deficiency,0.0504476501644618,"immune system disorder; genetic, familial or congenital disease; phenotype",False
+AKR1C3,ENSG00000196139,MONDO_0970995,premature ovarian failure 24,0.050395908984805934,"endocrine system disorder; genetic, familial or congenital disease; reproductive system or breast disease",False
+AKR1C3,ENSG00000196139,MONDO_0019852,inherited primary ovarian failure,0.049693707260904996,"endocrine system disorder; genetic, familial or congenital disease; reproductive system or breast disease",False
+AKR1C3,ENSG00000196139,MONDO_0976129,premature ovarian failure 26,0.04948674254228157,"endocrine system disorder; genetic, familial or congenital disease; reproductive system or breast disease",False
+AKR1C3,ENSG00000196139,MONDO_0004989,breast carcinoma,0.0493498957571041,reproductive system or breast disease; cancer or benign tumor,True
+AKR1C3,ENSG00000196139,MONDO_0004980,atopic eczema,0.04867485248698027,immune system disorder; integumentary system disorder; phenotype,False
+AKR1C3,ENSG00000196139,Orphanet_101992,Immunodeficiency due to a complement cascade protein anomaly,0.04846670214335179,immune system disorder,False
+AKR1C3,ENSG00000196139,MONDO_0004992,cancer,0.04767685488918977,cancer or benign tumor,True
+AKR1C3,ENSG00000196139,MONDO_0007972,Meniere disease,0.04749840292407788,"disorder of ear; genetic, familial or congenital disease",False
+AKR1C3,ENSG00000196139,MONDO_0011842,GRN-related frontotemporal lobar degeneration with Tdp43 inclusions,0.0474614449386094,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False
+IPMK,ENSG00000151151,MONDO_0005559,neurodegenerative disease,0.524152038046186,nervous system disorder,False
+IPMK,ENSG00000151151,MONDO_0018698,hereditary neuroendocrine tumor of small intestine,0.3695798546847018,"genetic, familial or congenital disease; gastrointestinal disease; endocrine system disorder; cancer or benign tumor",True
+IPMK,ENSG00000151151,MONDO_0005083,psoriasis,0.3536661401925005,"immune system disorder; integumentary system disorder; genetic, familial or congenital disease; phenotype",False
+IPMK,ENSG00000151151,MONDO_0005336,myopathy,0.3175073745365372,musculoskeletal or connective tissue disease; phenotype,False
+IPMK,ENSG00000151151,MONDO_0005265,inflammatory bowel disease,0.3079849915344047,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False
+IPMK,ENSG00000151151,HP_0001574,Abnormality of the integument,0.2982535132126941,phenotype,False
+IPMK,ENSG00000151151,EFO_0006818,stricture,0.2591517983322295,phenotype,False
+IPMK,ENSG00000151151,MONDO_0004975,Alzheimer disease,0.2521069071748634,psychiatric disorder; nervous system disorder; phenotype,False
+IPMK,ENSG00000151151,MONDO_0005101,ulcerative colitis,0.24650951928102494,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False
+IPMK,ENSG00000151151,MONDO_0001627,dementia,0.23515186428113205,psychiatric disorder; nervous system disorder; phenotype,False
+IPMK,ENSG00000151151,MONDO_0006816,arthropathy,0.20812807591041957,musculoskeletal or connective tissue disease; phenotype,False
+IPMK,ENSG00000151151,MONDO_0005011,Crohn disease,0.19417963021932155,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False
+IPMK,ENSG00000151151,MONDO_0024881,secondary malignant neoplasm,0.193038146508716,cancer or benign tumor,True
+IPMK,ENSG00000151151,MONDO_0005180,Parkinson disease,0.17793314949265948,"nervous system disorder; genetic, familial or congenital disease; phenotype",False
+IPMK,ENSG00000151151,MONDO_0004126,thyroiditis,0.1589370512133304,endocrine system disorder,False
+IPMK,ENSG00000151151,MONDO_0004868,biliary tract disorder,0.14966752755801913,hepatobiliary disorder; gastrointestinal disease,False
+IPMK,ENSG00000151151,HP_0010534,Transient global amnesia,0.11533855662422089,phenotype,False
+IPMK,ENSG00000151151,MONDO_0005571,polycythemia,0.11188484573636535,hematologic disorder; immune system disorder; musculoskeletal or connective tissue disease,False
+IPMK,ENSG00000151151,HP_0000855,Insulin resistance,0.08183964778956625,phenotype,False
+IPMK,ENSG00000151151,MONDO_0007027,metabolic dysfunction-associated steatohepatitis,0.06945021435950022,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False
+IPMK,ENSG00000151151,EFO_0000544,infection,0.052048492661241355,biological_process,False
+IPMK,ENSG00000151151,MONDO_0007254,breast cancer,0.050026739774404215,reproductive system or breast disease; cancer or benign tumor,True
+IPMK,ENSG00000151151,MONDO_0008383,rheumatoid arthritis,0.04756287407650621,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False
+IPMK,ENSG00000151151,MONDO_0005292,colitis,0.0413083510023921,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False
+IPMK,ENSG00000151151,EFO_0000180,HIV-1 infection,0.038426038780134404,infectious disease; reproductive system or breast disease,False
+IPMK,ENSG00000151151,MONDO_0004989,breast carcinoma,0.03194812521607756,reproductive system or breast disease; cancer or benign tumor,True
+IPMK,ENSG00000151151,MONDO_0005070,neoplasm,0.03036762772209272,cancer or benign tumor,True
+IPMK,ENSG00000151151,MONDO_0005578,arthritic joint disease,0.02845764881072204,musculoskeletal or connective tissue disease; phenotype,False
+IPMK,ENSG00000151151,MONDO_0005240,kidney disorder,0.025315995992238938,urinary system disorder,False
+IPMK,ENSG00000151151,MONDO_0005098,stroke disorder,0.024720004657117645,nervous system disorder; cardiovascular disorder; phenotype,False
+IPMK,ENSG00000151151,EFO_0004329,alcohol drinking,0.024720004657117645,biological_process,False
+IPMK,ENSG00000151151,MONDO_0005075,thyroid gland papillary carcinoma,0.02455652812238352,endocrine system disorder; cancer or benign tumor,True
+IPMK,ENSG00000151151,MONDO_0008475,spondylolisthesis,0.02442677269073219,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease",False
+IPMK,ENSG00000151151,MONDO_0002081,musculoskeletal system disorder,0.02442677269073219,musculoskeletal or connective tissue disease,False
+IPMK,ENSG00000151151,MONDO_0009807,osteosarcoma,0.021599889284905912,cancer or benign tumor,True
+IPMK,ENSG00000151151,MONDO_0004992,cancer,0.018621745124437337,cancer or benign tumor,True
+IPMK,ENSG00000151151,MONDO_0004790,fatty liver disease,0.017262459045897943,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False
+IPMK,ENSG00000151151,MONDO_0021100,breast neoplasm,0.014783194187388075,reproductive system or breast disease; cancer or benign tumor,True
+IPMK,ENSG00000151151,MONDO_0002492,acute kidney injury,0.01404403447801867,urinary system disorder; phenotype,False
+IPMK,ENSG00000151151,MONDO_0007739,Huntington disease,0.01323558192137327,"nervous system disorder; phenotype; genetic, familial or congenital disease",False
+IPMK,ENSG00000151151,MONDO_0005140,ovarian carcinoma,0.01272997277247306,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True
+IPMK,ENSG00000151151,MONDO_0008170,ovarian cancer,0.012565715059279862,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True
+IPMK,ENSG00000151151,MONDO_0005002,chronic obstructive pulmonary disease,0.011087395640541052,respiratory or thoracic disease,False
+IPMK,ENSG00000151151,MONDO_0005298,osteoporosis,0.010348235931171651,"musculoskeletal or connective tissue disease; genetic, familial or congenital disease; phenotype",False
+IPMK,ENSG00000151151,MONDO_0100533,"hemorrhage, intracerebral, susceptibility to",0.010050518826008974,"genetic, familial or congenital disease",False
+IPMK,ENSG00000151151,MONDO_0018177,glioblastoma,0.009897964474880788,nervous system disorder; cancer or benign tumor,True
+IPMK,ENSG00000151151,HP_0006722,Small intestine carcinoid,0.009719539533924673,phenotype,False
+IPMK,ENSG00000151151,MONDO_0019496,neuroendocrine neoplasm,0.008572199407270168,endocrine system disorder; cancer or benign tumor,True
+IPMK,ENSG00000151151,MONDO_0005015,diabetes mellitus,0.007772251773275923,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False
+IPMK,ENSG00000151151,EFO_0920000,systemic inflammation,0.0073915970936940375,phenotype,False
+MIF,ENSG00000240972,MONDO_0008383,rheumatoid arthritis,0.6802162258072226,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False
+MIF,ENSG00000240972,MONDO_0011429,juvenile idiopathic arthritis,0.4262400310673844,musculoskeletal or connective tissue disease; phenotype,False
+MIF,ENSG00000240972,MONDO_0019434,systemic-onset juvenile idiopathic arthritis,0.41848792819804786,musculoskeletal or connective tissue disease; phenotype,False
+MIF,ENSG00000240972,MONDO_0009061,cystic fibrosis,0.38533305438035226,"respiratory or thoracic disease; genetic, familial or congenital disease",False
+MIF,ENSG00000240972,MONDO_0020547,chronic graft versus host disease,0.2599532302888521,"immune system disorder; injury, poisoning or other complication",False
+MIF,ENSG00000240972,MONDO_0006632,"osteoarthritis, hand",0.1847899273423509,musculoskeletal or connective tissue disease; phenotype,False
+MIF,ENSG00000240972,MONDO_0005070,neoplasm,0.1205416380321475,cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0007254,breast cancer,0.11529640602583904,reproductive system or breast disease; cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0007256,hepatocellular carcinoma,0.11490318557786282,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0004992,cancer,0.11466642584147302,cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0007915,systemic lupus erythematosus,0.11452548296323292,"immune system disorder; urinary system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False
+MIF,ENSG00000240972,MONDO_0002492,acute kidney injury,0.11413997143627397,urinary system disorder; phenotype,False
+MIF,ENSG00000240972,MONDO_0018076,tuberculosis,0.11395807310376235,infectious disease,False
+MIF,ENSG00000240972,MONDO_0005105,melanoma,0.11375821320384367,cancer or benign tumor,True
+MIF,ENSG00000240972,EFO_0000544,infection,0.11363193894528109,biological_process,False
+MIF,ENSG00000240972,MONDO_0004975,Alzheimer disease,0.11339429396130381,psychiatric disorder; nervous system disorder; phenotype,False
+MIF,ENSG00000240972,MONDO_0005010,coronary artery disorder,0.11282545063799823,cardiovascular disorder,False
+MIF,ENSG00000240972,MONDO_0015459,nasopharyngeal carcinoma,0.1127321748633063,infectious disease; gastrointestinal disease; respiratory or thoracic disease; cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0018177,glioblastoma,0.1123710419591401,nervous system disorder; cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0004989,breast carcinoma,0.11206066587543448,reproductive system or breast disease; cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0019115,obesity due to melanocortin 4 receptor deficiency,0.11074012518523668,"endocrine system disorder; genetic, familial or congenital disease; phenotype",False
+MIF,ENSG00000240972,MONDO_0011122,obesity disorder,0.11074012518523668,endocrine system disorder; phenotype,False
+MIF,ENSG00000240972,MONDO_0005184,pancreatic ductal adenocarcinoma,0.11061439572415714,gastrointestinal disease; cancer or benign tumor; endocrine system disorder; phenotype,True
+MIF,ENSG00000240972,MONDO_0004980,atopic eczema,0.1101936249453643,immune system disorder; integumentary system disorder; phenotype,False
+MIF,ENSG00000240972,MONDO_0005068,myocardial infarction,0.10996490370364202,cardiovascular disorder,False
+MIF,ENSG00000240972,MONDO_0005072,neuroblastoma,0.10992250015597448,nervous system disorder; cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0001056,gastric cancer,0.10991062264999539,gastrointestinal disease; cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0024331,colorectal carcinoma,0.10979655447729415,gastrointestinal disease; cancer or benign tumor,True
+MIF,ENSG00000240972,HP_0100806,Sepsis,0.10976410635439794,phenotype,False
+MIF,ENSG00000240972,MONDO_0008558,autoimmune thrombocytopenic purpura,0.10969078442237991,immune system disorder; hematologic disorder; phenotype,False
+MIF,ENSG00000240972,MONDO_0002009,major depressive disorder,0.10956302653336521,psychiatric disorder; nervous system disorder,False
+MIF,ENSG00000240972,MONDO_0004958,oral cavity squamous cell carcinoma,0.10952047839440941,gastrointestinal disease; cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0008661,vitiligo,0.10766769854458304,immune system disorder; integumentary system disorder; phenotype,False
+MIF,ENSG00000240972,MONDO_0018874,acute myeloid leukemia,0.10633408986578226,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True
+MIF,ENSG00000240972,MONDO_0021040,pancreatic neoplasm,0.10477071967464432,endocrine system disorder; gastrointestinal disease; cancer or benign tumor; phenotype,True
+MIF,ENSG00000240972,MONDO_0005015,diabetes mellitus,0.10461540276179329,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False
+MIF,ENSG00000240972,MONDO_0005233,non-small cell lung carcinoma,0.1043177943682856,respiratory or thoracic disease; cancer or benign tumor; phenotype,True
+MIF,ENSG00000240972,MONDO_0005002,chronic obstructive pulmonary disease,0.10426141276507055,respiratory or thoracic disease,False
+MIF,ENSG00000240972,MONDO_0005100,systemic sclerosis,0.10410422270367788,integumentary system disorder; immune system disorder; musculoskeletal or connective tissue disease; phenotype,False
+MIF,ENSG00000240972,MONDO_0019091,bronchopulmonary dysplasia,0.10400404639441647,respiratory or thoracic disease,False
+MIF,ENSG00000240972,MONDO_0002050,depressive disorder,0.10318979311289002,psychiatric disorder; nervous system disorder,False
+MIF,ENSG00000240972,MONDO_0015278,familial pancreatic carcinoma,0.1029402485729946,"genetic, familial or congenital disease; gastrointestinal disease; endocrine system disorder; cancer or benign tumor; phenotype",True
+MIF,ENSG00000240972,MONDO_0021042,glioma,0.10246804440911153,nervous system disorder; cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0002714,central nervous system cancer,0.10245563347206842,nervous system disorder; cancer or benign tumor,True
+MIF,ENSG00000240972,MONDO_0005147,type 1 diabetes mellitus,0.10207053734056272,endocrine system disorder; immune system disorder; gastrointestinal disease; phenotype; nutritional or metabolic disease,False
+MIF,ENSG00000240972,MONDO_0009807,osteosarcoma,0.10142170856847023,cancer or benign tumor,True
+MIF,ENSG00000240972,EFO_1001248,non-alcoholic fatty liver,0.10055250300776551,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False
+MIF,ENSG00000240972,MONDO_0005148,type 2 diabetes mellitus,0.09926884026855935,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False
+MIF,ENSG00000240972,MONDO_0005989,toxoplasmosis,0.09918264852564421,infectious disease,False
+MIF,ENSG00000240972,MONDO_0005580,esophageal squamous cell carcinoma,0.09898856463932378,gastrointestinal disease; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0013578,DYRK1A-related intellectual disability syndrome,0.7816789128107074,"nervous system disorder; genetic, familial or congenital disease",False
+DYRK1A,ENSG00000157540,MONDO_0100038,complex neurodevelopmental disorder,0.620788185963734,nervous system disorder,False
+DYRK1A,ENSG00000157540,MONDO_0001149,microcephaly,0.6087833455247222,nervous system disorder; phenotype,False
+DYRK1A,ENSG00000157540,HP_0001249,Intellectual disability,0.5546478058612535,phenotype,False
+DYRK1A,ENSG00000157540,MONDO_0003847,hereditary disease,0.5496895216216928,"genetic, familial or congenital disease",False
+DYRK1A,ENSG00000157540,Orphanet_183763,Rare genetic intellectual disability with developmental anomaly,0.5155836563985917,"genetic, familial or congenital disease",False
+DYRK1A,ENSG00000157540,HP_0001250,Seizure,0.5133365186966574,phenotype,False
+DYRK1A,ENSG00000157540,EFO_0009083,absent or delayed speech development,0.5100929410024877,phenotype,False
+DYRK1A,ENSG00000157540,HP_0000490,Deeply set eye,0.5100929410024877,phenotype,False
+DYRK1A,ENSG00000157540,HP_0011968,Feeding difficulties,0.5068990410237311,phenotype,False
+DYRK1A,ENSG00000157540,HP_0001263,Global developmental delay,0.46787524452418877,phenotype,False
+DYRK1A,ENSG00000157540,MONDO_0005258,autism spectrum disorder,0.4033882390482477,psychiatric disorder; nervous system disorder,False
+DYRK1A,ENSG00000157540,MONDO_0018733,intellectual disability syndrome due to a DYRK1A point mutation,0.3991462430594779,"nervous system disorder; genetic, familial or congenital disease",False
+DYRK1A,ENSG00000157540,MONDO_0005178,osteoarthritis,0.37232268156038817,musculoskeletal or connective tissue disease; phenotype,False
+DYRK1A,ENSG00000157540,MONDO_0005283,retinal disorder,0.36994943453938645,nervous system disorder; disorder of visual system,False
+DYRK1A,ENSG00000157540,EFO_0005670,smoking initiation,0.351246736944072,biological_process,False
+DYRK1A,ENSG00000157540,MONDO_0021129,microphthalmia,0.33299144907091627,disorder of visual system,False
+DYRK1A,ENSG00000157540,Orphanet_399775,Male infertility with spermatogenesis disorder,0.3326218692162316,"genetic, familial or congenital disease; reproductive system or breast disease",False
+DYRK1A,ENSG00000157540,HP_0002197,Generalized-onset seizure,0.3326218692162316,phenotype,False
+DYRK1A,ENSG00000157540,MONDO_0005416,"osteoarthritis, knee",0.32586824892926547,musculoskeletal or connective tissue disease; phenotype,False
+DYRK1A,ENSG00000157540,MONDO_0021068,ovarian neoplasm,0.3014547644597717,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,EFO_0000195,metabolic syndrome,0.2859313595308271,nutritional or metabolic disease,False
+DYRK1A,ENSG00000157540,MONDO_0005488,adolescent idiopathic scoliosis,0.27171900376360975,musculoskeletal or connective tissue disease,False
+DYRK1A,ENSG00000157540,EFO_0009578,placental retention,0.26219550048887963,pregnancy or perinatal disease; reproductive system or breast disease,False
+DYRK1A,ENSG00000157540,EFO_1001366,mastodynia,0.2341517183354403,phenotype,False
+DYRK1A,ENSG00000157540,MONDO_0005180,Parkinson disease,0.22805788521860276,"nervous system disorder; genetic, familial or congenital disease; phenotype",False
+DYRK1A,ENSG00000157540,MONDO_0005045,hypertrophic cardiomyopathy,0.21387837627673328,cardiovascular disorder; musculoskeletal or connective tissue disease,False
+DYRK1A,ENSG00000157540,MONDO_0012672,cholelithiasis,0.2129735475307502,hepatobiliary disorder; gastrointestinal disease,False
+DYRK1A,ENSG00000157540,MONDO_0002462,glomerulonephritis,0.21068708111004017,urinary system disorder; phenotype,False
+DYRK1A,ENSG00000157540,MONDO_0700092,neurodevelopmental disorder,0.1510492534305877,nervous system disorder,False
+DYRK1A,ENSG00000157540,MONDO_0004975,Alzheimer disease,0.1290046259089336,psychiatric disorder; nervous system disorder; phenotype,False
+DYRK1A,ENSG00000157540,EFO_0005303,sudden infant death syndrome,0.11826555349910459,"genetic, familial or congenital disease",False
+DYRK1A,ENSG00000157540,MONDO_0005070,neoplasm,0.1029104650018501,cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0018177,glioblastoma,0.0998724548347186,nervous system disorder; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0005098,stroke disorder,0.09624174232790869,nervous system disorder; cardiovascular disorder; phenotype,False
+DYRK1A,ENSG00000157540,MONDO_0005233,non-small cell lung carcinoma,0.09504348125103042,respiratory or thoracic disease; cancer or benign tumor; phenotype,True
+DYRK1A,ENSG00000157540,MONDO_0004992,cancer,0.09453327443013751,cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0007256,hepatocellular carcinoma,0.090965635925581,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0002691,liver cancer,0.08661349024031441,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0044782,esophageal ulcer,0.08627425750700077,integumentary system disorder; gastrointestinal disease,False
+DYRK1A,ENSG00000157540,MONDO_0004967,acute lymphoblastic leukemia,0.08570232553953167,hematologic disorder; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0005494,triple-negative breast carcinoma,0.0848899610467071,reproductive system or breast disease; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0002714,central nervous system cancer,0.0844849909156345,nervous system disorder; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0021042,glioma,0.08448262560456452,nervous system disorder; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0024331,colorectal carcinoma,0.08352194330213791,gastrointestinal disease; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0018874,acute myeloid leukemia,0.08338821045330301,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True
+DYRK1A,ENSG00000157540,MONDO_0007254,breast cancer,0.08091104044018929,reproductive system or breast disease; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0004989,breast carcinoma,0.08076583063476969,reproductive system or breast disease; cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0010150,head and neck squamous cell carcinoma,0.07674632408665734,cancer or benign tumor,True
+DYRK1A,ENSG00000157540,MONDO_0020310,familial focal epilepsy with variable foci,0.07626649881273508,"nervous system disorder; genetic, familial or congenital disease",False
+CGAS,ENSG00000164430,MONDO_0005502,dengue disease,0.37797958434915824,infectious disease,False
+CGAS,ENSG00000164430,MONDO_0005070,neoplasm,0.12046957635127076,cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0004992,cancer,0.11759096506325495,cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0007256,hepatocellular carcinoma,0.11439717218229076,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0024331,colorectal carcinoma,0.10874466717002561,gastrointestinal disease; cancer or benign tumor,True
+CGAS,ENSG00000164430,EFO_0000544,infection,0.10770334446460238,biological_process,False
+CGAS,ENSG00000164430,MONDO_0042491,cervical squamous intraepithelial neoplasia,0.10570042653857985,cancer or benign tumor; reproductive system or breast disease,True
+CGAS,ENSG00000164430,MONDO_0004975,Alzheimer disease,0.10565494099139233,psychiatric disorder; nervous system disorder; phenotype,False
+CGAS,ENSG00000164430,MONDO_0007915,systemic lupus erythematosus,0.10361392448539385,"immune system disorder; urinary system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False
+CGAS,ENSG00000164430,MONDO_0004989,breast carcinoma,0.1034674062863092,reproductive system or breast disease; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0008383,rheumatoid arthritis,0.10287840816401188,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False
+CGAS,ENSG00000164430,MONDO_0007254,breast cancer,0.10274511230574707,reproductive system or breast disease; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0005233,non-small cell lung carcinoma,0.1024937996094406,respiratory or thoracic disease; cancer or benign tumor; phenotype,True
+CGAS,ENSG00000164430,HP_0100806,Sepsis,0.10234250741223097,phenotype,False
+CGAS,ENSG00000164430,MONDO_0007179,autoimmune disease,0.10177079013914282,immune system disorder; phenotype,False
+CGAS,ENSG00000164430,MONDO_0005180,Parkinson disease,0.09954209396776942,"nervous system disorder; genetic, familial or congenital disease; phenotype",False
+CGAS,ENSG00000164430,MONDO_0001056,gastric cancer,0.09728766202492112,gastrointestinal disease; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0018177,glioblastoma,0.0939098404582593,nervous system disorder; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0010150,head and neck squamous cell carcinoma,0.09242434399321958,cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0015796,acute lung injury,0.09234785317964822,"injury, poisoning or other complication; respiratory or thoracic disease",False
+CGAS,ENSG00000164430,MONDO_0005021,dilated cardiomyopathy,0.08983169574290925,"cardiovascular disorder; genetic, familial or congenital disease; phenotype; musculoskeletal or connective tissue disease",False
+CGAS,ENSG00000164430,MONDO_0005401,colonic neoplasm,0.08840613526912187,gastrointestinal disease; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0005041,glaucoma,0.08837782340215088,disorder of visual system,False
+CGAS,ENSG00000164430,MONDO_0007739,Huntington disease,0.08805764369141567,"nervous system disorder; phenotype; genetic, familial or congenital disease",False
+CGAS,ENSG00000164430,MONDO_0005100,systemic sclerosis,0.08756948835058612,integumentary system disorder; immune system disorder; musculoskeletal or connective tissue disease; phenotype,False
+CGAS,ENSG00000164430,MONDO_0005311,atherosclerosis,0.08679094807006632,cardiovascular disorder,False
+CGAS,ENSG00000164430,MONDO_0009685,Miyoshi myopathy,0.08662597423709614,"nervous system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False
+CGAS,ENSG00000164430,MONDO_0015924,pulmonary arterial hypertension,0.0861633214450943,cardiovascular disorder; phenotype,False
+CGAS,ENSG00000164430,MONDO_0002691,liver cancer,0.08496340822751138,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0015193,hydrops fetalis,0.08463673678659488,"genetic, familial or congenital disease; integumentary system disorder; phenotype",False
+CGAS,ENSG00000164430,MONDO_0021063,malignant colon neoplasm,0.08406758975035453,gastrointestinal disease; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0005574,tauopathy,0.08365011212087287,nervous system disorder,False
+CGAS,ENSG00000164430,MONDO_0005184,pancreatic ductal adenocarcinoma,0.08363331727741521,gastrointestinal disease; cancer or benign tumor; endocrine system disorder; phenotype,True
+CGAS,ENSG00000164430,MONDO_0005066,metabolic disease,0.08355681659266538,nutritional or metabolic disease,False
+CGAS,ENSG00000164430,Orphanet_91088,Other metabolic disease,0.08354880050734226,"genetic, familial or congenital disease",False
+CGAS,ENSG00000164430,MONDO_0018874,acute myeloid leukemia,0.08280028611963298,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True
+CGAS,ENSG00000164430,MONDO_0018905,diffuse large B-cell lymphoma,0.08246266686105738,hematologic disorder; immune system disorder; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0005101,ulcerative colitis,0.08229277531888406,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False
+CGAS,ENSG00000164430,MONDO_0019087,cholangiocarcinoma,0.08038606968887718,hepatobiliary disorder; endocrine system disorder; gastrointestinal disease; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0005028,esophageal adenocarcinoma,0.07933914466015536,gastrointestinal disease; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0005002,chronic obstructive pulmonary disease,0.0791925648596141,respiratory or thoracic disease,False
+CGAS,ENSG00000164430,EFO_1001248,non-alcoholic fatty liver,0.07833362578352931,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False
+CGAS,ENSG00000164430,MONDO_0005580,esophageal squamous cell carcinoma,0.07812078742888787,gastrointestinal disease; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0004993,carcinoma,0.07772466212573167,cancer or benign tumor,True
+CGAS,ENSG00000164430,HP_0001395,Hepatic fibrosis,0.07623623749673697,phenotype,False
+CGAS,ENSG00000164430,MONDO_0004976,amyotrophic lateral sclerosis,0.07546484210675726,nervous system disorder; phenotype,False
+CGAS,ENSG00000164430,MONDO_0000430,mature T-cell and NK-cell non-Hodgkin lymphoma,0.07502471050099445,hematologic disorder; cancer or benign tumor,True
+CGAS,ENSG00000164430,MONDO_0011385,intervertebral disk degenerative disorder,0.0742514230873915,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False
+CGAS,ENSG00000164430,MONDO_0002492,acute kidney injury,0.07349827819638989,urinary system disorder; phenotype,False
+CGAS,ENSG00000164430,MONDO_0005099,subarachnoid hemorrhage,0.07248893388065734,nervous system disorder; cardiovascular disorder; phenotype,False
+PPARG,ENSG00000132170,MONDO_0005148,type 2 diabetes mellitus,0.8609754807810533,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False
+PPARG,ENSG00000132170,MONDO_0011448,PPARG-related familial partial lipodystrophy,0.8166649379529659,"genetic, familial or congenital disease; nutritional or metabolic disease; integumentary system disorder; phenotype",False
+PPARG,ENSG00000132170,MONDO_0005015,diabetes mellitus,0.7472776730224571,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False
+PPARG,ENSG00000132170,MONDO_0005101,ulcerative colitis,0.6338623072300721,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False
+PPARG,ENSG00000132170,MONDO_0005139,morbid obesity,0.6146766378924307,endocrine system disorder; phenotype,False
+PPARG,ENSG00000132170,HP_0000924,Abnormality of the skeletal system,0.5779157619687291,phenotype,False
+PPARG,ENSG00000132170,MONDO_0011122,obesity disorder,0.5707546438253758,endocrine system disorder; phenotype,False
+PPARG,ENSG00000132170,MONDO_0005010,coronary artery disorder,0.5659697789170696,cardiovascular disorder,False
+PPARG,ENSG00000132170,MONDO_0002032,colon carcinoma,0.5243240109597325,gastrointestinal disease; cancer or benign tumor,True
+PPARG,ENSG00000132170,MONDO_0019182,inherited obesity,0.5065482277175348,"endocrine system disorder; genetic, familial or congenital disease; phenotype",False
+PPARG,ENSG00000132170,MONDO_0002525,inherited lipid metabolism disorder,0.5057167433118198,"genetic, familial or congenital disease; nutritional or metabolic disease",False
+PPARG,ENSG00000132170,MONDO_0005538,proctitis,0.5030392466541774,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False
+PPARG,ENSG00000132170,EFO_0000195,metabolic syndrome,0.49488571552491556,nutritional or metabolic disease,False
+PPARG,ENSG00000132170,MONDO_0004979,asthma,0.4761996312552365,phenotype; respiratory or thoracic disease,False
+PPARG,ENSG00000132170,MONDO_0004995,cardiovascular disorder,0.475556566013567,cardiovascular disorder,False
+PPARG,ENSG00000132170,MONDO_0005393,gout,0.47498880320120956,nutritional or metabolic disease; musculoskeletal or connective tissue disease; phenotype,False
+PPARG,ENSG00000132170,MONDO_0006573,lipodystrophy,0.4737147951184372,nutritional or metabolic disease; integumentary system disorder; phenotype,False
+PPARG,ENSG00000132170,MONDO_0005266,diabetic retinopathy,0.46250510523872534,nutritional or metabolic disease; nervous system disorder; disorder of visual system; cardiovascular disorder,False
+PPARG,ENSG00000132170,MONDO_0006626,diabetic neuropathy,0.45771198324685364,nervous system disorder; phenotype,False
+PPARG,ENSG00000132170,EFO_0009486,diabetic eye disease,0.45639610573489003,disorder of visual system,False
+PPARG,ENSG00000132170,EFO_1001248,non-alcoholic fatty liver,0.45312920446391963,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False
+PPARG,ENSG00000132170,MONDO_0020088,familial partial lipodystrophy,0.441203801873131,"genetic, familial or congenital disease; nutritional or metabolic disease; integumentary system disorder; phenotype",False
+PPARG,ENSG00000132170,HP_0000855,Insulin resistance,0.4347781960993115,phenotype,False
+PPARG,ENSG00000132170,MONDO_0004975,Alzheimer disease,0.417928834869337,psychiatric disorder; nervous system disorder; phenotype,False
+PPARG,ENSG00000132170,MONDO_0001583,diabetic polyneuropathy,0.4156808251460573,nervous system disorder; phenotype,False
+PPARG,ENSG00000132170,MONDO_0005388,primary biliary cholangitis,0.4136385069461403,"hepatobiliary disorder; genetic, familial or congenital disease; endocrine system disorder; gastrointestinal disease; phenotype",False
+PPARG,ENSG00000132170,HP_0003124,Hypercholesterolemia,0.4089754762555022,phenotype,False
+PPARG,ENSG00000132170,MONDO_0007027,metabolic dysfunction-associated steatohepatitis,0.40851897429108375,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False
+PPARG,ENSG00000132170,MONDO_0005159,prostate carcinoma,0.4082615032744219,reproductive system or breast disease; cancer or benign tumor,True
+PPARG,ENSG00000132170,MONDO_0005300,chronic kidney disease,0.39659183861165925,urinary system disorder,False
+PPARG,ENSG00000132170,MONDO_0001336,familial hyperlipidemia,0.39627173307859687,"genetic, familial or congenital disease; nutritional or metabolic disease; phenotype",False
+PPARG,ENSG00000132170,MONDO_0005265,inflammatory bowel disease,0.39370222591236204,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False
+PPARG,ENSG00000132170,MONDO_0005075,thyroid gland papillary carcinoma,0.38990361943008806,endocrine system disorder; cancer or benign tumor,True
+PPARG,ENSG00000132170,MONDO_0005011,Crohn disease,0.38457775694483604,"immune system disorder; genetic, familial or congenital disease; gastrointestinal disease",False
+PPARG,ENSG00000132170,MONDO_0005420,hypothyroidism,0.38448898596017383,endocrine system disorder,False
+PPARG,ENSG00000132170,MONDO_0015074,thyroid tumor,0.3828774143995044,endocrine system disorder; cancer or benign tumor,True
+PPARG,ENSG00000132170,MONDO_0005147,type 1 diabetes mellitus,0.3788574022301249,endocrine system disorder; immune system disorder; gastrointestinal disease; phenotype; nutritional or metabolic disease,False
+PPARG,ENSG00000132170,MONDO_0005157,lymphoid neoplasm,0.3788193510518193,hematologic disorder; cancer or benign tumor,True
+PPARG,ENSG00000132170,MONDO_0005034,thyroid gland follicular carcinoma,0.3779929088032164,endocrine system disorder; cancer or benign tumor,True
+PPARG,ENSG00000132170,MONDO_0008487,polycystic ovary syndrome,0.3779921798718451,"endocrine system disorder; genetic, familial or congenital disease",False
+PPARG,ENSG00000132170,MONDO_0006214,follicular variant thyroid gland papillary carcinoma,0.3721896528702904,cancer or benign tumor,True
+PPARG,ENSG00000132170,MONDO_0005052,irritable bowel syndrome,0.3720141564444626,gastrointestinal disease,False
+PPARG,ENSG00000132170,MONDO_0005044,hypertensive disorder,0.3709750077084276,cardiovascular disorder; phenotype,False
+PPARG,ENSG00000132170,MONDO_0018531,carcinoma of liver and intrahepatic biliary tract,0.3695798546847018,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+PPARG,ENSG00000132170,MONDO_0004483,thyroid gland oncocytic adenoma,0.3695798546847018,phenotype; endocrine system disorder; cancer or benign tumor,True
+PPARG,ENSG00000132170,MONDO_0979300,PPARG-associated congenital generalized lipodystrophy,0.3695798546847018,"nutritional or metabolic disease; integumentary system disorder; genetic, familial or congenital disease; phenotype",False
+PPARG,ENSG00000132170,MONDO_0006336,ovarian endometrioid adenocarcinoma with squamous differentiation,0.3695798546847018,reproductive system or breast disease; cancer or benign tumor; endocrine system disorder,True
+PPARG,ENSG00000132170,EFO_1000592,Thyroid Gland Oncocytic Follicular Carcinoma,0.3695798546847018,endocrine system disorder; cancer or benign tumor,True
+PPARG,ENSG00000132170,MONDO_0006107,benign thyroid gland neoplasm,0.3695798546847018,endocrine system disorder; cancer or benign tumor,True
+PPARG,ENSG00000132170,MONDO_0003916,overnutrition,0.36859268134996903,endocrine system disorder,False
+ESR2,ENSG00000140009,MONDO_0007254,breast cancer,0.620836499160382,reproductive system or breast disease; cancer or benign tumor,True
+ESR2,ENSG00000140009,MONDO_0005298,osteoporosis,0.6075795122978039,"musculoskeletal or connective tissue disease; genetic, familial or congenital disease; phenotype",False
+ESR2,ENSG00000140009,MONDO_0008159,postmenopausal osteoporosis,0.5816763095319916,"musculoskeletal or connective tissue disease; genetic, familial or congenital disease; phenotype",False
+ESR2,ENSG00000140009,GO_0042697,menopause,0.56895756096966,biological_process,False
+ESR2,ENSG00000140009,HP_0030016,Dyspareunia,0.5574596765638989,phenotype,False
+ESR2,ENSG00000140009,EFO_1000096,Atrophy,0.5522908953444512,biological_process,False
+ESR2,ENSG00000140009,MONDO_0005070,neoplasm,0.49205879257682866,cancer or benign tumor,True
+ESR2,ENSG00000140009,MONDO_0004989,breast carcinoma,0.4916912646795965,reproductive system or breast disease; cancer or benign tumor,True
+ESR2,ENSG00000140009,MONDO_0002146,hypogonadism,0.4749552841409699,endocrine system disorder; reproductive system or breast disease,False
+ESR2,ENSG00000140009,MONDO_0005387,primary ovarian failure,0.4721931994393411,endocrine system disorder; reproductive system or breast disease,False
+ESR2,ENSG00000140009,EFO_1001271,Atrophic Vaginitis,0.47088035197448713,phenotype; reproductive system or breast disease,False
+ESR2,ENSG00000140009,MONDO_0002009,major depressive disorder,0.4497178168944893,psychiatric disorder; nervous system disorder,False
+ESR2,ENSG00000140009,MONDO_0004981,atrial fibrillation,0.44425691802928574,cardiovascular disorder; phenotype,False
+ESR2,ENSG00000140009,MONDO_0005090,schizophrenia,0.44418037487193857,psychiatric disorder; nervous system disorder,False
+ESR2,ENSG00000140009,MONDO_0007256,hepatocellular carcinoma,0.4278011325777396,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+ESR2,ENSG00000140009,MONDO_0016830,Emery-Dreifuss muscular dystrophy,0.4107162554569303,"cardiovascular disorder; genetic, familial or congenital disease; nervous system disorder; musculoskeletal or connective tissue disease; phenotype",False
+ESR2,ENSG00000140009,MONDO_0004992,cancer,0.4040837832071382,cancer or benign tumor,True
+ESR2,ENSG00000140009,MONDO_0008315,prostate cancer,0.40193352638486196,reproductive system or breast disease; cancer or benign tumor,True
+ESR2,ENSG00000140009,MONDO_0007958,familial medullary thyroid carcinoma,0.3991462430594779,"endocrine system disorder; genetic, familial or congenital disease; cancer or benign tumor",True
+ESR2,ENSG00000140009,MONDO_0021100,breast neoplasm,0.3836439363927957,reproductive system or breast disease; cancer or benign tumor,True
+ESR2,ENSG00000140009,MONDO_0032590,ovarian dysgenesis 8,0.38297178604134346,"endocrine system disorder; genetic, familial or congenital disease; reproductive system or breast disease",False
+ESR2,ENSG00000140009,HP_0000789,Infertility,0.3786394370036332,phenotype,False
+ESR2,ENSG00000140009,MONDO_0004975,Alzheimer disease,0.3773665283975355,psychiatric disorder; nervous system disorder; phenotype,False
+ESR2,ENSG00000140009,MONDO_0004993,carcinoma,0.37491835919974625,cancer or benign tumor,True
+ESR2,ENSG00000140009,EFO_0002950,pregnancy,0.3709657791397694,biological_process,False
+ESR2,ENSG00000140009,MONDO_0017198,osteopetrosis,0.3695798546847018,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False
+ESR2,ENSG00000140009,MONDO_0006497,cerebral palsy,0.3400134663099256,nervous system disorder,False
+ESR2,ENSG00000140009,MONDO_0005010,coronary artery disorder,0.3185286888076194,cardiovascular disorder,False
+ESR2,ENSG00000140009,MONDO_0005159,prostate carcinoma,0.3053313608926943,reproductive system or breast disease; cancer or benign tumor,True
+ESR2,ENSG00000140009,EFO_0004337,intelligence,0.29455203479203895,biological_process,False
+ESR2,ENSG00000140009,MONDO_0005082,prostate adenocarcinoma,0.29148529977672605,reproductive system or breast disease; cancer or benign tumor,True
+ESR2,ENSG00000140009,MONDO_0007915,systemic lupus erythematosus,0.2851994539972608,"immune system disorder; urinary system disorder; genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype",False
+ESR2,ENSG00000140009,HP_0100543,Cognitive impairment,0.2812336667580553,phenotype,False
+ESR2,ENSG00000140009,MONDO_0008487,polycystic ovary syndrome,0.2777356973865537,"endocrine system disorder; genetic, familial or congenital disease",False
+ESR2,ENSG00000140009,MONDO_0007886,uterine corpus leiomyoma,0.27631349469959693,"genetic, familial or congenital disease; musculoskeletal or connective tissue disease; phenotype; cancer or benign tumor; reproductive system or breast disease",True
+ESR2,ENSG00000140009,EFO_0009520,contraception,0.2732067745221285,medical procedure,False
+ESR2,ENSG00000140009,MONDO_0005461,endometrium adenocarcinoma,0.269358293950445,cancer or benign tumor; reproductive system or breast disease,True
+ESR2,ENSG00000140009,MONDO_0000082,pelvic organ prolapse,0.26887288586568675,reproductive system or breast disease,False
+ESR2,ENSG00000140009,MONDO_0019499,Turner syndrome,0.26842030475967865,"endocrine system disorder; genetic, familial or congenital disease; reproductive system or breast disease",False
+ESR2,ENSG00000140009,MONDO_0017845,spastic ataxia,0.26609749537298527,"nervous system disorder; genetic, familial or congenital disease",False
+ESR2,ENSG00000140009,EFO_1000869,chronic interstitial cystitis,0.2627661436272857,musculoskeletal or connective tissue disease; urinary system disorder,False
+ESR2,ENSG00000140009,MONDO_0007743,attention deficit-hyperactivity disorder,0.2624034159440098,psychiatric disorder; nervous system disorder,False
+ESR2,ENSG00000140009,HP_0010992,Stress urinary incontinence,0.26078863475204567,phenotype,False
+ESR2,ENSG00000140009,EFO_1001905,oxidative stress,0.25870589827929125,biological_process,False
+ESR2,ENSG00000140009,MONDO_0005487,schizoaffective disorder,0.25870589827929125,psychiatric disorder; nervous system disorder,False
+ESR2,ENSG00000140009,EFO_1001366,mastodynia,0.25870589827929125,phenotype,False
+ESR2,ENSG00000140009,EFO_0006865,urgency urinary incontinence,0.25870589827929125,phenotype,False
+ESR2,ENSG00000140009,MONDO_0005309,spinal fracture,0.25870589827929125,"injury, poisoning or other complication; musculoskeletal or connective tissue disease",False
+ESR2,ENSG00000140009,EFO_0005940,psychotic symptoms,0.25870589827929125,phenotype,False
+ESR2,ENSG00000140009,MONDO_0005258,autism spectrum disorder,0.25714398662863425,psychiatric disorder; nervous system disorder,False
+SIRT6,ENSG00000077463,MONDO_0005559,neurodegenerative disease,0.48632205943023976,nervous system disorder,False
+SIRT6,ENSG00000077463,MONDO_0005387,primary ovarian failure,0.26886934428312054,endocrine system disorder; reproductive system or breast disease,False
+SIRT6,ENSG00000077463,MONDO_0700092,neurodevelopmental disorder,0.1847899273423509,nervous system disorder,False
+SIRT6,ENSG00000077463,HP_0034057,Fetal anomaly,0.1847899273423509,phenotype,False
+SIRT6,ENSG00000077463,MONDO_0002561,lysosomal storage disease,0.16517982405658746,"genetic, familial or congenital disease; nutritional or metabolic disease",False
+SIRT6,ENSG00000077463,MONDO_0800439,syndromic complex neurodevelopmental disorder,0.1478319418738807,nervous system disorder,False
+SIRT6,ENSG00000077463,MONDO_0005070,neoplasm,0.11901814106294276,cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0004992,cancer,0.11545455176475641,cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0007256,hepatocellular carcinoma,0.11531121564375901,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0005233,non-small cell lung carcinoma,0.1133708069644216,respiratory or thoracic disease; cancer or benign tumor; phenotype,True
+SIRT6,ENSG00000077463,MONDO_0018746,mucous membrane pemphigoid,0.11208884751661577,immune system disorder; integumentary system disorder; phenotype,False
+SIRT6,ENSG00000077463,HP_0001657,Prolonged QT interval,0.11087395640541053,phenotype,False
+SIRT6,ENSG00000077463,MONDO_0005178,osteoarthritis,0.10978553328893632,musculoskeletal or connective tissue disease; phenotype,False
+SIRT6,ENSG00000077463,MONDO_0024331,colorectal carcinoma,0.10776069881097944,gastrointestinal disease; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0005105,melanoma,0.10528221230044592,cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0008383,rheumatoid arthritis,0.10477695641690668,musculoskeletal or connective tissue disease; immune system disorder; phenotype,False
+SIRT6,ENSG00000077463,MONDO_0007254,breast cancer,0.10468644060662165,reproductive system or breast disease; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0009807,osteosarcoma,0.10343500416409926,cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0005311,atherosclerosis,0.09994847395094625,cardiovascular disorder,False
+SIRT6,ENSG00000077463,MONDO_0005140,ovarian carcinoma,0.09957087118722473,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True
+SIRT6,ENSG00000077463,MONDO_0008170,ovarian cancer,0.09956317289473814,endocrine system disorder; reproductive system or breast disease; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0005180,Parkinson disease,0.09942893039154796,"nervous system disorder; genetic, familial or congenital disease; phenotype",False
+SIRT6,ENSG00000077463,MONDO_0021063,malignant colon neoplasm,0.09899733703087153,gastrointestinal disease; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0005401,colonic neoplasm,0.09899733703087153,gastrointestinal disease; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0001056,gastric cancer,0.0986614102305468,gastrointestinal disease; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0005075,thyroid gland papillary carcinoma,0.09738907310105042,endocrine system disorder; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0015459,nasopharyngeal carcinoma,0.09559157741176255,infectious disease; gastrointestinal disease; respiratory or thoracic disease; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0009279,triple-A syndrome,0.09509941558836613,"genetic, familial or congenital disease; endocrine system disorder; disorder of visual system; gastrointestinal disease; phenotype",False
+SIRT6,ENSG00000077463,MONDO_0004989,breast carcinoma,0.09416868397656802,reproductive system or breast disease; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0007763,nonpapillary renal cell carcinoma,0.0928261401683076,urinary system disorder; cancer or benign tumor; phenotype,True
+SIRT6,ENSG00000077463,EFO_0000544,infection,0.09266314187690064,biological_process,False
+SIRT6,ENSG00000077463,MONDO_0019115,obesity due to melanocortin 4 receptor deficiency,0.09244647604145417,"endocrine system disorder; genetic, familial or congenital disease; phenotype",False
+SIRT6,ENSG00000077463,MONDO_0005015,diabetes mellitus,0.08906061017381653,phenotype; nutritional or metabolic disease; endocrine system disorder; gastrointestinal disease,False
+SIRT6,ENSG00000077463,MONDO_0005010,coronary artery disorder,0.08751119294675391,cardiovascular disorder,False
+SIRT6,ENSG00000077463,MONDO_0018899,posterior cortical atrophy,0.08627737789469282,"nervous system disorder; genetic, familial or congenital disease; psychiatric disorder; phenotype",False
+SIRT6,ENSG00000077463,MONDO_0005061,lung adenocarcinoma,0.08601743740346474,cancer or benign tumor; respiratory or thoracic disease; phenotype,True
+SIRT6,ENSG00000077463,MONDO_0011122,obesity disorder,0.08482758733712904,endocrine system disorder; phenotype,False
+SIRT6,ENSG00000077463,MONDO_0005159,prostate carcinoma,0.08464141638825955,reproductive system or breast disease; cancer or benign tumor,True
+SIRT6,ENSG00000077463,Orphanet_1331,Familial prostate cancer,0.08464065279351848,"urinary system disorder; genetic, familial or congenital disease; cancer or benign tumor; reproductive system or breast disease",True
+SIRT6,ENSG00000077463,MONDO_0008315,prostate cancer,0.08464065279351848,reproductive system or breast disease; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0005041,glaucoma,0.0845079242500624,disorder of visual system,False
+SIRT6,ENSG00000077463,MONDO_0007027,metabolic dysfunction-associated steatohepatitis,0.0841576762245383,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False
+SIRT6,ENSG00000077463,MONDO_0018874,acute myeloid leukemia,0.08390573837372857,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True
+SIRT6,ENSG00000077463,MONDO_0010150,head and neck squamous cell carcinoma,0.0823415126723252,cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0018072,persistent truncus arteriosus,0.08186193781266143,"cardiovascular disorder; genetic, familial or congenital disease; phenotype",False
+SIRT6,ENSG00000077463,MONDO_0005076,periodontitis,0.08183722295012012,musculoskeletal or connective tissue disease,False
+SIRT6,ENSG00000077463,MONDO_0006502,acute respiratory distress syndrome,0.08011360720711797,respiratory or thoracic disease,False
+SIRT6,ENSG00000077463,MONDO_0004979,asthma,0.07970260271288938,phenotype; respiratory or thoracic disease,False
+SIRT6,ENSG00000077463,MONDO_0005611,bladder transitional cell carcinoma,0.07875274462405567,urinary system disorder; cancer or benign tumor,True
+SIRT6,ENSG00000077463,MONDO_0018905,diffuse large B-cell lymphoma,0.0781366589081232,hematologic disorder; immune system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0018905,diffuse large B-cell lymphoma,0.5426503853763736,hematologic disorder; immune system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0005559,neurodegenerative disease,0.5342045147971464,nervous system disorder,False
+PIM1,ENSG00000137193,MONDO_0005159,prostate carcinoma,0.45047280152826985,reproductive system or breast disease; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0002571,primary central nervous system lymphoma,0.383413643714656,immune system disorder; infectious disease; nervous system disorder; hematologic disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0017596,diffuse large B-cell lymphoma of the central nervous system,0.37456918272294526,immune system disorder; hematologic disorder; infectious disease; nervous system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0004952,Hodgkins lymphoma,0.3714925844243012,hematologic disorder; infectious disease; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0005157,lymphoid neoplasm,0.37050380432141355,hematologic disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0004949,neoplasm of mature B-cells,0.3695798546847018,hematologic disorder; immune system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0009693,plasma cell myeloma,0.3561503223506862,immune system disorder; phenotype; hematologic disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0004975,Alzheimer disease,0.33290461779153346,psychiatric disorder; nervous system disorder; phenotype,False
+PIM1,ENSG00000137193,MONDO_0015924,pulmonary arterial hypertension,0.32092503596205413,cardiovascular disorder; phenotype,False
+PIM1,ENSG00000137193,MONDO_0002561,lysosomal storage disease,0.3173865274718978,"genetic, familial or congenital disease; nutritional or metabolic disease",False
+PIM1,ENSG00000137193,MONDO_0005180,Parkinson disease,0.3173865274718978,"nervous system disorder; genetic, familial or congenital disease; phenotype",False
+PIM1,ENSG00000137193,MONDO_0018874,acute myeloid leukemia,0.30937193310693223,"hematologic disorder; immune system disorder; cancer or benign tumor; genetic, familial or congenital disease; musculoskeletal or connective tissue disease",True
+PIM1,ENSG00000137193,MONDO_0004989,breast carcinoma,0.3049610492226802,reproductive system or breast disease; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0007256,hepatocellular carcinoma,0.30315395978216414,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0005580,esophageal squamous cell carcinoma,0.30180015073394995,gastrointestinal disease; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0004948,B-cell chronic lymphocytic leukemia,0.2983942774602619,hematologic disorder; immune system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0019781,astrocytoma (excluding glioblastoma),0.2957562787114326,nervous system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0010150,head and neck squamous cell carcinoma,0.2866989712335424,cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0005138,lung carcinoma,0.2857560343846652,respiratory or thoracic disease; cancer or benign tumor; phenotype,True
+PIM1,ENSG00000137193,MONDO_0005184,pancreatic ductal adenocarcinoma,0.2843450269465692,gastrointestinal disease; cancer or benign tumor; endocrine system disorder; phenotype,True
+PIM1,ENSG00000137193,MONDO_0005061,lung adenocarcinoma,0.28261821954877614,cancer or benign tumor; respiratory or thoracic disease; phenotype,True
+PIM1,ENSG00000137193,MONDO_0004986,urinary bladder carcinoma,0.28148320738458016,urinary system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0004963,T-cell acute lymphoblastic leukemia,0.28105331415083235,hematologic disorder; immune system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0015759,B-cell non-Hodgkin lymphoma,0.27997359557647633,hematologic disorder; immune system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0019088,post-transplant lymphoproliferative disease,0.27977230931006686,"injury, poisoning or other complication",False
+PIM1,ENSG00000137193,MONDO_0004950,gastric carcinoma,0.27949476510530574,gastrointestinal disease; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0005082,prostate adenocarcinoma,0.2787966698242346,reproductive system or breast disease; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0019471,adult T-cell leukemia/lymphoma,0.2787556053959363,infectious disease; hematologic disorder; immune system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0006221,gastric adenoma,0.27810884065023805,cancer or benign tumor; gastrointestinal disease,True
+PIM1,ENSG00000137193,MONDO_0011719,gastrointestinal stromal tumor,0.2777392607955534,"genetic, familial or congenital disease; gastrointestinal disease; cancer or benign tumor",True
+PIM1,ENSG00000137193,MONDO_0006417,small intestinal diffuse large B-cell lymphoma,0.27718489101352634,immune system disorder; cancer or benign tumor; hematologic disorder; gastrointestinal disease,True
+PIM1,ENSG00000137193,MONDO_0005496,bile duct carcinoma,0.27718489101352634,hepatobiliary disorder; gastrointestinal disease; endocrine system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0019954,pancreatic neuroendocrine tumor,0.27718489101352634,endocrine system disorder; gastrointestinal disease; cancer or benign tumor; phenotype,True
+PIM1,ENSG00000137193,MONDO_0002529,skin squamous cell carcinoma,0.27718489101352634,integumentary system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0006028,cecum adenocarcinoma,0.27718489101352634,gastrointestinal disease; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0002501,brain glioblastoma,0.27718489101352634,nervous system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0002169,rectum adenocarcinoma,0.27718489101352634,gastrointestinal disease; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0006158,colorectal diffuse large B-cell lymphoma,0.27718489101352634,immune system disorder; cancer or benign tumor; gastrointestinal disease; hematologic disorder,True
+PIM1,ENSG00000137193,MONDO_0005590,breast ductal adenocarcinoma,0.27718489101352634,integumentary system disorder; cancer or benign tumor; reproductive system or breast disease,True
+PIM1,ENSG00000137193,MONDO_0016748,hemangioblastoma,0.27718489101352634,nervous system disorder; cardiovascular disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0005341,skin basal cell carcinoma,0.27718489101352634,integumentary system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0005211,ovarian serous adenocarcinoma,0.27718489101352634,cancer or benign tumor; endocrine system disorder; reproductive system or breast disease,True
+PIM1,ENSG00000137193,MONDO_0002514,hepatobiliary neoplasm,0.27718489101352634,hepatobiliary disorder; gastrointestinal disease; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0005036,gastric adenocarcinoma,0.27718489101352634,gastrointestinal disease; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0006192,endometrial endometrioid adenocarcinoma,0.27718489101352634,reproductive system or breast disease; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0006428,splenic diffuse large B-cell lymphoma,0.27718489101352634,hematologic disorder; immune system disorder; cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0002083,Richter transformation,0.27718489101352634,cancer or benign tumor,True
+PIM1,ENSG00000137193,MONDO_0005611,bladder transitional cell carcinoma,0.27718489101352634,urinary system disorder; cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0030043,"congenital disorder of glycosylation, type iit",0.7772113176453709,"genetic, familial or congenital disease; nutritional or metabolic disease",False
+GALNT2,ENSG00000143641,EFO_0000195,metabolic syndrome,0.5460060919585297,nutritional or metabolic disease,False
+GALNT2,ENSG00000143641,MONDO_0009387,familial lipoprotein lipase deficiency,0.48597298338191397,"genetic, familial or congenital disease; nutritional or metabolic disease; endocrine system disorder; phenotype",False
+GALNT2,ENSG00000143641,EFO_0004329,alcohol drinking,0.4498594100539883,biological_process,False
+GALNT2,ENSG00000143641,MONDO_0001336,familial hyperlipidemia,0.44449054810731387,"genetic, familial or congenital disease; nutritional or metabolic disease; phenotype",False
+GALNT2,ENSG00000143641,MONDO_0013600,insomnia,0.4143255241192122,nervous system disorder,False
+GALNT2,ENSG00000143641,EFO_1001248,non-alcoholic fatty liver,0.38949307833721863,hepatobiliary disorder; endocrine system disorder; phenotype; gastrointestinal disease,False
+GALNT2,ENSG00000143641,MONDO_0005010,coronary artery disorder,0.37247252058641345,cardiovascular disorder,False
+GALNT2,ENSG00000143641,EFO_0003940,physical activity,0.3602138123856953,biological_process,False
+GALNT2,ENSG00000143641,MONDO_0005300,chronic kidney disease,0.3544273638432871,urinary system disorder,False
+GALNT2,ENSG00000143641,MONDO_0021661,coronary atherosclerosis,0.3528112961179041,cardiovascular disorder,False
+GALNT2,ENSG00000143641,EFO_0004723,coronary artery calcification,0.351163242755035,phenotype,False
+GALNT2,ENSG00000143641,GO_0036273,response to statin,0.3508710984545248,biological_process,False
+GALNT2,ENSG00000143641,MONDO_0021187,hyperlipidemia,0.34629640208542256,nutritional or metabolic disease; phenotype,False
+GALNT2,ENSG00000143641,MONDO_0002009,major depressive disorder,0.32318468270825845,psychiatric disorder; nervous system disorder,False
+GALNT2,ENSG00000143641,MONDO_0005154,liver disorder,0.316440454166858,hepatobiliary disorder; endocrine system disorder; gastrointestinal disease,False
+GALNT2,ENSG00000143641,EFO_0003765,sign or symptom,0.3113279068792536,phenotype,False
+GALNT2,ENSG00000143641,MONDO_0100073,methicillin-resistant staphylococcus aureus infectious disease,0.30382540245130435,infectious disease,False
+GALNT2,ENSG00000143641,MONDO_0005246,osteomyelitis,0.30382540245130435,hematologic disorder; immune system disorder; musculoskeletal or connective tissue disease,False
+GALNT2,ENSG00000143641,MONDO_0004979,asthma,0.29326470187907383,phenotype; respiratory or thoracic disease,False
+GALNT2,ENSG00000143641,MONDO_0002332,splenic disorder,0.29028754747133556,hematologic disorder; immune system disorder,False
+GALNT2,ENSG00000143641,MONDO_0021559,non-autoimmune hemolytic anemia,0.23196228823231044,hematologic disorder; phenotype,False
+GALNT2,ENSG00000143641,MONDO_0003847,hereditary disease,0.19379386236306803,"genetic, familial or congenital disease",False
+GALNT2,ENSG00000143641,MONDO_0018076,tuberculosis,0.1847442949401109,infectious disease,False
+GALNT2,ENSG00000143641,MONDO_0004577,corneal ulcer,0.16717947683791945,integumentary system disorder; disorder of visual system; phenotype,False
+GALNT2,ENSG00000143641,MONDO_0005093,skin disorder,0.1662972944519647,integumentary system disorder,False
+GALNT2,ENSG00000143641,EFO_1001478,systemic inflammatory response syndrome,0.12194945039290682,phenotype,False
+GALNT2,ENSG00000143641,MONDO_0005070,neoplasm,0.08714122052145497,cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0007256,hepatocellular carcinoma,0.08161565605743298,gastrointestinal disease; endocrine system disorder; hepatobiliary disorder; cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0021042,glioma,0.08057340332941687,nervous system disorder; cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0002714,central nervous system cancer,0.08057340332941687,nervous system disorder; cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0005233,non-small cell lung carcinoma,0.07962317245859425,respiratory or thoracic disease; cancer or benign tumor; phenotype,True
+GALNT2,ENSG00000143641,MONDO_0001056,gastric cancer,0.07858652377977492,gastrointestinal disease; cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0002974,cervical cancer,0.07829713479208598,reproductive system or breast disease; cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0005131,cervical carcinoma,0.07829713479208598,cancer or benign tumor; reproductive system or breast disease,True
+GALNT2,ENSG00000143641,MONDO_0005072,neuroblastoma,0.0763380181947302,nervous system disorder; cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0018177,glioblastoma,0.07589808870129656,nervous system disorder; cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0005453,congenital heart disease,0.07391597093694036,"cardiovascular disorder; genetic, familial or congenital disease; phenotype",False
+GALNT2,ENSG00000143641,MONDO_0005401,colonic neoplasm,0.0628285752963993,gastrointestinal disease; cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0021063,malignant colon neoplasm,0.0628285752963993,gastrointestinal disease; cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0007762,hyperlipoproteinemia type V,0.055215230289894446,"genetic, familial or congenital disease; nutritional or metabolic disease; endocrine system disorder; phenotype",False
+GALNT2,ENSG00000143641,MONDO_0005061,lung adenocarcinoma,0.054320991963636316,cancer or benign tumor; respiratory or thoracic disease; phenotype,True
+GALNT2,ENSG00000143641,MONDO_0005575,colorectal cancer,0.04925368934094536,gastrointestinal disease; cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0013534,apolipoprotein c-III deficiency,0.046130957461744476,"genetic, familial or congenital disease; nutritional or metabolic disease",False
+GALNT2,ENSG00000143641,MONDO_0005105,melanoma,0.045088742271533616,cancer or benign tumor,True
+GALNT2,ENSG00000143641,MONDO_0859149,hypertriglyceridemia 2,0.04484481956744171,"genetic, familial or congenital disease; nutritional or metabolic disease",False
+GALNT2,ENSG00000143641,HP_0012317,Sacroiliac arthritis,0.04326978268651462,musculoskeletal or connective tissue disease; phenotype,False
+GALNT2,ENSG00000143641,MONDO_0011505,familial hypobetalipoproteinemia 2,0.042582990856771336,"genetic, familial or congenital disease; nutritional or metabolic disease",False
+GALNT2,ENSG00000143641,MONDO_0007620,fish eye disease,0.04194731350671365,"genetic, familial or congenital disease; nutritional or metabolic disease; phenotype",False
+GALNT2,ENSG00000143641,MONDO_0018999,LCAT deficiency,0.04194731350671365,nutritional or metabolic disease; phenotype,False

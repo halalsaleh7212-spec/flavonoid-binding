@@ -1,0 +1,6 @@
+comparison,group1,group2,fisher_p
+"Boltz-2 A vs B+C, all",26/31,27/46,0.025
+"Boltz-2 A without DAPK1 vs B+C, all",15/19,27/46,0.159
+"Boltz-2 A vs B+C, pre-cutoff only",24/28,17/24,0.308
+"Boltz-2 A vs B+C, held-out only",2/3,10/22,0.593
+"Boltz-2 B vs C, all",19/30,8/16,0.531

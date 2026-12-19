@@ -1,0 +1,229 @@
+target,target_name,core,named,monomer_id,smiles,type,bound,affinity_nM,pmid,doi
+DAPK1,Death-associated protein kinase 1,flavone/flavonol/flavanone,morin,26658,c1cc(c(cc1O)O)C2=C(C(=O)c3c(cc(cc3O2)O)O)O,IC50,,1600.0,26322379,10.1021/acs.jmedchem.5b00893
+DAPK1,Death-associated protein kinase 1,flavone/flavonol/flavanone,quercetin,7460,c1cc(c(cc1C2=C(C(=O)c3c(cc(cc3O2)O)O)O)O)O,IC50,,8900.0,26322379,10.1021/acs.jmedchem.5b00893
+DAPK1,Death-associated protein kinase 1,flavone/flavonol/flavanone,kaempferol,7462,c1cc(ccc1C2=C(C(=O)c3c(cc(cc3O2)O)O)O)O,IC50,,10000.0,26322379,10.1021/acs.jmedchem.5b00893
+DAPK1,Death-associated protein kinase 1,flavone/flavonol/flavanone,morin,26658,c1cc(c(cc1O)O)C2=C(C(=O)c3c(cc(cc3O2)O)O)O,IC50,,11000.0,26322379,10.1021/acs.jmedchem.5b00893
+DAPK1,Death-associated protein kinase 1,flavone/flavonol/flavanone,luteolin,7459,c1cc(c(cc1C2=CC(=O)c3c(cc(cc3O2)O)O)O)O,IC50,,21000.0,26322379,10.1021/acs.jmedchem.5b00893
+DAPK1,Death-associated protein kinase 1,flavone/flavonol/flavanone,myricetin,15236,c1c(cc(c(c1O)O)O)C2=C(C(=O)c3c(cc(cc3O2)O)O)O,IC50,,23000.0,26322379,10.1021/acs.jmedchem.5b00893
+DAPK1,Death-associated protein kinase 1,flavone/flavonol/flavanone,apigenin,7458,c1cc(ccc1C2=CC(=O)c3c(cc(cc3O2)O)O)O,IC50,,31000.0,26322379,10.1021/acs.jmedchem.5b00893
+DAPK1,Death-associated protein kinase 1,flavone/flavonol/flavanone,,26655,Oc1ccc(cc1O)-c1oc2c(O)c(O)cc(O)c2c(=O)c1O,IC50,,87000.0,26322379,10.1021/acs.jmedchem.5b00893
+DAPK1,Death-associated protein kinase 1,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,98000.0,26322379,10.1021/acs.jmedchem.5b00893
+DAPK1,Death-associated protein kinase 1,chalcone,,50663909,O=C(/C=C/c1ccc(O)c(I)c1)c1ccc(O)cc1O,Kd,,346.0,39243455,10.7270/Q21V5KXK
+DAPK1,Death-associated protein kinase 1,chalcone,,50663908,c1cc(c(cc1/C=C/C(=O)c2ccc(cc2O)O)Br)O,Kd,,625.0,39243455,10.7270/Q21V5KXK
+DAPK1,Death-associated protein kinase 1,chalcone,,50663907,c1cc(c(cc1/C=C/C(=O)c2ccc(cc2O)O)Cl)O,Kd,,767.0,39243455,10.7270/Q21V5KXK
+DAPK1,Death-associated protein kinase 1,chalcone,,50663906,O=C(/C=C/c1ccc(O)c(F)c1)c1ccc(O)cc1O,Kd,,2210.0,39243455,10.7270/Q21V5KXK
+DAPK1,Death-associated protein kinase 1,chalcone,isoliquiritigenin,50042944,c1cc(ccc1C=CC(=O)c2ccc(cc2O)O)O,Kd,,2480.0,39243455,10.7270/Q21V5KXK
+DAPK1,Death-associated protein kinase 1,chalcone,,50663905,Cc1cc(/C=C/C(=O)c2ccc(O)cc2O)ccc1O,Kd,,6540.0,39243455,10.7270/Q21V5KXK
+DAPK1,Death-associated protein kinase 1,flavone/flavonol/flavanone,,5655,CN1CC[C@@H]([C@H](O)C1)c1c(O)cc(O)c2c1oc(cc2=O)-c1ccccc1Cl |r|,Kd,>,10000.0,22037378,10.1038/nbt.1990
+DAPK1,Death-associated protein kinase 1,flavone/flavonol/flavanone,,5655,CN1CC[C@@H]([C@H](O)C1)c1c(O)cc(O)c2c1oc(cc2=O)-c1ccccc1Cl |r|,Kd,>,10000.0,18183025,10.1038/nbt1358
+AKR1C3,Aldo-keto reductase family 1 member C3,flavone/flavonol/flavanone,,50051340,Oc1ccccc1C1CC(=O)c2ccccc2O1,IC50,,100.0,22877157,10.1021/jm3007867
+AKR1C3,Aldo-keto reductase family 1 member C3,flavone/flavonol/flavanone,,150758,Oc1ccccc1-c1cc(=O)c2ccccc2o1,IC50,,300.0,,10.7270/Q27W6B22
+AKR1C3,Aldo-keto reductase family 1 member C3,flavone/flavonol/flavanone,,50051340,Oc1ccccc1C1CC(=O)c2ccccc2O1,IC50,,300.0,30836001,10.1021/acs.jmedchem.9b00090
+AKR1C3,Aldo-keto reductase family 1 member C3,flavone/flavonol/flavanone,,50051340,Oc1ccccc1C1CC(=O)c2ccccc2O1,IC50,,300.0,33444847,10.7270/Q21G0RCS
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,myricetin,15236,c1c(cc(c(c1O)O)O)C2=C(C(=O)c3c(cc(cc3O2)O)O)O,IC50,,1100.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,,23409,COc1cc(ccc1O)C2=C(C(=O)c3c(cc(cc3O2)O)O)O,IC50,,2200.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,quercetin,7460,c1cc(c(cc1C2=C(C(=O)c3c(cc(cc3O2)O)O)O)O)O,IC50,,2300.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,kaempferol,7462,c1cc(ccc1C2=C(C(=O)c3c(cc(cc3O2)O)O)O)O,IC50,,4400.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,luteolin,7459,c1cc(c(cc1C2=CC(=O)c3c(cc(cc3O2)O)O)O)O,IC50,,5500.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,,23414,COc1ccc(cc1O)C2=CC(=O)c3c(cc(cc3O2)O)O,IC50,,7200.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,rhamnetin,23410,COc1cc(c2c(c1)OC(=C(C2=O)O)c3ccc(c(c3)O)O)O,IC50,,14000.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,apigenin,7458,c1cc(ccc1C2=CC(=O)c3c(cc(cc3O2)O)O)O,IC50,,29000.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,,23415,COc1ccc(cc1)-c1cc(=O)c2c(O)cc(O)cc2o1,IC50,>,30000.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,naringenin,23419,Oc1ccc(cc1)[C@@H]1CC(=O)c2c(O)cc(O)cc2O1 |r|,IC50,>,30000.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,,50025457,Oc1ccc(cc1)-c1cc(=O)c2c(O)cccc2o1,IC50,>,30000.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,,50077323,Oc1ccc(cc1)-c1cc(=O)c2ccc(O)cc2o1,IC50,>,30000.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,,50157555,c1ccc2c(c1)C(=O)C=C(O2)c3ccc(c(c3)O)O,IC50,>,30000.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,,50187658,COc1cc(O)c2c(c1)oc(cc2=O)-c1ccc(O)cc1,IC50,>,30000.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,,50325671,c1cc(c(cc1[C@@H]2CC(=O)c3c(cc(cc3O2)O)O)O)O,IC50,>,30000.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavan(-3-ol),,50445691,Oc1ccc(cc1O)-c1cc(O)c2c(cccc2=O)o1,IC50,>,30000.0,30624931,10.1021/acs.jmedchem.8b01593
+IPMK,Inositol polyphosphate multikinase,flavone/flavonol/flavanone,,76563,Oc1ccc(cc1)-c1cc(=O)c2cc(O)ccc2o1,IC50,>,30000.0,30624931,10.1021/acs.jmedchem.8b01593
+MIF,Macrophage migration inhibitory factor,isoflavone,,50095997,c1cc(c(cc1C2=COc3cc(ccc3C2=O)O)O)O,IC50,,38.0,27156768,10.1016/j.bmcl.2016.04.074
+MIF,Macrophage migration inhibitory factor,isoflavone,,50095997,c1cc(c(cc1C2=COc3cc(ccc3C2=O)O)O)O,IC50,,38.0,29812929,10.1021/acs.jmedchem.8b00589
+MIF,Macrophage migration inhibitory factor,isoflavone,,50313986,Oc1ccc(cc1O)-c1coc2ccccc2c1=O,IC50,,38.0,20185308,10.1016/j.bmcl.2010.02.009
+MIF,Macrophage migration inhibitory factor,flavone/flavonol/flavanone,morin,26658,c1cc(c(cc1O)O)C2=C(C(=O)c3c(cc(cc3O2)O)O)O,IC50,,11000.0,39854942,10.7270/Q27S7TR5
+MIF,Macrophage migration inhibitory factor,flavone/flavonol/flavanone,,50259862,"Oc1ccc(cc1)-c1cc(=O)c2c(O)cc(O)c(-c3c(oc4cc(O)cc(O)c4c3=O)-c3ccc(O)cc3)c2o1 |(4.11,-9.88,;3.39,-11.25,;4.21,-12.55,;3.49,-13.91,;1.94,-13.97,;1.13,-12.67,;1.84,-11.31,;1.22,-15.32,;2.03,-16.61,;1.32,-17.95,;2.13,-19.25,;-.19,-18,;-.92,-19.36,;-.11,-20.67,;-2.45,-19.41,;-3.25,-18.11,;-4.31,-19.19,;-2.52,-16.76,;-3.32,-15.46,;-3.32,-13.91,;-4.67,-13.14,;-6,-13.93,;-7.34,-13.16,;-8.67,-13.94,;-10.01,-13.17,;-8.67,-15.48,;-7.34,-16.25,;-7.34,-17.8,;-6,-15.48,;-4.66,-16.24,;-4.56,-17.65,;-2.16,-12.91,;-.7,-13.43,;.47,-12.42,;.18,-10.91,;1.35,-9.9,;-1.28,-10.4,;-2.45,-11.41,;-1,-16.72,;-.3,-15.38,)|",IC50,,13320.0,39854942,10.7270/Q27S7TR5
+MIF,Macrophage migration inhibitory factor,flavone/flavonol/flavanone,,50668299,C[C@@H]1O[C@@H](O[C@H]2[C@H](Oc3cc(O)c4c(c3)O[C@@H](c3ccc(O)cc3)CC4=O)O[C@H](CO)[C@@H](O)[C@@H]2O)[C@H](O)[C@H](O)[C@H]1O,IC50,,51400.0,39854942,10.7270/Q27S7TR5
+MIF,Macrophage migration inhibitory factor,isoflavone,,50095997,c1cc(c(cc1C2=COc3cc(ccc3C2=O)O)O)O,Ki,,38.0,19090668,10.1021/jm801100v
+MIF,Macrophage migration inhibitory factor,isoflavone,,50095997,c1cc(c(cc1C2=COc3cc(ccc3C2=O)O)O)O,Ki,,38.0,11170644,10.1021/jm000386o
+MIF,Macrophage migration inhibitory factor,flavone/flavonol/flavanone,morin,26658,c1cc(c(cc1O)O)C2=C(C(=O)c3c(cc(cc3O2)O)O)O,Ki,,8950.0,39854942,10.7270/Q27S7TR5
+MIF,Macrophage migration inhibitory factor,flavone/flavonol/flavanone,,50259862,"Oc1ccc(cc1)-c1cc(=O)c2c(O)cc(O)c(-c3c(oc4cc(O)cc(O)c4c3=O)-c3ccc(O)cc3)c2o1 |(4.11,-9.88,;3.39,-11.25,;4.21,-12.55,;3.49,-13.91,;1.94,-13.97,;1.13,-12.67,;1.84,-11.31,;1.22,-15.32,;2.03,-16.61,;1.32,-17.95,;2.13,-19.25,;-.19,-18,;-.92,-19.36,;-.11,-20.67,;-2.45,-19.41,;-3.25,-18.11,;-4.31,-19.19,;-2.52,-16.76,;-3.32,-15.46,;-3.32,-13.91,;-4.67,-13.14,;-6,-13.93,;-7.34,-13.16,;-8.67,-13.94,;-10.01,-13.17,;-8.67,-15.48,;-7.34,-16.25,;-7.34,-17.8,;-6,-15.48,;-4.66,-16.24,;-4.56,-17.65,;-2.16,-12.91,;-.7,-13.43,;.47,-12.42,;.18,-10.91,;1.35,-9.9,;-1.28,-10.4,;-2.45,-11.41,;-1,-16.72,;-.3,-15.38,)|",Ki,,10060.0,39854942,10.7270/Q27S7TR5
+MIF,Macrophage migration inhibitory factor,isoflavone,,50095997,c1cc(c(cc1C2=COc3cc(ccc3C2=O)O)O)O,Ki,,15000.0,27156768,10.1016/j.bmcl.2016.04.074
+MIF,Macrophage migration inhibitory factor,flavone/flavonol/flavanone,,50668299,C[C@@H]1O[C@@H](O[C@H]2[C@H](Oc3cc(O)c4c(c3)O[C@@H](c3ccc(O)cc3)CC4=O)O[C@H](CO)[C@@H](O)[C@@H]2O)[C@H](O)[C@H](O)[C@H]1O,Ki,,43510.0,39854942,10.7270/Q27S7TR5
+DYRK1A,Dual specificity tyrosine-phosphorylation-regulated kinase 1A,flavan(-3-ol),,50600115,Oc1cc(O)c2C[C@@H](OC(=O)c3c(F)c(O)c(O)c(O)c3F)[C@@H](Oc2c1)c1cc(O)c(O)c(O)c1 |r|,IC50,,28.0,35292341,10.7270/Q2639TS5
+DYRK1A,Dual specificity tyrosine-phosphorylation-regulated kinase 1A,flavan(-3-ol),,50600113,Oc1cc(O)c2C[C@@H](OC(=O)c3cc(O)c(O)c(O)c3F)[C@@H](Oc2c1)c1cc(O)c(O)c(O)c1 |r|,IC50,,35.0,35292341,10.7270/Q2639TS5
+DYRK1A,Dual specificity tyrosine-phosphorylation-regulated kinase 1A,flavan(-3-ol),,50600122,Oc1cc(O)c2C[C@@H](OC(=O)c3cc(O)c(O)c(O)c3F)[C@@H](Oc2c1)c1cc(O)c(O)c(O)c1F |r|,IC50,,54.0,35292341,10.7270/Q2639TS5
+DYRK1A,Dual specificity tyrosine-phosphorylation-regulated kinase 1A,flavone/flavonol/flavanone,,5655,CN1CC[C@@H]([C@H](O)C1)c1c(O)cc(O)c2c1oc(cc2=O)-c1ccccc1Cl |r|,Kd,,77.0,22037378,10.1038/nbt.1990
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,50084039,COc1cc2c(cc1CC=C(C)C)C(=O)C[C@H](c1ccc(O)cc1)O2,Ki,,169.0,25978962,10.1016/j.bmcl.2015.04.029
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,50084041,COc1cc2oc(-c3ccc(O)cc3)cc(=O)c2cc1CC=C(C)C,Ki,,176.0,25978962,10.1016/j.bmcl.2015.04.029
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,50084040,COc1cc2c(cc1CC=C(C)C)C(=O)C[C@@H](c1ccc(O)cc1)O2,Ki,,221.0,25978962,10.1016/j.bmcl.2015.04.029
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,50614189,CC(C)=CCOc1cc(OCC=C(C)C)c2c(=O)cc(-c3ccccc3)oc2c1,Ki,,370.0,37077388,10.7270/Q2930ZFV
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,50614188,CC(C)=CCOc1cc(OCc2ccccc2)c2c(=O)cc(-c3ccccc3)oc2c1,Ki,,550.0,37077388,10.7270/Q2930ZFV
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,50648616,O=C(COc1cc(O)c2c(=O)cc(-c3ccccc3)oc2c1)NCc1ccc(C(F)(F)F)cc1,Ki,,620.0,39089002,10.7270/Q2WM1K5J
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,50546080,Oc1cc(O)c2c(oc(cc2=O)-c2ccccc2)c1C(C=C)c1ccccc1,Ki,,1410.0,31128991,10.1016/j.bmc.2019.05.028
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,50593478,COc1cc(OC)c2c(c1)oc(-c1ccccc1)c(OCc1ccccc1)c2=O,Ki,,1700.0,34922307,10.7270/Q29G5RSJ
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,50648615,COc1ccc(NC(=O)COc2cc(O)c3c(=O)cc(-c4ccccc4)oc3c2)cc1OC,Ki,,1720.0,39089002,10.7270/Q2WM1K5J
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,50546079,COc1cc(ccc1O)C(C=C)c1c(O)cc(O)c2c1oc(cc2=O)-c1ccccc1,Ki,,2530.0,31128991,10.1016/j.bmc.2019.05.028
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,50049391,c1ccc(cc1)C2=C(C(=O)c3c(cc(cc3O2)O)O)O,Ki,,5600.0,34922307,10.7270/Q29G5RSJ
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,7461,c1ccc(cc1)C2=CC(=O)c3c(cc(cc3O2)O)O,Ki,,7860.0,37077388,10.7270/Q2930ZFV
+PPARG,Peroxisome proliferator-activated receptor gamma,flavone/flavonol/flavanone,,7461,c1ccc(cc1)C2=CC(=O)c3c(cc(cc3O2)O)O,Ki,,19850.0,39089002,10.7270/Q2WM1K5J
+PPARG,Peroxisome proliferator-activated receptor gamma,chalcone,,50282756,CCOC(Cc1ccc(OCCn2c3ccc(cc3sc2=O)C(=O)\C=C\c2cc(O)cc(O)c2)cc1)C(=O)OCC,EC50,,20.0,28609708,10.1016/j.ejmech.2017.06.006
+PPARG,Peroxisome proliferator-activated receptor gamma,chalcone,,50282748,CCOC(=O)C(Cc1ccc(OCCn2c3ccc(cc3sc2=O)C(=O)\C=C\c2cc(O)cc(O)c2)cc1)OCC(F)(F)F,EC50,,30.0,28609708,10.1016/j.ejmech.2017.06.006
+PPARG,Peroxisome proliferator-activated receptor gamma,chalcone,,50282753,CCOC(Cc1ccc(OCCn2c3ccc(cc3sc2=O)C(=O)\C=C\c2cc(OC)cc(OC)c2)cc1)C(=O)OCC,EC50,,30.0,28609708,10.1016/j.ejmech.2017.06.006
+ESR2,Estrogen receptor,flavan(-3-ol),,50471254,CC1=C(c2ccc(OC(=O)C(C)(C)C)cc2)[C@H](c2ccc(OCCN3CCCCC3)cc2)Oc2cc(OC(=O)C(C)(C)C)ccc21,IC50,,0.14,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471255,CC1=C([C@@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,IC50,,0.14,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471256,CC1=C(C(Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,IC50,,0.243,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471255,CC1=C([C@@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,IC50,,0.55,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310370,O=C1CCC(=O)N1CCOc1ccc([C@H]2Oc3cc(O)ccc3C3=C2c2ccc(O)cc2OCC3)cc1,IC50,,0.64,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,1.3,16219463,10.1016/j.bmcl.2005.08.010
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50187236,Oc1ccc2C3=C(COc2c1)c1ccc(O)cc1O[C@H]3c1ccc(OCCN2CCCCC2)cc1 |c:5|,IC50,,1.3,16722623,10.1021/jm060353u
+ESR2,Estrogen receptor,flavan(-3-ol),,50471254,CC1=C(c2ccc(OC(=O)C(C)(C)C)cc2)[C@H](c2ccc(OCCN3CCCCC3)cc2)Oc2cc(OC(=O)C(C)(C)C)ccc21,IC50,,1.3,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,isoflavone,,50130177,Oc1ccc2c(c1)oc1oc3cc(O)cc(O)c3c(=O)c21,IC50,,1.7,12824043,10.1016/s0960-894x(03)00394-9
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,4.0,15006374,10.1016/j.bmcl.2004.01.031
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162807,C[C@@H](COc1ccc(cc1)[C@@H]1Oc2ccc(O)c(F)c2[C@@H](C)[C@@H]1c1ccc(O)cc1)N1CCC[C@H]1C,IC50,,4.1,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavone/flavonol/flavanone,,50130179,Oc1ccc2c(c1)oc1c2oc2cc(O)cc(O)c2c1=O,IC50,,4.4,12824043,10.1016/s0960-894x(03)00394-9
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162800,C[C@@H](COc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H](C)[C@@H]1c1ccc(O)cc1)N1CCCC1,IC50,,4.5,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor,flavan(-3-ol),,50471258,Oc1ccc(cc1)C1=Cc2ccc(O)cc2OC1c1ccc(OCCN2CCCCC2)cc1 |t:8|,IC50,,4.6,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19968,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CCC[C@H]12 |r|,IC50,,5.0,39938393,10.7270/Q21J9GPM
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310371,O=C1CCC(=O)N1CCCOc1ccc([C@@H]2Oc3cc(O)ccc3C3=C2c2ccc(O)cc2OCC3)cc1,IC50,,5.68,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,6.8,17574424,10.1016/j.bmc.2007.05.071
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310372,COc1ccc2c(c1)O[C@H](c1ccc(OCCN3CCCCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,7.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor,flavan(-3-ol),,50471257,CC1=C([C@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,IC50,,8.4,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310373,Oc1ccc2c(c1)O[C@@H](c1ccc(OCCN3CCCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,8.7,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50141155,Oc1ccc(cc1)[C@@H]1Cc2ccc(O)cc2O[C@@H]1c1ccc(OCCN2CCCCC2)cc1,IC50,,8.9,15006374,10.1016/j.bmcl.2004.01.031
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50141155,Oc1ccc(cc1)[C@@H]1Cc2ccc(O)cc2O[C@@H]1c1ccc(OCCN2CCCCC2)cc1,IC50,,8.9,15084115,10.1021/jm034243o
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,9.7,15943471,10.1021/jm058173s
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,9.7,17188490,10.1016/j.bmcl.2006.11.066
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,10.0,12824043,10.1016/s0960-894x(03)00394-9
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,10.0,15341953,10.1016/j.bmcl.2004.07.029
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,10.0,15456246,10.1021/jm049719y
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,10.0,16098741,10.1016/j.bmcl.2005.07.008
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162805,C[C@H]1[C@@H]([C@@H](Oc2ccc(O)c(F)c12)c1ccc(OCCN2CCCC2)cc1)c1ccc(O)cc1,IC50,,11.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310374,Oc1ccc2c(c1)O[C@@H](c1ccc(OCCN3CCOCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,11.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310375,OCCOc1ccc(cc1)C1Oc2cc(O)ccc2C2=C1c1ccc(O)cc1OCC2 |c:21|,IC50,,11.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310376,CCN(CC)CCOc1ccc([C@@H]2Oc3cc(F)ccc3C3=C2c2ccc(O)cc2OCC3)cc1,IC50,,11.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162803,C[C@H]1[C@@H]([C@@H](Oc2ccc(O)cc12)c1ccc(OCCN2CCCC2)cc1)c1ccc(O)cc1,IC50,,12.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310377,CN(C)CCOc1ccc([C@@H]2Oc3cc(O)ccc3C3=C2c2ccc(O)cc2OCC3)cc1,IC50,,12.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162794,C[C@H]1[C@@H]([C@@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1,IC50,,13.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310378,O=C1CCC(=O)N1CCCOc1ccc([C@H]2Oc3cc(O)ccc3C3=C2c2ccc(O)cc2OCC3)cc1,IC50,,13.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310379,Oc1ccc2c(c1)O[C@@H](c1ccc(OCCN3CCCCCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,13.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310380,Oc1ccc2c(c1)O[C@H](c1ccc(OCCN3CCCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,14.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162813,C[C@@H]1CCN(CCOc2ccc(cc2)[C@@H]2Oc3ccc(O)cc3[C@@H](C)[C@@H]2c2ccc(O)cc2)C1,IC50,,15.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor,flavan(-3-ol),,50471257,CC1=C([C@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,IC50,,15.0,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162801,C[C@H]1CCN(CCOc2ccc(cc2)[C@@H]2Oc3ccc(O)c(F)c3[C@@H](C)[C@@H]2c2ccc(O)cc2)C1,IC50,,16.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310381,Oc1ccc2c(c1)O[C@@H](c1ccc(OCCN3CCCCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,16.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310382,COC(=O)COc1ccc(cc1)C1Oc2cc(O)ccc2C2=C1c1ccc(O)cc1OCC2 |c:23|,IC50,,16.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,18.0,12502307,10.1021/np0201164
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162799,C[C@H]1[C@@H]([C@@H](Oc2ccc(O)c(F)c12)c1ccc(OCCN2CCCCCC2)cc1)c1ccc(O)cc1,IC50,,18.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162812,C[C@H]1[C@@H]([C@@H](Oc2ccc(O)c(F)c12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1,IC50,,18.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310383,CC(C)N(CCOc1ccc([C@@H]2Oc3cc(O)ccc3C3=C2c2ccc(O)cc2OCC3)cc1)C(C)C,IC50,,18.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162795,C[C@@H](COc1ccc(cc1)[C@@H]1Oc2ccc(O)c(F)c2[C@@H](C)[C@@H]1c1ccc(O)cc1)N1CC[C@H](C)C1,IC50,,19.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162811,C[C@H]1CCN(CCOc2ccc(cc2)[C@@H]2Oc3ccc(O)cc3[C@@H](C)[C@@H]2c2ccc(O)cc2)C1,IC50,,19.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310384,O=C1CCC(=O)N1CCOc1ccc([C@@H]2Oc3cc(O)ccc3C3=C2c2ccc(O)cc2OCC3)cc1,IC50,,19.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310385,Oc1ccc2c(c1)O[C@H](c1ccc(OCCN3CCCCCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,19.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310386,Oc1ccc2c(c1)O[C@@H](c1ccc(OCCCN3CCCCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,19.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50187241,Oc1ccc2C3=C(COc2c1)c1ccc(O)cc1O[C@@H]3c1ccc(OCCN2CCCCC2)cc1 |c:5|,IC50,,20.0,16722623,10.1021/jm060353u
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310387,CC(C)N(CCOc1ccc([C@H]2Oc3cc(O)ccc3C3=C2c2ccc(O)cc2OCC3)cc1)C(C)C,IC50,,20.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162806,C[C@@H](COc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H](C)[C@@H]1c1ccc(O)cc1)N1CC[C@@H](C)C1,IC50,,21.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310388,Oc1ccc2c(c1)O[C@H](c1ccc(OCCN3CCCCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,21.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310389,Oc1ccc2c(c1)OCCC1=C2[C@H](c2ccc(OCCN3CCCCCC3)cc2)Oc2ccccc21,IC50,,22.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162809,C[C@@H]1CCN(CCOc2ccc(cc2)[C@@H]2Oc3ccc(O)c(F)c3[C@@H](C)[C@@H]2c2ccc(O)cc2)C1,IC50,,23.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310390,CN(C)CCOc1ccc([C@H]2Oc3cc(O)ccc3C3=C2c2ccc(O)cc2OCC3)cc1,IC50,,23.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310391,CN(C)CCOc1ccc([C@@H]2Oc3ccccc3C3=C2c2ccc(O)cc2OCC3)cc1,IC50,,23.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310392,Oc1ccc2c(c1)OCCC1=C2[C@H](c2ccc(OCCN3CCCCC3)cc2)Oc2ccccc21,IC50,,24.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310393,COc1ccc2c(c1)OCCC1=C2[C@H](c2ccc(OCCN3CCCCC3)cc2)Oc2cc(O)ccc21,IC50,,24.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,IC50,,25.0,17149865,10.1021/jm060692n
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162796,C[C@@H](COc1ccc(cc1)[C@@H]1Oc2ccc(O)c(F)c2[C@@H](C)[C@@H]1c1ccc(O)cc1)N1CC[C@@H](C)C1,IC50,,26.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310394,Oc1ccc2c(c1)O[C@H](c1ccc(OCCN3CCSCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,27.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310395,CCN(CC)CCOc1ccc([C@@H]2Oc3ccccc3C3=C2c2ccc(O)cc2OCC3)cc1,IC50,,28.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavone/flavonol/flavanone,,19463,CCCc1c(O)cc(O)c2C(=O)CC(Oc12)c1ccc(O)cc1,IC50,,29.0,17149865,10.1021/jm060692n
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162804,C[C@@H](COc1ccc(cc1)[C@@H]1Oc2ccc(O)c(F)c2[C@@H](C)[C@@H]1c1ccc(O)cc1)N1CCCC1,IC50,,29.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310396,CN(C)CCOc1ccc([C@@H]2Oc3cc(O)ccc3C3=C2c2ccccc2OCC3)cc1,IC50,,30.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310381,Oc1ccc2c(c1)O[C@@H](c1ccc(OCCN3CCCCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,31.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310397,Oc1ccc2c(c1)O[C@H](c1ccc(OCCCN3CCCCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,31.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310398,Oc1ccc2c(c1)OCCC1=C2[C@H](c2ccc(OCCN3CCCCCC3)cc2)Oc2cc(F)ccc21,IC50,,31.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavone/flavonol/flavanone,,50130174,Oc1ccc2c(c1)oc1c2oc2cc(O)ccc2c1=O,IC50,,32.0,12824043,10.1016/s0960-894x(03)00394-9
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310399,Oc1ccc2c(c1)O[C@H](c1ccc(OCCN3CCOCC3)cc1)C1=C2CCOc2cc(O)ccc21,IC50,,35.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor,flavan(-3-ol),,50471253,CC1=C([C@H](Oc2cc(OC(=O)C(C)(C)C)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(OC(=O)C(C)(C)C)cc1 |t:1|,IC50,,36.0,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,flavone/flavonol/flavanone,,19469,CC(C)Cc1c(O)cc(O)c2C(=O)CC(Oc12)c1ccc(O)cc1,IC50,,37.0,17149865,10.1021/jm060692n
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50162802,C[C@H]1[C@@H]([C@@H](Oc2ccc(O)cc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1,IC50,,39.0,15745820,10.1016/j.bmcl.2005.01.046
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310425,Oc1ccc2c(c1)O[C@@H](c1ccc(OCCN3CCCCCC3)cc1)C1=C2CCOc2ccccc21,IC50,,41.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavone/flavonol/flavanone,,50130181,Oc1ccc2oc3c(oc4cc(O)cc(O)c4c3=O)c2c1,IC50,,42.0,12824043,10.1016/s0960-894x(03)00394-9
+ESR2,Estrogen receptor beta,flavone/flavonol/flavanone,,50130180,Oc1ccc2oc3c(oc4ccc(O)cc4c3=O)c2c1,IC50,,44.0,12824043,10.1016/s0960-894x(03)00394-9
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310400,OCCCOc1ccc(cc1)C1Oc2cc(O)ccc2C2=C1c1ccc(O)cc1OCC2 |c:22|,IC50,,44.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50310401,O=C(O)CCOc1ccc([C@@H]2Oc3cc(O)ccc3C3=C2c2ccc(O)cc2OCC3)cc1,IC50,,44.0,19366247,10.1021/jm900146e
+ESR2,Estrogen receptor,flavan(-3-ol),,50471255,CC1=C([C@@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,Ki,,0.015,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471254,CC1=C(c2ccc(OC(=O)C(C)(C)C)cc2)[C@H](c2ccc(OCCN3CCCCC3)cc2)Oc2cc(OC(=O)C(C)(C)C)ccc21,Ki,,0.016,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471254,CC1=C(c2ccc(OC(=O)C(C)(C)C)cc2)[C@H](c2ccc(OCCN3CCCCC3)cc2)Oc2cc(OC(=O)C(C)(C)C)ccc21,Ki,,0.023,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471256,CC1=C(C(Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,Ki,,0.028,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471255,CC1=C([C@@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,Ki,,0.042,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471255,CC1=C([C@@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,Ki,,0.047,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471255,CC1=C([C@@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,Ki,,0.069,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471255,CC1=C([C@@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,Ki,,0.076,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471255,CC1=C([C@@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,Ki,,0.09,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19968,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CCC[C@H]12 |r|,Ki,,0.17,17662603,10.1016/j.bmcl.2007.07.009
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19968,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CCC[C@H]12 |r|,Ki,,0.19,17034120,10.1021/jm060491j
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19968,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CCC[C@H]12 |r|,Ki,,0.19,17614275,10.1016/j.bmcl.2007.06.052
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19968,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CCC[C@H]12 |r|,Ki,,0.19,17804226,10.1016/j.bmcl.2007.08.009
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19986,Cc1cc(O)cc2[C@@H]3CCC[C@@H]3[C@@H](Oc12)c1ccc(O)cc1 |r|,Ki,,0.26,17662603,10.1016/j.bmcl.2007.07.009
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19987,COCc1cc(O)cc2[C@@H]3CCC[C@@H]3[C@@H](Oc12)c1ccc(O)cc1 |r|,Ki,,0.28,17662603,10.1016/j.bmcl.2007.07.009
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19987,COCc1cc(O)cc2[C@@H]3CCC[C@@H]3[C@@H](Oc12)c1ccc(O)cc1 |r|,Ki,,0.28,17804226,10.1016/j.bmcl.2007.08.009
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19985,[H][C@@]1(C)C[C@H]2[C@@H](C1)c1cc(O)ccc1O[C@H]2c1ccc(O)cc1 |r|,Ki,,0.31,17614275,10.1016/j.bmcl.2007.06.052
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19983,[H][C@@]1(C[C@H]2[C@@H](C1)c1cc(O)ccc1O[C@H]2c1ccc(O)cc1)C(F)(F)F |r|,Ki,,0.41,17614275,10.1016/j.bmcl.2007.06.052
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19982,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CC(F)(F)C[C@H]12 |r|,Ki,,0.44,17614275,10.1016/j.bmcl.2007.06.052
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19982,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CC(F)(F)C[C@H]12 |r|,Ki,,0.44,17804226,10.1016/j.bmcl.2007.08.009
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19968,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CCC[C@H]12 |r|,Ki,,0.47,17485205,10.1016/j.bmcl.2007.04.051
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50181362,Oc1ccc2c3[C@H](Oc4c(F)cc(F)cc4-c3ccc2c1)c1ccc(OCCN2CCCCC2)cc1,Ki,,0.5,16451049,10.1021/jm0509795
+ESR2,Estrogen receptor,flavan(-3-ol),,50471258,Oc1ccc(cc1)C1=Cc2ccc(O)cc2OC1c1ccc(OCCN2CCCCC2)cc1 |t:8|,Ki,,0.525,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19990,COCc1cc(O)cc2[C@@H]3CC(F)(F)C[C@@H]3[C@@H](Oc12)c1ccc(O)cc1 |r|,Ki,,0.53,17804226,10.1016/j.bmcl.2007.08.009
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19972,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CCCC[C@H]12 |r|,Ki,,0.63,17485205,10.1016/j.bmcl.2007.04.051
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19977,Oc1ccc(cc1)[C@@H]1Oc2cccc(O)c2[C@@H]2CCC[C@H]12 |r|,Ki,,0.66,17485205,10.1016/j.bmcl.2007.04.051
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19984,[H][C@]1(C[C@H]2[C@@H](C1)c1cc(O)ccc1O[C@H]2c1ccc(O)cc1)C(F)(F)F |r|,Ki,,0.7,17614275,10.1016/j.bmcl.2007.06.052
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19988,CCOCc1cc(O)cc2[C@@H]3CCC[C@@H]3[C@@H](Oc12)c1ccc(O)cc1 |r|,Ki,,0.745,17662603,10.1016/j.bmcl.2007.07.009
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19973,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CCCCC[C@H]12 |r|,Ki,,0.88,17485205,10.1016/j.bmcl.2007.04.051
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19969,Oc1ccc(cc1)[C@H]1Oc2ccc(O)cc2[C@H]2CCC[C@@H]12 |r|,Ki,,1.54,17034120,10.1021/jm060491j
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19969,Oc1ccc(cc1)[C@H]1Oc2ccc(O)cc2[C@H]2CCC[C@@H]12 |r|,Ki,,1.54,17804226,10.1016/j.bmcl.2007.08.009
+ESR2,Estrogen receptor,flavan(-3-ol),,50471257,CC1=C([C@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,Ki,,1.9,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471257,CC1=C([C@H](Oc2cc(O)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(O)cc1 |t:1|,Ki,,2.1,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19969,Oc1ccc(cc1)[C@H]1Oc2ccc(O)cc2[C@H]2CCC[C@@H]12 |r|,Ki,,2.7,39938393,10.7270/Q21J9GPM
+ESR2,Estrogen receptor,flavan(-3-ol),,50471253,CC1=C([C@H](Oc2cc(OC(=O)C(C)(C)C)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(OC(=O)C(C)(C)C)cc1 |t:1|,Ki,,4.2,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor,flavan(-3-ol),,50471254,CC1=C(c2ccc(OC(=O)C(C)(C)C)cc2)[C@H](c2ccc(OCCN3CCCCC3)cc2)Oc2cc(OC(=O)C(C)(C)C)ccc21,Ki,,4.7,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19989,OCc1cc(O)cc2[C@@H]3CCC[C@@H]3[C@@H](Oc12)c1ccc(O)cc1 |r|,Ki,,5.97,17662603,10.1016/j.bmcl.2007.07.009
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19979,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CC(=O)C[C@H]12 |r|,Ki,,6.92,17614275,10.1016/j.bmcl.2007.06.052
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19981,Oc1ccc(cc1)[C@H]1Oc2ccc(O)cc2[C@H]2CCC(=O)C[C@@H]12 |r|,Ki,,10.0,17614275,10.1016/j.bmcl.2007.06.052
+ESR2,Estrogen receptor,flavan(-3-ol),,50471254,CC1=C(c2ccc(OC(=O)C(C)(C)C)cc2)[C@H](c2ccc(OCCN3CCCCC3)cc2)Oc2cc(OC(=O)C(C)(C)C)ccc21,Ki,,11.0,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19975,Oc1cccc(c1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CCC[C@H]12 |r|,Ki,,18.0,17485205,10.1016/j.bmcl.2007.04.051
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19978,Oc1ccc(cc1)[C@@H]1Oc2cc(O)ccc2[C@@H]2CCC[C@H]12 |r|,Ki,,19.0,17485205,10.1016/j.bmcl.2007.04.051
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19970,Oc1ccc(cc1)[C@@H]1CCc2cc(O)ccc2O1 |r|,Ki,,21.0,17485205,10.1016/j.bmcl.2007.04.051
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19976,Oc1ccc(cc1)[C@@H]1Oc2ccccc2[C@@H]2CCC[C@H]12 |r|,Ki,,22.0,17485205,10.1016/j.bmcl.2007.04.051
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,Ki,,24.0,11459643,10.1016/s0960-894x(01)00318-3
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19974,Oc1ccc2O[C@H]([C@H]3CCC[C@H]3c2c1)c1ccccc1 |r|,Ki,,51.0,17485205,10.1016/j.bmcl.2007.04.051
+ESR2,Estrogen receptor beta,flavan(-3-ol),,50181363,Oc1ccc2c3[C@@H](Oc4c(F)cc(F)cc4-c3ccc2c1)c1ccc(OCCN2CCCCC2)cc1,Ki,,54.0,16451049,10.1021/jm0509795
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19991,COCc1cc(O)cc2[C@H]3CC(F)(F)C[C@H]3[C@H](Oc12)c1ccc(O)cc1 |r|,Ki,,118.0,17804226,10.1016/j.bmcl.2007.08.009
+ESR2,Estrogen receptor beta,isoflavone,daidzein,23420,c1cc(ccc1C2=COc3cc(ccc3C2=O)O)O,Ki,,300.0,11459643,10.1016/s0960-894x(01)00318-3
+ESR2,Estrogen receptor beta,flavan(-3-ol),,19980,Oc1ccc(cc1)[C@H]1Oc2ccc(O)cc2[C@H]2CC(=O)CC[C@@H]12 |r|,Ki,,375.0,17614275,10.1016/j.bmcl.2007.06.052
+ESR2,Estrogen receptor,flavan(-3-ol),,50471253,CC1=C([C@H](Oc2cc(OC(=O)C(C)(C)C)ccc12)c1ccc(OCCN2CCCCC2)cc1)c1ccc(OC(=O)C(C)(C)C)cc1 |t:1|,Ki,>,270.0,9216828,10.1021/jm970095o
+ESR2,Estrogen receptor beta,chalcone,,50321176,Cc1ccc(cc1)C(=O)CC(Nc1ccc(cc1)[N+]([O-])=O)c1cccc(F)c1,Ki,>,10000.0,20510622,10.1016/j.bmc.2010.04.092
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,EC50,,2.4,29641206,10.1021/acs.jnatprod.7b01070
+ESR2,Estrogen receptor beta,flavone/flavonol/flavanone,,50240972,CC(C)=CCc1c(O)cc(O)c2c(=O)cc(-c3ccc(O)cc3)oc12,EC50,,3.5,29641206,10.1021/acs.jnatprod.7b01070
+ESR2,Estrogen receptor beta,flavone/flavonol/flavanone,,19460,CC(C)=CCc1c(O)cc(O)c2c1O[C@H](c1ccc(O)cc1)CC2=O,EC50,,5.0,29641206,10.1021/acs.jnatprod.7b01070
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,EC50,,6.0,11708925,10.1021/jm010254a
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,EC50,,28.0,17574424,10.1016/j.bmc.2007.05.071
+ESR2,Estrogen receptor beta,isoflavone,,50318636,O=c1c(-c2ccccc2Cl)c(C(F)(F)F)oc2cc(O)ccc12,EC50,,34.0,20553023,10.1021/jm100369g
+ESR2,Estrogen receptor beta,flavone/flavonol/flavanone,liquiritigenin,50241408,Oc1ccc(cc1)[C@@H]1CC(=O)c2ccc(O)cc2O1 |r|,EC50,,37.0,35964426,10.7270/Q2NP28CD
+ESR2,Estrogen receptor beta,flavone/flavonol/flavanone,liquiritigenin,50241408,Oc1ccc(cc1)[C@@H]1CC(=O)c2ccc(O)cc2O1 |r|,EC50,,37.0,39938393,10.7270/Q21J9GPM
+ESR2,Estrogen receptor beta,isoflavone,,50318635,Cc1ccccc1-c1c(C(F)(F)F)oc2cc(O)ccc2c1=O,EC50,,46.0,20553023,10.1021/jm100369g
+ESR2,Estrogen receptor beta,isoflavone,,50318638,Oc1ccc2c(c1)oc(c(-c1ccc(F)cc1)c2=O)C(F)(F)F,EC50,,67.0,20553023,10.1021/jm100369g
+ESR2,Estrogen receptor beta,isoflavone,genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,EC50,,200.0,15081034,10.1016/j.bmcl.2004.01.099
+ESR2,Estrogen receptor beta,isoflavone,,50318636,O=c1c(-c2ccccc2Cl)c(C(F)(F)F)oc2cc(O)ccc12,EC50,,753.0,20553023,10.1021/jm100369g
+ESR2,Estrogen receptor beta,chalcone,,50063604,Oc1ccc(\C=C\C(=O)c2ccc(Br)cc2)cc1,EC50,,3910.0,20553023,10.1021/jm100369g
+ESR2,Estrogen receptor beta,chalcone,,50321176,Cc1ccc(cc1)C(=O)CC(Nc1ccc(cc1)[N+]([O-])=O)c1cccc(F)c1,EC50,>,10000.0,20510622,10.1016/j.bmc.2010.04.092
+SIRT6,NAD-dependent protein deacylase sirtuin-6,flavone/flavonol/flavanone,luteolin,7459,c1cc(c(cc1C2=CC(=O)c3c(cc(cc3O2)O)O)O)O,IC50,,1900.0,34213345,10.7270/Q2MW2NB8
+SIRT6,NAD-dependent protein deacylase sirtuin-6,flavone/flavonol/flavanone,quercetin,7460,c1cc(c(cc1C2=C(C(=O)c3c(cc(cc3O2)O)O)O)O)O,IC50,,1900.0,34213345,10.7270/Q2MW2NB8
+SIRT6,NAD-dependent protein deacylase sirtuin-6,flavan(-3-ol),,50135169,Oc1cc(O)c2C[C@@H](OC(=O)c3cc(O)c(O)c(O)c3)[C@@H](Oc2c1)c1ccc(O)c(O)c1,IC50,,2500.0,34213345,10.7270/Q2MW2NB8
+SIRT6,NAD-dependent protein deacylase sirtuin-6,flavan(-3-ol),,50135169,Oc1cc(O)c2C[C@@H](OC(=O)c3cc(O)c(O)c(O)c3)[C@@H](Oc2c1)c1ccc(O)c(O)c1,IC50,,2500.0,34213345,10.7270/Q2MW2NB8
+SIRT6,NAD-dependent protein deacylase sirtuin-6,flavan(-3-ol),,50236531,Oc1cc(O)c2C[C@@H](OC(=O)c3cc(O)c(O)c(O)c3)[C@@H](Oc2c1)c1cc(O)c(O)c(O)c1,IC50,,5400.0,34213345,10.7270/Q2MW2NB8
+PIM1,Serine/threonine-protein kinase pim-1,flavone/flavonol/flavanone,quercetin,7460,c1cc(c(cc1C2=C(C(=O)c3c(cc(cc3O2)O)O)O)O)O,Kd,,25.0,16302800,10.1021/jm0504858
+PIM1,Serine/threonine-protein kinase pim-1,flavone/flavonol/flavanone,,5655,CN1CC[C@@H]([C@H](O)C1)c1c(O)cc(O)c2c1oc(cc2=O)-c1ccccc1Cl |r|,Kd,,520.0,15711537,10.1038/nbt1068
+PIM1,Serine/threonine-protein kinase pim-1,flavone/flavonol/flavanone,,31099,CN1CCC([C@H](O)C1)c1c(O)cc(O)c2c1oc(cc2=O)-c1ccccc1Cl,Kd,,560.0,,10.7270/Q2HH6HFR
+PIM1,Serine/threonine-protein kinase pim-1,flavone/flavonol/flavanone,,5655,CN1CC[C@@H]([C@H](O)C1)c1c(O)cc(O)c2c1oc(cc2=O)-c1ccccc1Cl |r|,Kd,,560.0,22037378,10.1038/nbt.1990
+PIM1,Serine/threonine-protein kinase pim-1,flavone/flavonol/flavanone,,5655,CN1CC[C@@H]([C@H](O)C1)c1c(O)cc(O)c2c1oc(cc2=O)-c1ccccc1Cl |r|,Kd,,560.0,18183025,10.1038/nbt1358

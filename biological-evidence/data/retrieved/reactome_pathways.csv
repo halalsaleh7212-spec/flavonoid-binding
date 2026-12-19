@@ -1,0 +1,133 @@
+target,stId,pathway
+DAPK1,R-HSA-109581,Apoptosis
+DAPK1,R-HSA-418889,Caspase activation via Dependence Receptors in the absence of ligand
+DAPK1,R-HSA-5357769,Caspase activation via extrinsic apoptotic signalling pathway
+DAPK1,R-HSA-5357801,Programmed Cell Death
+AKR1C3,R-HSA-1430728,Metabolism
+AKR1C3,R-HSA-162582,Signal Transduction
+AKR1C3,R-HSA-192105,Synthesis of bile acids and bile salts
+AKR1C3,R-HSA-193368,Synthesis of bile acids and bile salts via 7alpha-hydroxycholesterol
+AKR1C3,R-HSA-193775,Synthesis of bile acids and bile salts via 24-hydroxycholesterol
+AKR1C3,R-HSA-193807,Synthesis of bile acids and bile salts via 27-hydroxycholesterol
+AKR1C3,R-HSA-194068,Bile acid and bile salt metabolism
+AKR1C3,R-HSA-196854,Metabolism of vitamins and cofactors
+AKR1C3,R-HSA-2142753,Arachidonate metabolism
+AKR1C3,R-HSA-2162123,Synthesis of Prostaglandins (PG) and Thromboxanes (TX)
+AKR1C3,R-HSA-2187338,Visual phototransduction
+AKR1C3,R-HSA-5362517,Signaling by Retinoic Acid
+AKR1C3,R-HSA-5365859,RA biosynthesis pathway
+AKR1C3,R-HSA-556833,Metabolism of lipids
+AKR1C3,R-HSA-6806667,Metabolism of fat-soluble vitamins
+AKR1C3,R-HSA-8957322,Metabolism of steroids
+AKR1C3,R-HSA-8978868,Fatty acid metabolism
+AKR1C3,R-HSA-9006931,Signaling by Nuclear Receptors
+AKR1C3,R-HSA-9709957,Sensory Perception
+AKR1C3,R-HSA-975634,Retinoid metabolism and transport
+IPMK,R-HSA-1430728,Metabolism
+IPMK,R-HSA-1483249,Inositol phosphate metabolism
+IPMK,R-HSA-1855191,Synthesis of IPs in the nucleus
+MIF,R-HSA-109582,Hemostasis
+MIF,R-HSA-1280215,Cytokine Signaling in Immune system
+MIF,R-HSA-168249,Innate Immune System
+MIF,R-HSA-168256,Immune System
+MIF,R-HSA-202733,Cell surface interactions at the vascular wall
+MIF,R-HSA-447115,Interleukin-12 family signaling
+MIF,R-HSA-449147,Signaling by Interleukins
+MIF,R-HSA-6798695,Neutrophil degranulation
+MIF,R-HSA-8950505,Gene and protein expression by JAK-STAT signaling after Interleukin-12 stimulation
+MIF,R-HSA-9020591,Interleukin-12 signaling
+DYRK1A,R-HSA-1538133,G0 and Early G1
+DYRK1A,R-HSA-1640170,Cell Cycle
+DYRK1A,R-HSA-453279,Mitotic G1 phase and G1/S transition
+DYRK1A,R-HSA-69278,"Cell Cycle, Mitotic"
+CGAS,R-HSA-1643685,Disease
+CGAS,R-HSA-168249,Innate Immune System
+CGAS,R-HSA-168256,Immune System
+CGAS,R-HSA-1834941,STING mediated induction of host immune responses
+CGAS,R-HSA-1834949,Cytosolic sensors of pathogen-associated DNA
+CGAS,R-HSA-5663205,Infectious disease
+CGAS,R-HSA-9824446,Viral Infection Pathways
+CGAS,R-HSA-9839923,Dengue Virus Infection
+CGAS,R-HSA-9918481,Dengue Virus-Host Interactions
+CGAS,R-HSA-9920588,Dengue virus activates/modulates innate and adaptive immune responses
+PPARG,R-HSA-1257604,PIP3 activates AKT signaling
+PPARG,R-HSA-1266738,Developmental Biology
+PPARG,R-HSA-1430728,Metabolism
+PPARG,R-HSA-162582,Signal Transduction
+PPARG,R-HSA-1989781,PPARA activates gene expression
+PPARG,R-HSA-212165,Epigenetic regulation of gene expression
+PPARG,R-HSA-212436,Generic Transcription Pathway
+PPARG,R-HSA-2990846,SUMOylation
+PPARG,R-HSA-3108232,SUMO E3 ligases SUMOylate target proteins
+PPARG,R-HSA-381340,Transcriptional regulation of white adipocyte differentiation
+PPARG,R-HSA-383280,Nuclear Receptor transcription pathway
+PPARG,R-HSA-392499,Metabolism of proteins
+PPARG,R-HSA-400206,Regulation of lipid metabolism by PPARalpha
+PPARG,R-HSA-4090294,SUMOylation of intracellular receptors
+PPARG,R-HSA-556833,Metabolism of lipids
+PPARG,R-HSA-597592,Post-translational protein modification
+PPARG,R-HSA-6807070,PTEN Regulation
+PPARG,R-HSA-73857,RNA Polymerase II Transcription
+PPARG,R-HSA-74160,Gene expression (Transcription)
+PPARG,R-HSA-8943724,Regulation of PTEN gene transcription
+PPARG,R-HSA-8986944,Transcriptional Regulation by MECP2
+PPARG,R-HSA-9006925,Intracellular signaling by second messengers
+PPARG,R-HSA-9022707,MECP2 regulates transcription factors
+PPARG,R-HSA-9818564,Epigenetic regulation of gene expression by MLL3 and MLL4 complexes
+PPARG,R-HSA-9841922,MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis
+PPARG,R-HSA-9843743,Transcriptional regulation of brown and beige adipocyte differentiation
+PPARG,R-HSA-9843745,Adipogenesis
+PPARG,R-HSA-9844594,Transcriptional regulation of brown and beige adipocyte differentiation by EBF2
+PPARG,R-HSA-9851695,Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes
+PPARG,R-HSA-9917777,Epigenetic regulation by WDR5-containing histone modifying complexes
+ESR2,R-HSA-1257604,PIP3 activates AKT signaling
+ESR2,R-HSA-162582,Signal Transduction
+ESR2,R-HSA-1643685,Disease
+ESR2,R-HSA-199418,Negative regulation of the PI3K/AKT network
+ESR2,R-HSA-212436,Generic Transcription Pathway
+ESR2,R-HSA-2219528,PI3K/AKT Signaling in Cancer
+ESR2,R-HSA-2219530,Constitutive Signaling by Aberrant PI3K in Cancer
+ESR2,R-HSA-383280,Nuclear Receptor transcription pathway
+ESR2,R-HSA-5663202,Diseases of signal transduction by growth factor receptors and second messengers
+ESR2,R-HSA-6811558,"PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling"
+ESR2,R-HSA-73857,RNA Polymerase II Transcription
+ESR2,R-HSA-74160,Gene expression (Transcription)
+ESR2,R-HSA-8939211,ESR-mediated signaling
+ESR2,R-HSA-9006925,Intracellular signaling by second messengers
+ESR2,R-HSA-9006931,Signaling by Nuclear Receptors
+ESR2,R-HSA-9009391,Extra-nuclear estrogen signaling
+SIRT6,R-HSA-157118,Signaling by NOTCH
+SIRT6,R-HSA-162582,Signal Transduction
+SIRT6,R-HSA-1912408,Pre-NOTCH Transcription and Translation
+SIRT6,R-HSA-1912422,Pre-NOTCH Expression and Processing
+SIRT6,R-HSA-5693532,DNA Double-Strand Break Repair
+SIRT6,R-HSA-5693538,Homology Directed Repair
+SIRT6,R-HSA-5693567,HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)
+SIRT6,R-HSA-5693607,Processing of DNA double-strand break ends
+SIRT6,R-HSA-73894,DNA Repair
+SIRT6,R-HSA-9859713,Regulation of the circadian clock
+SIRT6,R-HSA-9909396,Circadian clock
+SIRT6,R-HSA-9958957,NAD+ and Sirtuins regulate the circadian clock
+PIM1,R-HSA-1169410,Antimicrobial mechanism of IFN-stimulated genes
+PIM1,R-HSA-1280215,Cytokine Signaling in Immune system
+PIM1,R-HSA-1643685,Disease
+PIM1,R-HSA-168256,Immune System
+PIM1,R-HSA-449147,Signaling by Interleukins
+PIM1,R-HSA-5663202,Diseases of signal transduction by growth factor receptors and second messengers
+PIM1,R-HSA-6785807,Interleukin-4 and Interleukin-13 signaling
+PIM1,R-HSA-913531,Interferon Signaling
+PIM1,R-HSA-9682385,FLT3 signaling in disease
+PIM1,R-HSA-9702518,STAT5 activation downstream of FLT3 ITD mutants
+PIM1,R-HSA-9703465,Signaling by FLT3 fusion proteins
+PIM1,R-HSA-9703648,Signaling by FLT3 ITD and TKD mutants
+PIM1,R-HSA-9953170,GBP-mediated host defense
+PIM1,R-HSA-9968551,Regulation of GBP-mediated host defense
+GALNT2,R-HSA-199991,Membrane Trafficking
+GALNT2,R-HSA-392499,Metabolism of proteins
+GALNT2,R-HSA-5173105,O-linked glycosylation
+GALNT2,R-HSA-5653656,Vesicle-mediated transport
+GALNT2,R-HSA-597592,Post-translational protein modification
+GALNT2,R-HSA-6811436,COPI-independent Golgi-to-ER retrograde traffic
+GALNT2,R-HSA-6811442,Intra-Golgi and retrograde Golgi-to-ER traffic
+GALNT2,R-HSA-8856688,Golgi-to-ER retrograde transport
+GALNT2,R-HSA-913709,O-linked glycosylation of mucins

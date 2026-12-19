@@ -1,0 +1,27 @@
+target,uniprot,n_complexes,OT_top,OT_best_cancer_nonlit,best_natural_flavonoid,bindingdb_complete,tier
+TTR,P02766,2,"amyloidosis, hereditary systemic 1 (0.85)",classic familial adenomatous polyposis (0.49),luteolin Kd 0.07 uM,yes,A
+PBRM1,Q86U86,2,clear cell renal carcinoma (0.63),clear cell renal carcinoma (0.63),luteolin Kd 12.9 uM,yes,A
+ALDH2,P05091,1,alcohol dependence (0.65),colorectal cancer (0.41),daidzein IC50 9 uM,yes,A
+BRD4,O60885,7,Cornelia de Lange syndrome 6 (0.70),neoplasm (0.49),none found,NO (truncated),B
+GLO1,Q04760,4,migraine disorder (0.17),none >=0.30,myricetin IC50 0.56 uM,yes,B
+PDE4D,Q08499,3,acrodysostosis 2 with or without hormone resistance (0.81),breast carcinoma (0.38),none found,NO (truncated),B
+CSNK2A1,P68400,3,Okur-Chung neurodevelopmental syndrome (0.80),none >=0.30,fisetin Ki 0.35 uM,NO (truncated),B
+PARP1,P09874,2,ovarian cancer (0.62),ovarian cancer (0.62),none found,NO (truncated),B
+PDE5A,O76074,1,coronary artery disorder (0.67),benign prostatic hyperplasia (0.61),none found,NO (truncated),B
+CYP1A2,P05177,1,osteoarthritis (0.41),none >=0.30,kaempferol IC50 0.716 uM,NO (truncated),B
+RARG,P13631,1,acne (0.61),acute promyelocytic leukemia (0.60),none found,yes,B
+CDK2,P24941,1,neurodegenerative disease (0.37),B-cell chronic lymphocytic leukemia (0.31),none found,NO (truncated),B
+EPHX2,P34913,1,neurodegenerative disease (0.34),lung carcinoma (0.30),none found,NO (truncated),B
+AKR1C1,Q04828,1,alcohol drinking (0.41),Peyronie disease (0.34),none found,yes,B
+TNKS2,Q9H2K2,1,cancer (0.38),cancer (0.38),none found,NO (truncated),B
+HIF1AN,Q9NWT6,1,"mitochondrial complex I deficiency, nuclear type 32 (0.44)",none >=0.30,quercetin IC50 10.2 uM,yes,B
+MAOB,P27338,5,Parkinson disease (0.63),none >=0.30,none found,NO (truncated),C
+AMY2A,P04746,3,type 2 diabetes mellitus (0.60),none >=0.30,none found,yes,C
+CSNK2A2,P19784,2,neurodegenerative disease (0.39),none >=0.30,none found,yes,C
+PDXK,O00764,1,"neuropathy, hereditary motor and sensory, type VIc, with optic atrophy (0.58)",none >=0.30,none found,yes,C
+STK17B,O94768,1,frozen shoulder (0.30),none >=0.30,none found,yes,C
+UCHL3,P15374,1,Abnormality of the skeletal system (0.35),none >=0.30,none found,yes,C
+NAMPT,P43490,1,neurodegenerative disease (0.32),none >=0.30,none found,NO (truncated),C
+MAPK14,Q16539,1,neurodegenerative disease (0.46),melanoma (0.21),none found,NO (truncated),C
+HIBCH,Q6NVY1,1,3-hydroxyisobutyryl-CoA hydrolase deficiency (0.82),cervical carcinoma (0.19),none found,yes,C
+PDXP,Q96GD0,1,experimental autoimmune encephalomyelitis (0.06),none >=0.30,none found,yes,C
